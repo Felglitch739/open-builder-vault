@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 55 notas de research · documentación visual de codebases con Show My Code.
+**Actualización del catálogo:** 57 notas de research · animación 2D y progresión de juegos.
 
 ## Explorar
 
