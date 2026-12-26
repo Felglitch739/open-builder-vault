@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 64 notas de research · SFX, VFX y rendimiento para Roblox.
+**Actualización del catálogo:** 66 notas de research · animación con código y apps de motion.
 
 ## Explorar
 
