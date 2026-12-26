@@ -22,4 +22,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Animación 2D, IA, sprites e interpolación](animacion-2d-ia-sprites.md)
 
+- [Gemini Tasks + HyperFrames, FFmpeg y Whisper](gemini-tasks-hyperframes-workflow.md)
+
 [← Inicio](../../README.md)
