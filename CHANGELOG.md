@@ -28,3 +28,8 @@
 ## 2026-12-26 · Verificación de duplicados
 
 - 2026-12-26: [carrusel de @workflow_aitools en Threads: 40 Antigravity skills](https://www.threads.com/@workflow_aitools/post/DhagUR-I65e). Comparadas las cinco diapositivas con las listas anteriores: las 40 etiquetas coinciden con las ya catalogadas (8 por categoría), incluidas las ambiguas. Es una segunda referencia, no una prueba ni una lista oficial de Google. No instalar duplicados.
+
+
+## 2026-12-26 · Show My Code
+
+- Añadida una skill de documentación visual de arquitectura: mapa interactivo, PDF y video; requisitos, privacidad y diferencia entre lo anunciado y SKILL.md verificados documentalmente.
