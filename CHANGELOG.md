@@ -38,3 +38,8 @@
 ## 2026-12-26 · Animación y diseño de juegos
 
 - Añadidas dos notas: 16 repos de animación, ilustración y motion (Anime.js y Motion ya catalogados); y propuestas de progresión/retorno responsable inspiradas en un reel sobre Grow a Garden. Fuentes oficiales, requisitos, limitaciones y licencias; no se ejecutaron herramientas ni modificaron juegos.
+
+
+## 2026-12-26 · Seguridad y automatización
+
+- Añadidos checklist defensivo de Roblox para pre-lanzamiento y cuatro paquetes oficiales de skills de automatización/DevOps. La lista de 48 del reel no se pudo recuperar completa; se registran sólo los recursos confirmados e investigados sin instalaciones.
