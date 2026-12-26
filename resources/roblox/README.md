@@ -15,4 +15,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 - [Roblox UI con IA: referencias, sistema visual y revisión anti-slop (25 dic 2026)](roblox-ui-con-ia-referencias-sistema-visual-y-revision-anti-slop-25-dic-2026.md)
 - [Tres prompts de art direction y coordinación para Roblox (25 dic 2026)](tres-prompts-de-art-direction-y-coordinacion-para-roblox-25-dic-2026.md)
 
+- [Grow a Garden: progresión, eventos y retorno voluntario](grow-a-garden-progresion-retencion.md)
+
 [← Inicio](../../README.md)
