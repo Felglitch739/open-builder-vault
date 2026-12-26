@@ -53,3 +53,8 @@
 ## 2026-12-26 · Keyframes y muestras creativas
 
 - Comparación documental de Keyframes comercial frente a herramientas ya catalogadas; ejemplo de muestra profesional con Higgsfield. Se distinguen costes, límites y contenido promocional de evidencia independiente.
+
+
+## 2026-12-26 · YouTube y NexLev
+
+- Añadida nota de investigación de nichos, MCP de sólo lectura, producción con herramientas existentes y condiciones de monetización. Se distinguen datos estimados y afirmaciones de promoción de evidencia.
