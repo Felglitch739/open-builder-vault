@@ -18,4 +18,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 - [Three.js Claude Skill Package / 3D web](three-js-claude-skill-package-3d-web.md)
 - [FFmpeg Usage (ychoi-kr) / Recetas](ffmpeg-usage-ychoi-kr-recetas.md)
 
+- [Motion web, 3D y scroll — motores y complementos](motion-web-3d-scroll.md)
+
 [← Inicio](../../README.md)

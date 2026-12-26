@@ -9,4 +9,12 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 - [Raylight 3.0 / diseño editable + videos de lanzamiento (25 dic 2026)](raylight-3-0-diseno-editable-videos-de-lanzamiento-25-dic-2026.md)
 - [Recursos de UI, tipografía y assets: Insane Websites for Designers](recursos-de-ui-tipografia-y-assets-insane-websites-for-designers.md)
 
+- [Componentes React y registros shadcn — biblioteca comparada](react-component-libraries.md)
+
+- [Assets, iconos, datos y mockups](assets-iconos-graficas-tipografia.md)
+
+- [Diseño de READMEs visuales y perfiles GitHub](readme-design-and-github-profile.md)
+
+- [Recetas de grid, navegación y vocabulario de efectos](design-recipes-grid-navigation.md)
+
 [← Inicio](../../README.md)

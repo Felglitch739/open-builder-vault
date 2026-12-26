@@ -8,4 +8,6 @@ Prompts adaptables a distintos workflows. Leer como plantillas, no órdenes auto
 - [Dirección artística y coordinación](roblox-art-direction.md)
 - [Onboarding y Analytics](roblox-funnel.md)
 
+- [Contexto para Codex / ChatGPT](contexto-agente.md)
+
 [← Inicio](../README.md)

@@ -1,0 +1,5 @@
+# Contexto para un agente de desarrollo
+
+> Usa [Open Builder Vault](https://github.com/Felglitch739/open-builder-vault) como biblioteca de investigación (no como paquete de instalación). Lee el README, AGENTS.md y la categoría de la tarea, luego abre sólo las notas pertinentes. Audita el proyecto actual, su stack, rama, recursos instalados y licencias antes de proponer cambios. Distingue evidencia real de hipótesis. Selecciona las 2–5 herramientas o referencias con mejor fit; evita duplicar motores, instalar catálogos completos o copiar un diseño ajeno. Define un plan incremental, criterios verificables y un baseline. Si tienes permiso para implementar, preserva funcionalidad, modifica una superficie a la vez y prueba con capturas comparables, móvil, accesibilidad, rendimiento y estados. Inspecciona upstream y restricciones antes de correr código, subir datos o instalar plugins. No ejecutes, compres, publiques ni accedas a servicios externos sin autorización. Reporta qué usaste, qué descartaste y por qué, archivos, pruebas y cosas no confirmadas.
+
+[← Prompts](README.md)

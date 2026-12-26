@@ -9,4 +9,12 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 - [Video Editing (8)](video-editing-8.md)
 - [Orden recomendado y reglas de instalación](orden-recomendado-y-reglas-de-instalacion.md)
 
+- [Arquitectura frontend y fuentes para aprender del código](frontend-architecture-references.md)
+
+- [Skills de dirección creativa, motion y diagramas](creative-direction-skills.md)
+
+- [Contexto, consumo y herramientas de agentes — riesgos primero](claude-context-and-security.md)
+
+- [Antigravity Remote Agents y automatización con límites](remote-agent-workflows.md)
+
 [← Inicio](../../README.md)
