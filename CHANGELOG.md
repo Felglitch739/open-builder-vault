@@ -58,3 +58,7 @@
 ## 2026-12-26 · YouTube y NexLev
 
 - Añadida nota de investigación de nichos, MCP de sólo lectura, producción con herramientas existentes y condiciones de monetización. Se distinguen datos estimados y afirmaciones de promoción de evidencia.
+
+## 2026-12-26 · Audio, herramientas de agente y rendimiento Roblox
+
+- Dos notas: Ropilot, SFXMint, RoClicks Skills y vexp; más plan de auditoría medible de assets/FPS. Tres referencias sociales, fuentes oficiales y límites. Un reel ofrece skill sin identificación verificable; no se incorpora como herramienta. Sin instalaciones ni pruebas de runtime.
