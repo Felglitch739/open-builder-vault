@@ -66,3 +66,7 @@
 ## 2026-12-26 · Animación de código y apps de motion
 
 - Nuevo comparativo de nueve skills y cinco editores visuales: alternativas locales, motor y licencias, límites gratuitos de export; se separan recursos confirmados, posibles y duplicados. Sin instalaciones ni gastos.
+
+## 2026-12-26 · Outliers y Trial Reels
+
+- Nota de investigación de formatos, mediana comparable y experimentos con contenido original; plantilla, prompt y métricas de Meta. No se publicaron reels ni se consultaron cuentas privadas.
