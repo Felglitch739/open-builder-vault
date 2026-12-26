@@ -17,4 +17,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Recetas de grid, navegación y vocabulario de efectos](design-recipes-grid-navigation.md)
 
+- [Diseño para agentes, tipografía, mockups y patrones de interacción](diseno-agentes-tipografia-interface-lineage.md)
+
 [← Inicio](../../README.md)
