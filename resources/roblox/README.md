@@ -19,4 +19,7 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Seguridad Roblox antes del lanzamiento](seguridad-prelanzamiento.md)
 
+- [Ropilot, SFXMint, RoClicks y vexp](roclicks-sfxmint-ropilot-vexp.md)
+- [Auditoría de FPS y assets 3D con evidencia](roblox-performance-3d-fps.md)
+
 [← Inicio](../../README.md)
