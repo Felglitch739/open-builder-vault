@@ -18,3 +18,8 @@
 ## 2026-12-25 · Diseño para agentes y patrones
 
 - Siete referencias revisadas: design.how, LS Graphics, Font Editors, Open Foundry, Designeer (consulta directa pendiente), Interface Lineage y libraries.dev (ya catalogado). Se añadió una nota con licencias, costes, limitaciones y criterios de uso.
+
+
+## 2026-12-25 · Figma Community
+
+- Cinco perfiles creativos identificados; cuatro con fuentes propias u oficiales corroboradas y uno pendiente de confirmación independiente. Añadida nota de estudio de motion, 3D, shaders e ilustración con advertencias de licencias.
