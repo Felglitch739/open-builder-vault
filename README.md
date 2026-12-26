@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 52 notas de research · biblioteca histórica incorporada y deduplicada.
+**Actualización del catálogo:** 53 notas de research · nuevos recursos de diseño y patrones de interacción.
 
 ## Explorar
 
