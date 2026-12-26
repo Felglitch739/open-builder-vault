@@ -7,3 +7,4 @@
 - Prompt vault, metodología, contribuciones y guía de seguridad.
 - La revisión fue documental; no se certifica funcionamiento ni seguridad de herramientas.
 
+- Mejoras de compatibilidad visual: atlas SVG consolidado, índices navegables aun si no cargan las imágenes.

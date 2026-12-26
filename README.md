@@ -11,22 +11,13 @@ Not another list of links. Research, practical context and a reason to use each 
 
 ## Explorar
 
-Haz clic en cada tarjeta para abrir su índice.
+<p align="center"><img src="assets/atlas.svg" alt="Seis módulos: agentes, UI/UX, video, audio, Roblox y marketing." width="100%"></p>
 
-<table>
-<tr>
-<td width="50%"><a href="resources/agent-skills/README.md"><img src="assets/agent-skills.svg" alt="Agent skills — Coding · QA · security" width="100%"></a></td>
-<td width="50%"><a href="resources/ui-ux/README.md"><img src="assets/ui-ux.svg" alt="UI / UX — Design systems · motion" width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="resources/video-motion/README.md"><img src="assets/video-motion.svg" alt="Video &amp; motion — Video · 3D · rendering" width="100%"></a></td>
-<td width="50%"><a href="resources/audio-transcription/README.md"><img src="assets/audio-transcription.svg" alt="Audio — SFX · captions · transcription" width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="resources/roblox/README.md"><img src="assets/roblox.svg" alt="Roblox Game Dev — Game feel · UI · Blender" width="100%"></a></td>
-<td width="50%"><a href="resources/marketing/README.md"><img src="assets/marketing.svg" alt="Marketing — Storytelling · hooks · growth" width="100%"></a></td>
-</tr>
-</table>
+| Directorio | Directorio |
+|:--|:--|
+| [01 · Agent skills →](resources/agent-skills/README.md) | [02 · UI / UX →](resources/ui-ux/README.md) |
+| [03 · Video & motion →](resources/video-motion/README.md) | [04 · Audio →](resources/audio-transcription/README.md) |
+| [05 · Roblox Game Dev →](resources/roblox/README.md) | [06 · Marketing →](resources/marketing/README.md) |
 
 ## Elige tu ruta
 
