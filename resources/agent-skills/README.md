@@ -19,6 +19,8 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Show My Code — documentación visual de codebases](show-my-code.md)
 
+- [Automatización y DevOps: skills oficiales](automation-devops-official-skills.md)
+
 ## Referencias adicionales
 
 - 2026-12-26: [carrusel de @workflow_aitools en Threads: 40 Antigravity skills](https://www.threads.com/@workflow_aitools/post/DhagUR-I65e). Comparadas las cinco diapositivas con las listas anteriores: las 40 etiquetas coinciden con las ya catalogadas (8 por categoría), incluidas las ambiguas. Es una segunda referencia, no una prueba ni una lista oficial de Google. No instalar duplicados.
