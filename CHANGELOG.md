@@ -70,3 +70,7 @@
 ## 2026-12-26 · Outliers y Trial Reels
 
 - Nota de investigación de formatos, mediana comparable y experimentos con contenido original; plantilla, prompt y métricas de Meta. No se publicaron reels ni se consultaron cuentas privadas.
+
+## 2026-12-26 · Roblox Discovery
+
+- Añadida nota de explore/expand, adquisición y métricas oficiales; «trust score» no verificado. Sin pruebas de runtime ni publicación de juegos.
