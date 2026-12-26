@@ -22,4 +22,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 - [Ropilot, SFXMint, RoClicks y vexp](roclicks-sfxmint-ropilot-vexp.md)
 - [Auditoría de FPS y assets 3D con evidencia](roblox-performance-3d-fps.md)
 
+- [Discovery: explore → expand y señales oficiales](roblox-discovery-explore-expand.md)
+
 [← Inicio](../../README.md)
