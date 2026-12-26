@@ -62,3 +62,7 @@
 ## 2026-12-26 · Audio, herramientas de agente y rendimiento Roblox
 
 - Dos notas: Ropilot, SFXMint, RoClicks Skills y vexp; más plan de auditoría medible de assets/FPS. Tres referencias sociales, fuentes oficiales y límites. Un reel ofrece skill sin identificación verificable; no se incorpora como herramienta. Sin instalaciones ni pruebas de runtime.
+
+## 2026-12-26 · Animación de código y apps de motion
+
+- Nuevo comparativo de nueve skills y cinco editores visuales: alternativas locales, motor y licencias, límites gratuitos de export; se separan recursos confirmados, posibles y duplicados. Sin instalaciones ni gastos.
