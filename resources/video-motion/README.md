@@ -26,4 +26,7 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Keyframes y Higgsfield: explainers y muestras creativas](keyframes-higgsfield-explainers.md)
 
+- [Nueve skills para animación con código](nueve-skills-animacion-codigo.md)
+- [Cinco apps de motion: exports y límites](apps-motion-gratis-limites.md)
+
 [← Inicio](../../README.md)
