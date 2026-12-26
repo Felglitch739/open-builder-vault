@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 62 notas de research · investigación de nichos y video en YouTube.
+**Actualización del catálogo:** 64 notas de research · SFX, VFX y rendimiento para Roblox.
 
 ## Explorar
 
