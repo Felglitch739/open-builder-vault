@@ -13,3 +13,8 @@
 
 - 69 entradas únicas de un catálogo previo; 6 ya documentadas; 59 añadidas agrupadas (58 candidatas/referencias y 1 HOLD); 4 sin corroboración primaria se omiten de la edición pública. No se instalaron dependencias ni se probaron herramientas.
 - Nueve notas de research nuevas (componentes, motion/3D, assets, arquitectura, dirección creativa, contexto/seguridad, READMEs, recetas de diseño, agentes remotos), más prompt de contexto. Fuentes primarias reconsultadas; corregidas licencias, dominio de 3dicons y estado de OmniRoute.
+
+
+## 2026-12-25 · Diseño para agentes y patrones
+
+- Siete referencias revisadas: design.how, LS Graphics, Font Editors, Open Foundry, Designeer (consulta directa pendiente), Interface Lineage y libraries.dev (ya catalogado). Se añadió una nota con licencias, costes, limitaciones y criterios de uso.
