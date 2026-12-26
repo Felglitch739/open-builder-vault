@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" role="img" aria-labelledby="title desc">
+<title id="title">Open Builder Vault</title><desc id="desc">Biblioteca de recursos para personas que diseñan, programan y crean.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#0B1017"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#334252" stroke-opacity=".5" stroke-width="1"/></pattern><linearGradient id="glow"><stop stop-color="#8BE4C5"/><stop offset="1" stop-color="#75A6FF"/></linearGradient></defs>
+<rect width="1040" height="340" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1038" height="338" rx="23" fill="url(#grid)" stroke="#2A3B4A"/>
+<path d="M704 0V340" stroke="#374B5A" stroke-dasharray="5 6"/><circle cx="44" cy="37" r="5" fill="#8BE4C5"/><text x="61" y="42" font-family="monospace" font-size="13" fill="#A6C4C5" letter-spacing="2">OPEN FIELD NOTES / 001</text>
+<text x="42" y="132" font-family="Arial,sans-serif" font-weight="bold" font-size="64" fill="#F5F8FB" letter-spacing="-3">OPEN BUILDER</text>
+<text x="40" y="207" font-family="Arial,sans-serif" font-weight="bold" font-size="82" fill="url(#glow)" letter-spacing="-4">VAULT.</text>
+<text x="44" y="252" font-family="Arial,sans-serif" font-size="19" fill="#C0CDD6">Research with care. Build with intent.</text>
+<text x="44" y="303" font-family="monospace" font-size="14" fill="#8599AC">43 NOTES  /  06 DOMAINS  /  MARKDOWN FIRST</text>
+<g transform="translate(747 65)"><rect x="0" y="0" width="243" height="208" rx="16" fill="#131F29" stroke="#375564"/>
+<path d="M50 38h75l22 25h46v105H50z" fill="#203E41" stroke="#8BE4C5" stroke-width="2" stroke-linejoin="round"/>
+<rect x="64" y="83" width="115" height="63" rx="9" fill="#0D1924" stroke="#8BE4C5"/>
+<path d="M81 110h82M81 123h55" stroke="#8BE4C5" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<circle cx="193" cy="38" r="4" fill="#8BE4C5"/><text x="18" y="190" font-family="monospace" font-size="11" fill="#A6C4C5">KNOWLEDGE / REUSABLE</text></g>
+</svg>
