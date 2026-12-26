@@ -24,4 +24,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Gemini Tasks + HyperFrames, FFmpeg y Whisper](gemini-tasks-hyperframes-workflow.md)
 
+- [Keyframes y Higgsfield: explainers y muestras creativas](keyframes-higgsfield-explainers.md)
+
 [← Inicio](../../README.md)
