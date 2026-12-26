@@ -23,3 +23,8 @@
 ## 2026-12-25 · Figma Community
 
 - Cinco perfiles creativos identificados; cuatro con fuentes propias u oficiales corroboradas y uno pendiente de confirmación independiente. Añadida nota de estudio de motion, 3D, shaders e ilustración con advertencias de licencias.
+
+
+## 2026-12-26 · Verificación de duplicados
+
+- 2026-12-26: [carrusel de @workflow_aitools en Threads: 40 Antigravity skills](https://www.threads.com/@workflow_aitools/post/DhagUR-I65e). Comparadas las cinco diapositivas con las listas anteriores: las 40 etiquetas coinciden con las ya catalogadas (8 por categoría), incluidas las ambiguas. Es una segunda referencia, no una prueba ni una lista oficial de Google. No instalar duplicados.
