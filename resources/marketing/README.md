@@ -6,4 +6,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [NexLev y producción de YouTube con IA](nexlev-youtube-research-ia.md)
 
+- [Encontrar outliers y experimentar con Trial Reels](reels-outliers-trial-experimentos.md)
+
 [← Inicio](../../README.md)
