@@ -33,3 +33,8 @@
 ## 2026-12-26 · Show My Code
 
 - Añadida una skill de documentación visual de arquitectura: mapa interactivo, PDF y video; requisitos, privacidad y diferencia entre lo anunciado y SKILL.md verificados documentalmente.
+
+
+## 2026-12-26 · Animación y diseño de juegos
+
+- Añadidas dos notas: 16 repos de animación, ilustración y motion (Anime.js y Motion ya catalogados); y propuestas de progresión/retorno responsable inspiradas en un reel sobre Grow a Garden. Fuentes oficiales, requisitos, limitaciones y licencias; no se ejecutaron herramientas ni modificaron juegos.
