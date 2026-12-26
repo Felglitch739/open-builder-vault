@@ -43,3 +43,8 @@
 ## 2026-12-26 · Seguridad y automatización
 
 - Añadidos checklist defensivo de Roblox para pre-lanzamiento y cuatro paquetes oficiales de skills de automatización/DevOps. La lista de 48 del reel no se pudo recuperar completa; se registran sólo los recursos confirmados e investigados sin instalaciones.
+
+
+## 2026-12-26 · Gemini Tasks y motion
+
+- Añadida nota de workflow con HyperFrames/FFmpeg/Whisper ya catalogados; contrastados requisitos de Tasks, importación de skills y limitaciones de render. Incluye prompt original; no se garantiza render gratuito ni se ejecutó el proceso.
