@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 67 notas de research · estrategia de outliers y Trial Reels.
+**Actualización del catálogo:** 68 notas de research · señales oficiales de Roblox Discovery.
 
 ## Explorar
 
