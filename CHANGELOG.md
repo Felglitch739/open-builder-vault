@@ -48,3 +48,8 @@
 ## 2026-12-26 · Gemini Tasks y motion
 
 - Añadida nota de workflow con HyperFrames/FFmpeg/Whisper ya catalogados; contrastados requisitos de Tasks, importación de skills y limitaciones de render. Incluye prompt original; no se garantiza render gratuito ni se ejecutó el proceso.
+
+
+## 2026-12-26 · Keyframes y muestras creativas
+
+- Comparación documental de Keyframes comercial frente a herramientas ya catalogadas; ejemplo de muestra profesional con Higgsfield. Se distinguen costes, límites y contenido promocional de evidencia independiente.
