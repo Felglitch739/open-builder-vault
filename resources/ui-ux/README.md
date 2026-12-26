@@ -19,4 +19,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Diseño para agentes, tipografía, mockups y patrones de interacción](diseno-agentes-tipografia-interface-lineage.md)
 
+- [Figma Community: creadores de motion, ilustración y shaders](figma-community-creadores-motion-shaders.md)
+
 [← Inicio](../../README.md)
