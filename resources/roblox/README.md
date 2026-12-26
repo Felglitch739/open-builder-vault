@@ -17,4 +17,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Grow a Garden: progresión, eventos y retorno voluntario](grow-a-garden-progresion-retencion.md)
 
+- [Seguridad Roblox antes del lanzamiento](seguridad-prelanzamiento.md)
+
 [← Inicio](../../README.md)
