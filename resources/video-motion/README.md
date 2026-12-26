@@ -20,4 +20,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Motion web, 3D y scroll — motores y complementos](motion-web-3d-scroll.md)
 
+- [Animación 2D, IA, sprites e interpolación](animacion-2d-ia-sprites.md)
+
 [← Inicio](../../README.md)
