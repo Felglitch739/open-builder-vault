@@ -24,4 +24,12 @@ status: research
 
 Fuentes técnicas: [Retención](https://create.roblox.com/docs/production/analytics/retention), [Onboarding](https://create.roblox.com/docs/production/game-design/onboarding), [Experimentos](https://create.roblox.com/docs/production/experiments). El playbook de 100 trucos ofrecido por el autor no se obtuvo; no se interactuó con su cuenta.
 
+## Caso adicional: Fish in the Sinkhole (26 dic 2026)
+
+[Reel del juego](https://www.instagram.com/reel/Dha2fRsx_mL/): se observan un medidor de lanzamiento, gestos durante la pesca, una escena de cueva de cristales con VFX y un gran indicador de luck. La publicación anuncia una criatura de Año Nuevo y códigos de canje; el clip se apoya en el contraste entre una captura pequeña y la sorpresa visual del resultado. No se verificaron el balance, probabilidades, funcionamiento de códigos, disponibilidad ni métricas del juego.
+
+Lección: una acción activa y feedback visual progresivo pueden convertir una recompensa en un momento memorable; que la minipartida sea entretenida también con los resultados comunes. Para contenido estacional, dar un reto accesible, un calendario honesto y una alternativa asequible si alguien no puede jugar durante el evento. No reproducir assets, interfaz ni cifras infladas de luck. Para marketing, grabar una captura real de la acción y dejar visible el resultado, sin simular rarezas falsas o copiar el audio del reel.
+
+[Guía oficial de actualizaciones de contenido](https://create.roblox.com/docs/production/game-design/content-updates) · [Monetización responsable y reglas de azar](https://create.roblox.com/docs/production/monetization). Si se ofreciera suerte pagada u otros modificadores de probabilidades, consultar las reglas de artículos aleatorios de pago y restricciones regionales; preferir recompensas gratuitas o deterministas.
+
 [← Índice](README.md) · [Inicio](../../README.md)
