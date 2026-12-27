@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-26
+reviewed_through: 2026-12-27
 status: research
 ---
 
@@ -28,5 +28,21 @@ Hipótesis de diseño: los espacios conocidos reducen el aprendizaje, una parcel
 - Expandir biomas y variedad solo después de validar el loop; evitar mecánicas coercitivas, clones indistinguibles, esperas arbitrarias y contenido sin función.
 
 Fuentes: [Core loops](https://create.roblox.com/docs/production/game-design/core-loops), [Design for Roblox](https://create.roblox.com/docs/production/game-design/design-for-roblox), [Prototyping](https://create.roblox.com/docs/production/game-design/prototyping).
+
+## Diseño de tienda: efecto señuelo y precios claros (27 dic 2026)
+
+Fuente: [@yelik.dev, Decoy pack (1 nov)](https://www.instagram.com/reel/DfMZ9Wkuupd/). El reel compara dos tiendas de gemas con distinta presentación de paquetes y sugiere agregar uno deliberadamente menos conveniente para orientar la preferencia hacia otro. No aporta datos de conversión, muestra representativa ni prueba causal en Roblox.
+
+**Qué sí está respaldado:** el [estudio de Huber, Payne y Puto (1982)](https://people.duke.edu/~jch8/bio/Papers/Huber%20Payne%20Puto%201982%20JoCR.pdf) describe un efecto de atracción: el contexto de comparación puede cambiar las preferencias. El experimento no valida las cifras o reglas de precio del reel ni predice ingresos de un juego. La relación cantidad/Robux es una medida de valor por unidad, no equivale automáticamente a la mejor opción para cada necesidad; un paquete individual con más cantidad y mayor precio no necesariamente está estrictamente dominado.
+
+**Recomendación de producto:** no introducir ofertas artificialmente malas para presionar compras, especialmente con audiencia joven. Sí aprovechar la comparación clara y útil:
+- Mostrar todos los paquetes reales lado a lado (adaptados a móvil), cantidad, precio completo y rendimiento por unidad; no esconder el paquete pequeño.
+- Usar una etiqueta de mayor valor por Robux únicamente cuando la relación sea comprobable para el precio que ve el jugador, incluyendo precios regionales. Si un paquete es menor en coste total y suficiente para el jugador, debe seguir siendo fácil de elegir. No afirmar ahorro respecto de precios ficticios.
+- Consultar [precios regionales de Roblox](https://create.roblox.com/docs/production/monetization/regional-pricing); obtener precios a tiempo de ejecución y comprobar coherencia con el prompt oficial de compra, no fijar cifras en el UI.
+- Mostrar compras sólo por intención explícita del jugador, posibilidad real de cancelar y ninguna urgencia falsa. Gameplay satisfactorio para quien no compra; preferir cosméticos/expansiones deterministas que expliquen claramente qué otorgan. Si hay artículos aleatorios pagados, aplicar reglas/eligibilidad y odds oficiales.
+- [Developer Products](https://create.roblox.com/docs/production/monetization/developer-products): confirmar por ProcessReceipt en servidor, registrar recibo idempotente y entregar exactamente una vez; no conceder producto por el evento de cierre del diálogo.
+- Probar comprensión de cantidad, precio y beneficio con maquetas sin compras reales; además de ingresos, medir satisfacción, devoluciones/quejas, cancelaciones y errores, sin perfiles de menores ni experimentos de presión.
+
+**Fuente normativa primaria:** [Monetización Roblox Creator Hub](https://create.roblox.com/docs/production/monetization). Roblox requiere que el gasto sea una elección deliberada e informada. No se solicitó el checklist del autor por comentario, no se modificaron precios ni se compró nada.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
