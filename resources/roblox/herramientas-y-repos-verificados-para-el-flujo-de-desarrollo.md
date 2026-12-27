@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-27
 status: research
 ---
 
@@ -21,5 +21,18 @@ status: research
 [ProfileStore (MadStudioRoblox/ProfileStore) — Apache-2.0, módulo de servidor para persistencia de progreso con guardado periódico y bloqueo de sesión. Alternativa actual del mismo autor a ProfileService, que ya no se mantiene. Evaluar si su sistema de guardado no está resuelto; fijar versión, validar recuperación y probar con datos de desarrollo.](https://github.com/MadStudioRoblox/ProfileStore)
 
 Estado: revisión documental y repos originales, no se instalaron ni se ejecutaron herramientas. Prioridad práctica: FTUE + feedback visual primero, persistencia y seguridad antes de publicar, MCP/Rojo según el flujo actual. 
+
+## Toolchain de Claude/Codex para Roblox (27 dic 2026)
+
+[Carrusel @vynnstudiorbx](https://www.tiktok.com/@vynnstudiorbx/photo/7716293755392773398) (parte 2). Cuatro herramientas distintas observadas: Studio MCP, Rojo, Luau LSP y Lune. Las dos primeras ya se documentaron arriba; no reemplazarlas ni reinstalarlas sin motivo.
+
+| Recurso | Función real | Verificación y límite |
+|---|---|---|
+| [Luau Language Server](https://github.com/JohnnyMorganz/luau-lsp) | Diagnósticos, autocompletado, tipos de Roblox y resolución de require mediante sourcemap Rojo; CLI de análisis en CI, no sólo extensión del editor. | MIT, bins Windows y extensión VS Code/OpenVSX. Configurar plataforma Roblox y sourcemap; comprobar .luaurc actual y definiciones. Detecta ciertos errores de tipo/lint, no verifica lógica, seguridad ni comportamiento real. |
+| [Lune](https://github.com/lune-org/lune) | Runtime Luau independiente: ejecutar tests de funciones puras, automatizar tareas y manipular copias de place/model files. | MPL-2.0. [Instalación oficial](https://lune-org.github.io/docs/getting-started/1-installation/), opciones Windows y Rokit. No simula todo Roblox: servicios reales, remotes, UI, física y persistencia necesitan Studio/playtest. |
+
+**Prueba incremental:** ejecutar `git status --short`, `rojo --version`, `luau-lsp --version`, `lune --version` (si existen), inspeccionar manifiesto de herramientas y configuración; no instalar automáticamente. Si hay Rojo y falta mapa, verificar ruta del .project.json y generar `rojo sourcemap default.project.json --output sourcemap.json` (si coincide con la estructura). Configurar las definiciones Roblox y probar `luau-lsp analyze --help`; usar la sintaxis de su versión para análisis de archivos, corregir advertencias reales sin migración masiva a strict. Para Lune fijar versión en gestor actual o binario revisado, escribir tests puros de módulos sin dependencia de DataModel o mock explícito, ejecutar `lune run tests/smoke.luau` cuando exista ese archivo. No editar places de producción por script, usar copias. Volver a Studio MCP para verificar integraciones, logs, móvil y dos clientes. Una prueba de Lune verde no valida todo un juego.
+
+[Configuración de sourcemaps y editores](https://github.com/JohnnyMorganz/luau-lsp/blob/main/editors/README.md), [comandos Lune](https://lune-org.github.io/docs/getting-started/2-command-line-usage/), [MCP oficial Roblox](https://create.roblox.com/docs/studio/mcp).
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
