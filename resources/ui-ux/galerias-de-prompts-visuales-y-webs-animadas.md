@@ -1,6 +1,6 @@
 ---
 category: ui-ux
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-28
 status: research
 ---
 
@@ -23,5 +23,14 @@ status: research
 [Ver detalles actuales de condiciones y límites de AnimatedWebs antes de usar su catálogo comercialmente.](https://animatedwebs.com/answers/pricing-licensing)
 
 Cómo aprovecharlo: elegir referencias con una intención específica (hero, ritmo de scroll, narrativa o transición), extraer principios y convertirlos en un brief original con tus tokens, contenido real y stack. Preferir los prompts gratuitos autorizados, no copiar diseños premium sin licencia. Para portafolios: referencias de storytelling con capítulos y animación sutil; para SaaS y prototipos de clientes: un hero claro y rápido que lleva a la acción; no rehacer el producto alrededor de un efecto. Antes de publicar, probar responsive, teclado, contraste, reduced motion y rendimiento. Todos los datos de precio/acceso son informativos al 25 dic 2026.
+
+## Motionix — 28 dic 2026
+
+- [Fuente: @code_zenith.ai / @zenithbuilds.studio, carrusel 26 dic](https://www.instagram.com/p/DhcEqD5o-Bl/?img_index=6). La lámina compartida muestra Momo Portfolio, un hero de tipografía expresiva, stickers y personaje. El post promociona plantillas y prompts listos para pegar; el detalle específico de Momo no pudo verificarse en la web oficial.
+- [Motionix](https://www.motionix.app/) es una biblioteca de referencias, prompts y secciones/componentes, no un motor de animación, una skill ni un generador autónomo. La página menciona Claude, Codex, Cursor, Lovable, Bolt y v0. No se probó un prompt, el código descargable ni su compatibilidad en runtime.
+- [Precios](https://www.motionix.app/pricing) al 28 dic: USD 29/mes (4 prompts premium nuevos por siete días móviles), 129/año, 299 lifetime (mientras opere el servicio). Hay algunos recursos gratuitos; copiar requiere cuenta.
+- [Términos](https://www.motionix.app/terms) — los planes pagados permiten uso propio y comercial bajo licencia limitada; no redistribuir los prompts, los archivos descargados ni los materiales promocionales. Comprobar condiciones específicas de las entradas gratuitas. No recopilar masivamente ni publicar material propietario en una vault.
+- [Reembolsos](https://www.motionix.app/refund-policy): habitualmente compras digitales finales, con excepciones específicas. No pagar sólo para explorar.
+- Prioridad media como referencia; empezar por recursos visibles/gratuitos. Traducir el ritmo, jerarquía, uso de color y capas a un diseño propio, no copiar el prompt/hero de Momo ni sustituir arquitectura existente por un solo HTML. Probar mobile, accesibilidad, carga, reduced motion y CTA. 
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
