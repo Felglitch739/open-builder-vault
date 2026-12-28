@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-28
 status: research
 ---
 
@@ -25,5 +25,24 @@ Prompt reutilizable para Codex: Antes de tocar código, mira las capturas de ref
 [Documentación de posiciones, dimensiones y layout.](https://create.roblox.com/docs/ui/position-and-size)
 
 [Documentación del control con gamepad.](https://create.roblox.com/docs/input/gamepad)
+
+## Framewisp: animar desde el diseño con tags — 28 dic 2026
+
+[Fuente: @phox_dev, reel 21 sep 2026](https://www.instagram.com/reel/DdkCWaDpjIc/). Demuestra una tienda de gamepasses donde sufijos de capa definen efectos sin escribirlos manualmente. [Framewisp](https://framewisp.com/) ya está en el radar; actualizar la evaluación, no duplicar. La documentación confirma que genera LocalScripts: no es literalmente UI sin scripts ni sustituye código de juego.
+
+| Tag ([referencia oficial](https://framewisp.com/docs)) | Comportamiento |
+|---|---|
+| `_smooth` | Respuesta elástica al hover/presión y sonidos configurables. |
+| `_lean` | Inclina un icono al entrar en su botón padre sin capturar clicks. |
+| `_jelly` | Oscilación suave, con fases independientes por capa. |
+| `_gleam` | Reflejo que atraviesa texto o su silueta. |
+| `_fall` | Copias animadas dentro de un escenario recortado. |
+| `_close` | Oculta el panel correspondiente. |
+
+- El [sitio oficial](https://framewisp.com/) confirma 15 conversiones/día en Free (hasta 1,000 imágenes por diseño), layout estático/scroll/grid. **Motion y botones son Pro**, USD 5/mes anunciado, con prueba Pro de 7 días sin tarjeta. No comprar, instalar ni iniciar prueba automáticamente. El reel de septiembre anuncia el plugin gratis, no acceso gratuito a todos los efectos.
+- [Términos](https://framewisp.com/terms): conversión con servicio externo y autorización de Roblox para subir imágenes; opción de uso de diseños para entrenar IA debe quedar desactivada. No pasar llaves de grupo/Open Cloud o proyectos confidenciales; revisar exportación y permisos. Autolayout/constraints de Figma y algunos efectos no se traducen nativamente; verificar escalado y Play real. No se probó el plugin.
+- **Recomendación: técnica reutilizable sin dependencia.** Crear un registro de efectos nativos por tag (p.ej. `MotionPress`, `MotionSelect`, `MotionReveal`) o atributos definidos sobre componentes existentes, no depender de nombres de capas que artistas renombren. [CollectionService](https://create.roblox.com/docs/reference/engine/classes/CollectionService), [TweenService](https://create.roblox.com/docs/reference/engine/classes/TweenService), [UIScale](https://create.roblox.com/docs/reference/engine/classes/UIScale), [GuiButton.Activated](https://create.roblox.com/docs/reference/engine/classes/GuiButton) para mouse/touch/gamepad. Centralizar cleanup, cancelar el tween anterior, restablecer escala/rotación, pausar fuera de vista y reducir movimiento. No conectar compras/recompensas a hover ni duplicar handlers; estados de éxito sólo después de confirmación del servidor.
+- Piloto: 1 botón y 1 tarjeta (presión y retorno, foco para gamepad, feedback de éxito real, clic fallido y navegación). Probar mouse, táctil y gamepad, pantalla pequeña, apertura/cierre repetidos y rendimiento antes de aplicar al resto de la UI; evitar efectos continuos agresivos en tiendas.
+
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
