@@ -88,3 +88,7 @@
 - Ampliada Framewisp: seis tags de motion, alcance de la capa Pro y alternativa nativa reutilizable con CollectionService/TweenService. Sin instalar ni modificar juegos.
 
 - Ampliada la nota de Marketing Skills con Marketing Council, selección de skills y contexto de producto, sin duplicar ni instalar el repositorio.
+
+## 2026-12-28 · Cerrar MVP, probar, medir e iterar Roblox
+
+- Revisión visual de [@oksitaine](https://www.instagram.com/reel/DhaHqjKyrr1/) y documentación oficial Discovery, Acquisition y Retention: checklist de MVP, pruebas con jugadores nuevos y diagnóstico de resultados antes de invertir en anuncios. Se amplió la nota existente de jugabilidad/descubrimiento, sin agregar herramientas duplicadas.
