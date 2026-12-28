@@ -8,4 +8,6 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Encontrar outliers y experimentar con Trial Reels](reels-outliers-trial-experimentos.md)
 
+- [Duolingo: hábitos, retención y gamificación con propósito](duolingo-habitos-retencion-gamificacion.md)
+
 [← Inicio](../../README.md)
