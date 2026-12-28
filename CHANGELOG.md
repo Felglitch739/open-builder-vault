@@ -78,3 +78,5 @@
 ## 2026-12-28 · Hábitos y retención
 
 - Nueva nota sobre Duolingo y sus experimentos de rachas, sesiones breves, pausas y motivación. Fuentes oficiales y recomendaciones de diseño responsable. 69 notas; sin cambios de código ni instalaciones.
+
+- Motionix añadido a la nota de galerías visuales: referencia, precios, límites y licencia oficial. Sin duplicar la nota ni copiar prompts.
