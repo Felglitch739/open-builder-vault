@@ -74,3 +74,7 @@
 ## 2026-12-26 · Roblox Discovery
 
 - Añadida nota de explore/expand, adquisición y métricas oficiales; «trust score» no verificado. Sin pruebas de runtime ni publicación de juegos.
+
+## 2026-12-28 · Hábitos y retención
+
+- Nueva nota sobre Duolingo y sus experimentos de rachas, sesiones breves, pausas y motivación. Fuentes oficiales y recomendaciones de diseño responsable. 69 notas; sin cambios de código ni instalaciones.
