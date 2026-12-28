@@ -84,3 +84,5 @@
 - DesignMe.dev MIT (UI de agentes) y método de referencias Mobbin → agente → Figma → código, añadidos a la biblioteca comparada; sin instalaciones ni cambios de producto.
 
 - Añadidos Pixlpin, Dedly y Prompt Motion a las galerías de referencia; 60fps repetido. Límites de MCP, free/pro, derechos y uso de referencias, sin instalar ni suscribirse.
+
+- Ampliada Framewisp: seis tags de motion, alcance de la capa Pro y alternativa nativa reutilizable con CollectionService/TweenService. Sin instalar ni modificar juegos.
