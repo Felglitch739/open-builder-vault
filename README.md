@@ -9,7 +9,7 @@ Not another list of links. Research, practical context and a reason to use each 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 68 notas de research · señales oficiales de Roblox Discovery.
+**Actualización del catálogo:** 69 notas de research · hábitos, retención y gamificación con propósito.
 
 ## Explorar
 
