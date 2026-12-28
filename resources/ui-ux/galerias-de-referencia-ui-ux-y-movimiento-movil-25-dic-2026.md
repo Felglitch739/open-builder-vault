@@ -1,6 +1,6 @@
 ---
 category: ui-ux
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-28
 status: research
 ---
 
@@ -23,5 +23,17 @@ status: research
 [5. Landdding — galería de landings y templates con categorías Portfolio, SaaS, Gaming, Service, etc.; ver ejemplos públicos y comparar estructura/copy, no presumir licencia de plantillas. Útil para SaaS y micrositios de clientes.](https://landdding.com/)
 
 Uso recomendado: 60fps para cómo se mueve una interfaz, Landbook/Landdding para jerarquía y composición de páginas, Recent para dirección visual transversal; complementar AnimatedWebs y MotionSites (ya catalogados) al convertir referencias en código. Los cinco sitios están documentados; 4 nuevos y SceneAI repetido. Ninguna suscripción/instalación realizada.
+
+## Cuatro galerías de motion UI — 28 dic 2026
+
+[Fuente: Ui.martin, reel en Facebook](https://www.facebook.com/reel/1520343553527083). Cuatro recursos identificados por descripción y comprobados en sus sitios, uno repetido (60fps.design).
+
+- **[Pixlpin](https://pixlpin.com/) — alta prioridad.** Biblioteca de referencia, pantallas y flujos de productos reales, UI, sitios, branding y clips de motion. [Acceso](https://pixlpin.com/info): navegación sin cuenta limitada a primeras capturas y 40 resultados por página, cuenta gratuita amplía acceso. [MCP oficial](https://pixlpin.com/mcp) compatible según proveedor con Claude Code, Codex y otros clientes; Free sin tarjeta (2 consultas/día, máximo 20 pantallas), Pro 40 consultas/día desde USD 7.88/mes facturado anualmente. Sólo retorna pantallas y flujos, **no motion ni activos**; acceso descrito por proveedor como lectura y consultas de búsqueda. Verificar condiciones/privacidad y no enviar información sensible. Para empezar, la galería manual es suficiente. [Galería de Duolingo](https://pixlpin.com/apps/duolingo) anuncia más de 850 pantallas y 170 flujos.
+- **[Dedly](https://dedly.co/) — alta prioridad para microinteracciones.** Galería con autor original acreditado, casos de onboarding, badges, rachas, botones, navegación, contadores y transiciones. Revisada directamente en navegador: se vieron las referencias y [planes](https://dedly.co/#pricing). Algunos clips no reproducían en el navegador remoto; el sitio afirma que se puede copiar el prompt Motion sin cuenta. Ofrece Pro €9/mes (€108 anual) y Max €19/mes (€228 anual); Blocks/Flow y código en Pro, exportaciones en Max, MCP anunciado como próximamente. Según [ficha de UIArchives](https://uiarchives.com/resources/dedly), hay formatos React/Motion, SwiftUI, React Native/Reanimated y CSS; verificar formato específico en el sitio antes de usar. No se probó un prompt ni el código. No considerar los clips ni otros diseños activos libres de derechos.
+- **[Prompt Motion](https://prompt-motion.com/) — alta prioridad para video.** Galería gratuita de videos de motion y prompts/skills acreditados, útil para cinética tipográfica, UI, gráficas, transiciones y explainers hechos con agentes. [Personalizador gratuito](https://prompt-motion.com/customize). [Pro](https://prompt-motion.com/pro) anunciado en lista de espera a USD 19/mes o 149/año; sin fecha de apertura confirmada al revisar. [Términos](https://prompt-motion.com/terms): el material de los creadores conserva sus derechos; la galería permite probar los prompts, no concede licencia general de redistribución o reutilización comercial de sus obras. No copiar música, animaciones o assets ajenos; adaptar el lenguaje de movimiento a escenas, marca y contenidos originales. No descargar ni instalar skills sin leer el origen.
+- **[60fps.design](https://60fps.design/)** — ya catalogado en esta nota; fuente para timings de UI móvil, no duplicar.
+
+**Método:** seleccionar una sola interacción, describir entrada → feedback → salida, duración y easing, geometría, estado de error/reduced motion; convertir a una especificación original, implementar en el stack existente y comparar grabaciones en móvil/dispositivo real. Para video, usar referencias del ritmo y estructura de escenas, no reconstruir el contenido audiovisual protegido.
+
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
