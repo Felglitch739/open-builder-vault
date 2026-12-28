@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-27
+reviewed_through: 2026-12-28
 status: research
 ---
 
@@ -44,5 +44,16 @@ Fuente: [@yelik.dev, Decoy pack (1 nov)](https://www.instagram.com/reel/DfMZ9Wku
 - Probar comprensión de cantidad, precio y beneficio con maquetas sin compras reales; además de ingresos, medir satisfacción, devoluciones/quejas, cancelaciones y errores, sin perfiles de menores ni experimentos de presión.
 
 **Fuente normativa primaria:** [Monetización Roblox Creator Hub](https://create.roblox.com/docs/production/monetization). Roblox requiere que el gasto sea una elección deliberada e informada. No se solicitó el checklist del autor por comentario, no se modificaron precios ni se compró nada.
+
+## Lanzar y aprender en vez de acumular prototipos (28 dic 2026)
+
+Fuente: [@oksitaine, 26 dic](https://www.instagram.com/reel/DhaHqjKyrr1/). El reel plantea que la facilidad de empezar con IA no elimina la dificultad de terminar; muestra tendencias del mercado, ejemplos de prototipos, promoción inicial y perseverancia tras un lanzamiento fallido. Revisión visual por muestras de un video de 2:42, sin transcripción completa: los siguientes son **criterios prácticos derivados**, no cita literal de sus cuatro puntos. Las cifras y ejemplos individuales del reel no se verificaron y no son pronósticos de éxito.
+
+1. Cerrar un MVP jugable: una acción central, recompensa comprensible, un siguiente objetivo, guardado y controles de teléfono. No agregar mundos o sistemas que impidan terminar el primero.
+2. Usar IA como herramienta de ejecución y revisión, no como sustituto del criterio de diseño: revisar diffs, verificar en Studio y pedir feedback a jugadores nuevos. Estudiar juegos de la categoría para hallar una diferencia real, no copiar sus assets, títulos ni UI.
+3. Hacer pruebas con jugadores antes de pagar tráfico: cinco jugadores nuevos sin instrucciones del creador como primera muestra cualitativa; registrar dónde se pierden, tiempo a primera recompensa, segundo ciclo voluntario, errores y FPS. Si luego se autoriza una campaña pequeña, fijar presupuesto, hipótesis y condición de pausa antes de gastar.
+4. Tras un resultado flojo, distinguir exposición (impresiones), conversión (play-through), onboarding (embudo), satisfacción (sesión y retorno D1/D7) y fallos técnicos. Corregir el cuello de botella, repetir el test y comparar cohortes similares; no interpretar un único flop como prueba de inviabilidad ni sostener un proyecto indefinidamente sin evidencia.
+
+**Verificado con documentación primaria:** [Discovery](https://create.roblox.com/docs/discovery) señala que anuncios y fuentes externas pueden facilitar la consideración inicial, pero el ranking orgánico de Recommended for You depende de los usuarios adquiridos por ese propio canal. [Acquisition](https://create.roblox.com/docs/production/analytics/acquisition) aconseja mejorar retención y engagement antes de adquirir más usuarios; [Retention](https://create.roblox.com/docs/production/analytics/retention) permite comparar cohortes y analizar FTUE. Los anuncios no garantizan distribución, y los juegos pequeños no quedan excluidos por su tamaño: las señales se calculan por usuario. No se recomienda pagar anuncios sin pruebas ni prometer viralidad.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
