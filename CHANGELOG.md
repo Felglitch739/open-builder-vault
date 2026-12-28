@@ -86,3 +86,5 @@
 - Añadidos Pixlpin, Dedly y Prompt Motion a las galerías de referencia; 60fps repetido. Límites de MCP, free/pro, derechos y uso de referencias, sin instalar ni suscribirse.
 
 - Ampliada Framewisp: seis tags de motion, alcance de la capa Pro y alternativa nativa reutilizable con CollectionService/TweenService. Sin instalar ni modificar juegos.
+
+- Ampliada la nota de Marketing Skills con Marketing Council, selección de skills y contexto de producto, sin duplicar ni instalar el repositorio.
