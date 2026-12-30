@@ -5,6 +5,8 @@ status: research
 ---
 # Roblox: auditoría de FPS y assets 3D con evidencia
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [MicroProfiler](../../catalog/roblox/analitica.md#ficha-microprofiler)
 <!-- catalog:end -->

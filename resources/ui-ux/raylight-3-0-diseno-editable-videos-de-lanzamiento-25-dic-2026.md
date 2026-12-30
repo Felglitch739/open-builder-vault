@@ -6,6 +6,8 @@ status: research
 
 # Raylight 3.0 / diseño editable + videos de lanzamiento (25 dic 2026)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Raylight 3.0](../../catalog/ui-ux/prototipo.md#ficha-raylight-3-0) · [Raylight MCP](../../catalog/ui-ux/prototipo.md#ficha-raylight-mcp)
 <!-- catalog:end -->

@@ -6,6 +6,8 @@ status: research
 
 # Antigravity Remote Agents y automatización con límites
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Remote Agents](../../catalog/agent-skills/plan.md#ficha-remote-agents)
 <!-- catalog:end -->

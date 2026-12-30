@@ -6,6 +6,8 @@ status: research
 
 # Awesome Claude Video Skills / Directorio de referencias
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Awesome Claude Video Skills](../../catalog/video-motion/componer.md#ficha-awesome-claude-video-skills)
 <!-- catalog:end -->

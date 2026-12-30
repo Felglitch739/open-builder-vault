@@ -5,6 +5,8 @@ status: research
 ---
 # Duolingo: hábitos, retención y gamificación con propósito
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Duolingo · Rachas](../../catalog/marketing/retencion.md#ficha-duolingo-rachas)
 <!-- catalog:end -->

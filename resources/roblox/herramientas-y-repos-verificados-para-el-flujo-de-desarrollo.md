@@ -6,6 +6,8 @@ status: research
 
 # Herramientas y repos verificados para el flujo de desarrollo
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 26 fichas con imágenes</summary>

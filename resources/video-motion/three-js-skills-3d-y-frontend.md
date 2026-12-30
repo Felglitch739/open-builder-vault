@@ -6,6 +6,8 @@ status: research
 
 # Three.js Skills / 3D y frontend
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Three.js Skills](../../catalog/video-motion/escenas.md#ficha-three-js-skills)
 <!-- catalog:end -->

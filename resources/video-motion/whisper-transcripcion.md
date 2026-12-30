@@ -6,6 +6,8 @@ status: research
 
 # Whisper / Transcripción
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Whisper](../../catalog/audio-transcription/voz.md#ficha-whisper)
 <!-- catalog:end -->

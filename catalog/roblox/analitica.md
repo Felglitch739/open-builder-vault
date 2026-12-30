@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/roblox/README.md"><img src="../../assets/catalog/roblox/analitica-title.svg" width="600" alt="Medir y experimentar"></a>
+
 [← Roblox Game Dev](../../resources/roblox/README.md) · [A–Z](../README.md) · [Anterior](sonido.md) · [Siguiente →](publicar.md)
 
-# Medir y experimentar
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 6 fichas</summary>
 
 [AnalyticsService](#ficha-analyticsservice) · [MicroProfiler](#ficha-microprofiler) · [Retención](#ficha-retencion) · [Onboarding](#ficha-onboarding) · [Experimentos](#ficha-experimentos) · [Funnel Events](#ficha-funnel-events)
 
+</details>
+
 <a id="ficha-analyticsservice"></a>
 
-### 01 · AnalyticsService
+## 01 · AnalyticsService
 
 <a href="https://create.roblox.com/docs/reference/engine/classes/AnalyticsService"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · AnalyticsService"></a>
 
@@ -24,7 +29,7 @@ API para registrar eventos de analítica de juego.
 
 <a id="ficha-microprofiler"></a>
 
-### 02 · MicroProfiler
+## 02 · MicroProfiler
 
 <a href="https://create.roblox.com/docs/performance-optimization/microprofiler"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · MicroProfiler"></a>
 
@@ -40,7 +45,7 @@ Perfilador de Roblox para localizar trabajo costoso del juego.
 
 <a id="ficha-retencion"></a>
 
-### 03 · Retención
+## 03 · Retención
 
 <a href="https://create.roblox.com/docs/production/analytics/retention"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Retención"></a>
 
@@ -56,7 +61,7 @@ Guía para revisar retención de jugadores por cohorte y periodo.
 
 <a id="ficha-onboarding"></a>
 
-### 04 · Onboarding
+## 04 · Onboarding
 
 <a href="https://create.roblox.com/docs/production/game-design/onboarding"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Onboarding"></a>
 
@@ -72,7 +77,7 @@ Ayuda a estructurar la primera experiencia del jugador.
 
 <a id="ficha-experimentos"></a>
 
-### 05 · Experimentos
+## 05 · Experimentos
 
 <a href="https://create.roblox.com/docs/production/experiments"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Experimentos"></a>
 
@@ -88,7 +93,7 @@ Documenta experimentos de producto en Roblox.
 
 <a id="ficha-funnel-events"></a>
 
-### 06 · Funnel Events
+## 06 · Funnel Events
 
 <a href="https://create.roblox.com/docs/production/analytics/funnel-events"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Funnel Events"></a>
 

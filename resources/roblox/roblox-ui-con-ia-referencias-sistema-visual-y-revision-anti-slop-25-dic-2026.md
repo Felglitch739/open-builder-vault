@@ -6,6 +6,8 @@ status: research
 
 # Roblox UI con IA: referencias, sistema visual y revisión anti-slop (25 dic 2026)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 8 fichas con imágenes</summary>

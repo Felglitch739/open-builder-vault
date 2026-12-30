@@ -6,6 +6,8 @@ status: research
 
 # Arquitectura frontend y fuentes para aprender del código
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 13 fichas con imágenes</summary>

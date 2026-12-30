@@ -6,6 +6,8 @@ status: research
 
 # FFmpeg Usage (ychoi-kr) / Recetas
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [FFmpeg Usage · ychoi-kr](../../catalog/video-motion/edicion.md#ficha-ffmpeg-usage-ychoi-kr)
 <!-- catalog:end -->

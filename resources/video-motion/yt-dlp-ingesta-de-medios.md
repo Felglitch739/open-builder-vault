@@ -6,6 +6,8 @@ status: research
 
 # yt-dlp / Ingesta de medios
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [yt-dlp](../../catalog/video-motion/edicion.md#ficha-yt-dlp)
 <!-- catalog:end -->

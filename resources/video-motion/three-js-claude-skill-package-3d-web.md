@@ -6,6 +6,8 @@ status: research
 
 # Three.js Claude Skill Package / 3D web
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Three.js Claude Skill Package](../../catalog/video-motion/escenas.md#ficha-three-js-claude-skill-package)
 <!-- catalog:end -->

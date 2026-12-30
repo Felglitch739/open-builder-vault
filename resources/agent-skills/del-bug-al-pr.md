@@ -1,5 +1,7 @@
 # Del bug al PR con cuatro skills de Codex
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 5 fichas con imágenes</summary>

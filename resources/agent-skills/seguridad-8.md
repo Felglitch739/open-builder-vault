@@ -6,6 +6,8 @@ status: research
 
 # Seguridad (8)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 9 fichas con imágenes</summary>

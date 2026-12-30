@@ -6,6 +6,8 @@ status: research
 
 # Motion Graphics (Barty-Bart) / Demos y B-roll
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Motion Graphics · Barty-Bart](../../catalog/video-motion/produccion.md#ficha-motion-graphics-barty-bart)
 <!-- catalog:end -->

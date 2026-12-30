@@ -1,16 +1,21 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/ui-ux/README.md"><img src="../../assets/catalog/ui-ux/inspiracion-title.svg" width="600" alt="Buscar referencias"></a>
+
 [← UI / UX](../../resources/ui-ux/README.md) · [A–Z](../README.md) · [Siguiente →](producto.md)
 
-# Buscar referencias
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 8 fichas</summary>
 
 [Landbook](#ficha-landbook) · [Recent.design](#ficha-recent-design) · [Landdding](#ficha-landdding) · [Header Design](#ficha-header-design) · [Lafys](#ficha-lafys) · [SceneAI](#ficha-sceneai) · [Designeer](#ficha-designeer) · [Interface Lineage](#ficha-interface-lineage)
 
+</details>
+
 <a id="ficha-landbook"></a>
 
-### 01 · Landbook
+## 01 · Landbook
 
-<a href="https://land-book.com"><img src="https://land-book.com/images/favicon.png" width="32" alt="Imagen del sitio · Landbook"></a>
+<a href="https://land-book.com"><img src="https://cdn.land-book.com/assets/og-image.webp" width="390" alt="Imagen del sitio · Landbook"></a>
 
 Compara sitios por industria, estilo y estructura de navegación.
 
@@ -24,7 +29,7 @@ Compara sitios por industria, estilo y estructura de navegación.
 
 <a id="ficha-recent-design"></a>
 
-### 02 · Recent.design
+## 02 · Recent.design
 
 <a href="https://recent.design"><img src="https://recent.design/og.png" width="390" alt="Imagen del sitio · Recent.design"></a>
 
@@ -40,7 +45,7 @@ Colección visual de interfaces, marcas, motion y lanzamientos.
 
 <a id="ficha-landdding"></a>
 
-### 03 · Landdding
+## 03 · Landdding
 
 <a href="https://landdding.com"><img src="https://landdding.com/images/thumbnail.png" width="390" alt="Imagen del sitio · Landdding"></a>
 
@@ -56,14 +61,14 @@ Galería de landing pages y plantillas para comparar estructuras.
 
 <a id="ficha-header-design"></a>
 
-### 04 · Header Design
+## 04 · Header Design
 
 <a href="https://header.design"><img src="https://header.design/og/site.png" width="390" alt="Imagen del sitio · Header Design"></a>
 
 Biblioteca de cabeceras web con prompts y código.
 
 **Entorno** · Web<br>
-**Coste** · Free personal; planes para clientes<br>
+**Coste** · Free personal · planes para clientes<br>
 **Licencia** · Sin confirmar
 
 <sub>Imagen del sitio · <code>research</code></sub>
@@ -72,7 +77,7 @@ Biblioteca de cabeceras web con prompts y código.
 
 <a id="ficha-lafys"></a>
 
-### 05 · Lafys
+## 05 · Lafys
 
 <a href="https://lafys.com"><img src="https://lafys.com/lafys-description.jpg" width="390" alt="Imagen del sitio · Lafys"></a>
 
@@ -88,14 +93,14 @@ Referencias premium de sitios, scroll y componentes web.
 
 <a id="ficha-sceneai"></a>
 
-### 06 · SceneAI
+## 06 · SceneAI
 
 <a href="https://sceneai.art"><img src="https://sceneai.art/og-image.png" width="390" alt="Imagen del sitio · SceneAI"></a>
 
 Prompts de landing pages, gradientes y fondos animados.
 
 **Entorno** · Web<br>
-**Coste** · Gratis limitado; prompts premium<br>
+**Coste** · Gratis limitado · prompts premium<br>
 **Licencia** · Sin confirmar
 
 <sub>Imagen del sitio · <code>research</code></sub>
@@ -104,7 +109,7 @@ Prompts de landing pages, gradientes y fondos animados.
 
 <a id="ficha-designeer"></a>
 
-### 07 · Designeer
+## 07 · Designeer
 
 <a href="https://designeer.xyz"><img src="https://designeer.xyz/og_image.png" width="390" alt="Imagen del sitio · Designeer"></a>
 
@@ -120,7 +125,7 @@ Directorio de recursos, herramientas y creadores de diseño.
 
 <a id="ficha-interface-lineage"></a>
 
-### 08 · Interface Lineage
+## 08 · Interface Lineage
 
 <a href="https://interfacelineage.com"><img src="https://interfacelineage.com/favicon.svg" width="64" alt="Imagen del sitio · Interface Lineage"></a>
 

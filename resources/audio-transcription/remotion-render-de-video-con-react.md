@@ -6,6 +6,8 @@ status: research
 
 # Remotion / Render de video con React
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Remotion](../../catalog/audio-transcription/sincronia.md#ficha-remotion)
 <!-- catalog:end -->

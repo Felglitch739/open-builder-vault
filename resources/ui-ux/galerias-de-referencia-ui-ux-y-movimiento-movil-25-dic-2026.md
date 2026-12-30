@@ -6,6 +6,8 @@ status: research
 
 # Galerías de referencia UI/UX y movimiento móvil (25 dic 2026)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 10 fichas con imágenes</summary>

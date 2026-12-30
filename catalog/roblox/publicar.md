@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/roblox/README.md"><img src="../../assets/catalog/roblox/publicar-title.svg" width="600" alt="Preparar el lanzamiento"></a>
+
 [← Roblox Game Dev](../../resources/roblox/README.md) · [A–Z](../README.md) · [Anterior](analitica.md)
 
-# Preparar el lanzamiento
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 5 fichas</summary>
 
 [Paid Random Items](#ficha-paid-random-items) · [Developer Products](#ficha-developer-products) · [client-server boundary](#ficha-client-server-boundary) · [security tactics](#ficha-security-tactics) · [server-side detection](#ficha-server-side-detection)
 
+</details>
+
 <a id="ficha-paid-random-items"></a>
 
-### 01 · Paid Random Items
+## 01 · Paid Random Items
 
 <a href="https://create.roblox.com/docs/production/monetization/paid-random-items"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Paid Random Items"></a>
 
@@ -24,7 +29,7 @@ Explica reglas para artículos aleatorios comprados con moneda de pago.
 
 <a id="ficha-developer-products"></a>
 
-### 02 · Developer Products
+## 02 · Developer Products
 
 <a href="https://create.roblox.com/docs/production/monetization/developer-products"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · Developer Products"></a>
 
@@ -40,7 +45,7 @@ Consulta cómo se gestionan las compras repetibles dentro de una experiencia.
 
 <a id="ficha-client-server-boundary"></a>
 
-### 03 · client-server boundary
+## 03 · client-server boundary
 
 <a href="https://create.roblox.com/docs/scripting/security/client-server-boundary"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · client-server boundary"></a>
 
@@ -56,7 +61,7 @@ Guía de confianza y comunicación entre cliente y servidor.
 
 <a id="ficha-security-tactics"></a>
 
-### 04 · security tactics
+## 04 · security tactics
 
 <a href="https://create.roblox.com/docs/scripting/security/security-tactics"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · security tactics"></a>
 
@@ -72,7 +77,7 @@ Tácticas oficiales para proteger juegos Roblox ante exploits.
 
 <a id="ficha-server-side-detection"></a>
 
-### 05 · server-side detection
+## 05 · server-side detection
 
 <a href="https://create.roblox.com/docs/scripting/security/server-side-detection"><img src="https://assets.create.roblox.com/docs/774be26093884901a2cbd6a558c0f2ad63af0d9e/assets/opengraph/og-image.png" width="390" alt="Imagen del sitio · server-side detection"></a>
 

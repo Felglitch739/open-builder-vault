@@ -6,6 +6,8 @@ status: research
 
 # Componentes React y registros shadcn — biblioteca comparada
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 22 fichas con imágenes</summary>

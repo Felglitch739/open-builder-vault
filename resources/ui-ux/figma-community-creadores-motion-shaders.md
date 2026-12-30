@@ -6,6 +6,8 @@ status: research
 
 # Figma Community: cinco autores de ilustración, shaders y motion
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [3dicons](../../catalog/ui-ux/recursos.md#ficha-3dicons) · [3dicons para Figma](../../catalog/ui-ux/recursos.md#ficha-3dicons-para-figma)
 <!-- catalog:end -->

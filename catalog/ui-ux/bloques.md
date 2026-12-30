@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/ui-ux/README.md"><img src="../../assets/catalog/ui-ux/bloques-title.svg" width="600" alt="Construir con bloques"></a>
+
 [← UI / UX](../../resources/ui-ux/README.md) · [A–Z](../README.md) · [Anterior](interaccion.md) · [Siguiente →](perfil.md)
 
-# Construir con bloques
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 7 fichas</summary>
 
 [BagUI](#ficha-bagui) · [21st.dev](#ficha-21st-dev) · [DesignMe.dev](#ficha-designme-dev) · [DesignMe · código](#ficha-designme-codigo) · [Jiro Build](#ficha-jiro-build) · [Uiverse.io](#ficha-uiverse-io) · [Galaxy · Uiverse](#ficha-galaxy-uiverse)
 
+</details>
+
 <a id="ficha-bagui"></a>
 
-### 01 · BagUI
+## 01 · BagUI
 
 <a href="https://www.bagui.pro"><img src="https://bagui.pro/og-image.png" width="390" alt="Imagen del sitio · BagUI"></a>
 
@@ -24,7 +29,7 @@ Bloques shadcn para SaaS, pricing y dashboards.
 
 <a id="ficha-21st-dev"></a>
 
-### 02 · 21st.dev
+## 02 · 21st.dev
 
 <a href="https://21st.dev"><img src="https://21st.dev/opengraph-image.png" width="390" alt="Imagen del sitio · 21st.dev"></a>
 
@@ -40,13 +45,13 @@ Catálogo de componentes y flujos visuales para agentes.
 
 <a id="ficha-designme-dev"></a>
 
-### 03 · DesignMe.dev
+## 03 · DesignMe.dev
 
 <a href="https://designme.dev"><img src="https://designme.dev/favicon.svg" width="64" alt="Imagen del sitio · DesignMe.dev"></a>
 
 Componentes de chat, workflows y productos con agentes.
 
-**Entorno** · React 19; HTML/CSS/JS; Astro<br>
+**Entorno** · React 19 · HTML/CSS/JS · Astro<br>
 **Coste** · CLI y componentes documentados<br>
 **Licencia** · MIT
 
@@ -56,7 +61,7 @@ Componentes de chat, workflows y productos con agentes.
 
 <a id="ficha-designme-codigo"></a>
 
-### 04 · DesignMe · código
+## 04 · DesignMe · código
 
 <a href="https://github.com/bydesignme/designme-dev"><img src="https://repository-images.githubusercontent.com/1405884674/d38bc5a9-3ee3-4b6f-b6d9-dba0ee01b6fa" width="390" alt="Imagen del repositorio · DesignMe · código"></a>
 
@@ -72,7 +77,7 @@ Explora la implementación de componentes para productos con agentes.
 
 <a id="ficha-jiro-build"></a>
 
-### 05 · Jiro Build
+## 05 · Jiro Build
 
 <a href="https://jiro.build"><img src="https://jiro.build/og-image.png" width="390" alt="Imagen del sitio · Jiro Build"></a>
 
@@ -88,7 +93,7 @@ Referencias de diseño y prompts para agentes.
 
 <a id="ficha-uiverse-io"></a>
 
-### 06 · Uiverse.io
+## 06 · Uiverse.io
 
 <a href="https://uiverse.io"><img src="https://imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/c802e23e-4d13-44ef-a2fe-46c467571900/public" width="390" alt="Imagen del sitio · Uiverse.io"></a>
 
@@ -104,7 +109,7 @@ Explora botones y otros componentes de la comunidad en HTML, CSS, Tailwind y Rea
 
 <a id="ficha-galaxy-uiverse"></a>
 
-### 07 · Galaxy · Uiverse
+## 07 · Galaxy · Uiverse
 
 <a href="https://github.com/uiverse-io/galaxy"><img src="https://repository-images.githubusercontent.com/699018908/c1e9a030-6ea0-4635-bc37-9e05b5ec0aa8" width="390" alt="Imagen del repositorio · Galaxy · Uiverse"></a>
 

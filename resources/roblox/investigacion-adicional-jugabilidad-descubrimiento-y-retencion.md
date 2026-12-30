@@ -6,6 +6,8 @@ status: research
 
 # Investigación adicional: jugabilidad, descubrimiento y retención
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Funnel Events](../../catalog/roblox/analitica.md#ficha-funnel-events) · [Developer Products](../../catalog/roblox/publicar.md#ficha-developer-products)
 <!-- catalog:end -->

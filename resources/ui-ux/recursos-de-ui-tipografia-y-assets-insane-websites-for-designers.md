@@ -6,6 +6,8 @@ status: research
 
 # Recursos de UI, tipografía y assets: Insane Websites for Designers
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 6 fichas con imágenes</summary>

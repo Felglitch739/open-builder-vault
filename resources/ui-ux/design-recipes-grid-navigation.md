@@ -6,6 +6,8 @@ status: research
 
 # Recetas de grid, navegación y vocabulario de efectos
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Ariakit Recipes – Navigation](../../catalog/ui-ux/prototipo.md#ficha-ariakit-recipes-navigation)
 <!-- catalog:end -->

@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/agent-skills/README.md"><img src="../../assets/catalog/agent-skills/movil-title.svg" width="600" alt="Estudiar apps nativas"></a>
+
 [← Agent skills](../../resources/agent-skills/README.md) · [A–Z](../README.md) · [Anterior](arquitectura.md) · [Siguiente →](seguridad.md)
 
-# Estudiar apps nativas
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 4 fichas</summary>
 
 [Flow](#ficha-flow) · [GoCycling](#ficha-gocycling) · [Swift Pieces](#ficha-swift-pieces) · [Quadrim](#ficha-quadrim)
 
+</details>
+
 <a id="ficha-flow"></a>
 
-### 01 · Flow
+## 01 · Flow
 
 <a href="https://github.com/Flow-Tube/Flow"><img src="https://repository-images.githubusercontent.com/1079329832/babe2922-d06f-4f02-b252-26c330dfff41" width="390" alt="Imagen del repositorio · Flow"></a>
 
@@ -24,7 +29,7 @@ Estudia navegación, estado e interfaces con Jetpack Compose.
 
 <a id="ficha-gocycling"></a>
 
-### 02 · GoCycling
+## 02 · GoCycling
 
 <a href="https://github.com/AnthonyH93/GoCycling"><img src="https://opengraph.githubassets.com/39ba4550732f08b0606bc45cf09ffc1edffc55bea98c7db8350f9fb7f5ff0cdb/AnthonyH93/GoCycling" width="390" alt="Vista de GitHub · GoCycling"></a>
 
@@ -40,7 +45,7 @@ Revisa cómo una app registra trayectos y persiste ubicaciones.
 
 <a id="ficha-swift-pieces"></a>
 
-### 03 · Swift Pieces
+## 03 · Swift Pieces
 
 <a href="https://github.com/Saivion/SwiftPieces"><img src="https://opengraph.githubassets.com/2d102c1643316243d985d11636a4474987c898b20864cfc20fad26c77fbad349/Saivion/SwiftPieces" width="390" alt="Vista de GitHub · Swift Pieces"></a>
 
@@ -56,7 +61,7 @@ Explora componentes nativos con animación y respuesta háptica.
 
 <a id="ficha-quadrim"></a>
 
-### 04 · Quadrim
+## 04 · Quadrim
 
 <a href="https://github.com/evermeer/Quadrim"><img src="https://repository-images.githubusercontent.com/1312646381/7c8f459c-58b8-46cd-aa54-61ebbe257cfb" width="390" alt="Imagen del repositorio · Quadrim"></a>
 

@@ -6,6 +6,8 @@ status: research
 
 # Dirección de animación: de prompt vago a beats medibles
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Animation Editor](../../catalog/roblox/modelar.md#ficha-animation-editor) · [Motion Director · ThinXai](../../catalog/roblox/efectos.md#ficha-motion-director-thinxai)
 <!-- catalog:end -->

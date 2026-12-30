@@ -6,6 +6,8 @@ status: research
 
 # Motion Skills (iArt) / Motion graphics / skills
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Motion Skills · iArt](../../catalog/video-motion/produccion.md#ficha-motion-skills-iart)
 <!-- catalog:end -->

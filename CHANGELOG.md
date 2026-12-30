@@ -1,4 +1,4 @@
-# Changelog
+# <img src="assets/catalog/historial-de-cambios.svg" width="600" alt="Historial de cambios">
 
 ## 2026-12-30 — Catálogo visual
 

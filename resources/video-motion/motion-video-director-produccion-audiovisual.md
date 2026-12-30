@@ -6,6 +6,8 @@ status: research
 
 # Motion Video Director / Producción audiovisual
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Motion Video Director](../../catalog/video-motion/produccion.md#ficha-motion-video-director)
 <!-- catalog:end -->

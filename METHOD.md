@@ -1,4 +1,4 @@
-# Método de curación
+# <img src="assets/catalog/metodo-de-curacion.svg" width="600" alt="Método de curación">
 
 Esta biblioteca documenta **qué usar, para qué, cuándo y con qué límites**. No es un paquete de instalación ni una auditoría de seguridad.
 

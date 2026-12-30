@@ -6,6 +6,8 @@ status: research
 
 # Show My Code — mapa interactivo y explicación de codebases
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Show My Code](../../catalog/agent-skills/plan.md#ficha-show-my-code)
 <!-- catalog:end -->

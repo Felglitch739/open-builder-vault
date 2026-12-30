@@ -6,6 +6,8 @@ status: research
 
 # Roblox Analytics: detectar en qué paso se van los jugadores (25 dic 2026)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [AnalyticsService](../../catalog/roblox/analitica.md#ficha-analyticsservice)
 <!-- catalog:end -->

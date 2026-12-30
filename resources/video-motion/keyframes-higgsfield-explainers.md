@@ -6,6 +6,8 @@ status: research
 
 # Keyframes y Higgsfield — video programable y muestras creativas
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Keyframes](../../catalog/video-motion/produccion.md#ficha-keyframes) · [Higgsfield](../../catalog/video-motion/produccion.md#ficha-higgsfield)
 <!-- catalog:end -->

@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/agent-skills/README.md"><img src="../../assets/catalog/agent-skills/plan-title.svg" width="600" alt="Planear y programar"></a>
+
 [← Agent skills](../../resources/agent-skills/README.md) · [A–Z](../README.md) · [Anterior](contexto.md) · [Siguiente →](pruebas.md)
 
-# Planear y programar
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 7 fichas</summary>
 
 [Elephant-Goldfish](#ficha-elephant-goldfish) · [Superpowers](#ficha-superpowers) · [GSD Core](#ficha-gsd-core) · [Remote Agents](#ficha-remote-agents) · [Show My Code](#ficha-show-my-code) · [Claude Code Setup](#ficha-claude-code-setup) · [Screen Relay](#ficha-screen-relay)
 
+</details>
+
 <a id="ficha-elephant-goldfish"></a>
 
-### 01 · Elephant-Goldfish
+## 01 · Elephant-Goldfish
 
 <a href="https://github.com/google/elephant-goldfish-model"><img src="https://repository-images.githubusercontent.com/1368596582/bafb1e15-6b0b-4c41-a95d-6183244a44ab" width="390" alt="Imagen del repositorio · Elephant-Goldfish"></a>
 
@@ -24,7 +29,7 @@ Contrasta una especificación con revisores que nunca vieron el chat de diseño.
 
 <a id="ficha-superpowers"></a>
 
-### 02 · Superpowers
+## 02 · Superpowers
 
 <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/39cf825c5f54345605347be509431013feb47dfc43a3b053ae7f395e8ebca3b2/obra/superpowers" width="390" alt="Vista de GitHub · Superpowers"></a>
 
@@ -40,7 +45,7 @@ Divide una idea en requisitos, diseño y tareas con pruebas.
 
 <a id="ficha-gsd-core"></a>
 
-### 03 · GSD Core
+## 03 · GSD Core
 
 <a href="https://github.com/open-gsd/gsd-core"><img src="https://opengraph.githubassets.com/f06e5855a38518be759d600f35dff0bcac817b016e1bad9b24015b1589fe24ef/open-gsd/gsd-core" width="390" alt="Vista de GitHub · GSD Core"></a>
 
@@ -56,7 +61,7 @@ Mantén el contexto de una especificación al implementar y verificar por fases.
 
 <a id="ficha-remote-agents"></a>
 
-### 04 · Remote Agents
+## 04 · Remote Agents
 
 <a href="https://antigravity.google/docs/remote-agents/"><img src="https://antigravity.google/apple-touch-icon.png" width="76" alt="Imagen del sitio · Remote Agents"></a>
 
@@ -72,7 +77,7 @@ Organiza tareas remotas con permisos y criterios de entrega explícitos.
 
 <a id="ficha-show-my-code"></a>
 
-### 05 · Show My Code
+## 05 · Show My Code
 
 <a href="https://github.com/felipesalinasr/show-my-code"><img src="https://opengraph.githubassets.com/1b7e3240fe702c2e39ebd8ad2a2ab090ed3977b96496e0d3e54802d41cc8f528/felipesalinasr/show-my-code" width="390" alt="Vista de GitHub · Show My Code"></a>
 
@@ -88,7 +93,7 @@ Explica la arquitectura de un repo con un mapa navegable, imágenes y un resumen
 
 <a id="ficha-claude-code-setup"></a>
 
-### 06 · Claude Code Setup
+## 06 · Claude Code Setup
 
 <a href="https://claude.com/marketplace/plugins/claude-code-setup"><img src="https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&amp;h=1260&amp;fit=crop" width="390" alt="Imagen del sitio · Claude Code Setup"></a>
 
@@ -104,7 +109,7 @@ Sugiere herramientas y automatizaciones para un repositorio concreto.
 
 <a id="ficha-screen-relay"></a>
 
-### 07 · Screen Relay
+## 07 · Screen Relay
 
 <a href="https://github.com/vercel-labs/screen-relay"><img src="https://opengraph.githubassets.com/668d0e39f181e507620aeb5b2aacbd0dc1d5956f9c4ab436f3241531bbd91fed/vercel-labs/screen-relay" width="390" alt="Vista de GitHub · Screen Relay"></a>
 

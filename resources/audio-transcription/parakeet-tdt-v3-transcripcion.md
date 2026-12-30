@@ -6,6 +6,8 @@ status: research
 
 # Parakeet TDT v3 / Transcripción
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Parakeet TDT v3](../../catalog/audio-transcription/voz.md#ficha-parakeet-tdt-v3) · [NeMo-Speech.cpp](../../catalog/audio-transcription/voz.md#ficha-nemo-speech-cpp)
 <!-- catalog:end -->

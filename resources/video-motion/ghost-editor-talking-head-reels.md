@@ -6,6 +6,8 @@ status: research
 
 # Ghost Editor / Talking-head reels
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Ghost Editor](../../catalog/video-motion/edicion.md#ficha-ghost-editor)
 <!-- catalog:end -->

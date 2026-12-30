@@ -170,7 +170,7 @@
           "license": "Términos de YouTube",
           "status": "research",
           "note": "marketing/nexlev-youtube-research-ia.md",
-          "image": "https://www.youtube.com/yts/img/favicon_144-vfliLAfaB.png",
+          "image": "https://www.gstatic.com/marketing-cms/assets/images/66/9a/e9f656434e01b752e1f711ab52bf/creators-home-page-meta-image-export-1.webp=n-w1440-h756-fcrop64=1,00000944fffff63f-rw",
           "width": 390,
           "credit": "YouTube Creators"
         },
@@ -178,7 +178,7 @@
           "name": "NexLev",
           "url": "https://www.nexlev.io/",
           "summary": "Investiga canales, palabras clave y videos destacados de YouTube.",
-          "compat": "Web; MCP para ChatGPT y Claude",
+          "compat": "Web · MCP para ChatGPT y Claude",
           "cost": "Planes Free, Lite y Pro según nota",
           "license": "Servicio propietario",
           "status": "research",

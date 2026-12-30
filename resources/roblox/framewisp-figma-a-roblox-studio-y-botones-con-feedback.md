@@ -6,6 +6,8 @@ status: research
 
 # Framewisp: Figma a Roblox Studio y botones con feedback
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Framewisp](../../catalog/roblox/interfaz.md#ficha-framewisp)
 <!-- catalog:end -->

@@ -6,6 +6,8 @@ status: research
 
 # Gemini Tasks + HyperFrames, FFmpeg y Whisper
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [FFmpeg](../../catalog/video-motion/edicion.md#ficha-ffmpeg) · [HyperFrames · Gemini Agent](../../catalog/video-motion/componer.md#ficha-hyperframes-gemini-agent) · [Gemini Tasks](../../catalog/video-motion/componer.md#ficha-gemini-tasks)
 <!-- catalog:end -->

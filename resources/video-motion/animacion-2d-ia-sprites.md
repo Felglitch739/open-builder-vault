@@ -6,6 +6,8 @@ status: research
 
 # Animación 2D, IA, sprites e interpolación — 16 repos
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 18 fichas con imágenes</summary>

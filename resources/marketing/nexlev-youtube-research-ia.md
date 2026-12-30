@@ -6,6 +6,8 @@ status: research
 
 # NexLev y producción de YouTube con IA: investigación antes que volumen
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 5 fichas con imágenes</summary>

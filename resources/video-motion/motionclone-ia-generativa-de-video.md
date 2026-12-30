@@ -6,6 +6,8 @@ status: research
 
 # MotionClone / IA generativa de video
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [MotionClone](../../catalog/video-motion/generacion.md#ficha-motionclone)
 <!-- catalog:end -->

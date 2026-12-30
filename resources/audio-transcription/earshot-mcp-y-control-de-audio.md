@@ -6,6 +6,8 @@ status: research
 
 # Earshot / MCP y control de audio
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Earshot](../../catalog/audio-transcription/sincronia.md#ficha-earshot)
 <!-- catalog:end -->

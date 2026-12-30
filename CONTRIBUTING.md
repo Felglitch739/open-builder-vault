@@ -1,4 +1,4 @@
-# Contribuir
+# <img src="assets/catalog/contribuir.svg" width="600" alt="Contribuir">
 
 Las correcciones y sugerencias bien fundamentadas son bienvenidas. No se requiere ningún runtime para editar el catálogo.
 

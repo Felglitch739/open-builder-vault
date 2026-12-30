@@ -5,6 +5,8 @@ status: research
 ---
 # Encontrar outliers y experimentar con Trial Reels
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Trial Reels](../../catalog/marketing/retencion.md#ficha-trial-reels)
 <!-- catalog:end -->
@@ -24,9 +26,16 @@ Fuente: [@marketing.shekhar](https://www.instagram.com/reel/DhR6MtSIM_1/), publi
 Registrar vistas, alcance, tiempo medio de reproducción si se dispone, compartidos/alcance, guardados/alcance y conversiones relevantes (seguidores, visita al repo, clics, consultas útiles). Si el objetivo es vender, priorizar clics o consultas de calidad sobre vistas. Comparar a 24 y 72 h, elegir el formato ganador si coincide con objetivos; no multiplicar variantes idénticas.
 
 ## Plantilla
-| Cuenta | Reel y fecha | Vistas | Mediana por cuenta | Score | Apertura | Formato/duración | Hipótesis de por qué funcionó | Versión original | Resultado propio 24/72 h |
-|---|---|---:|---:|---:|---|---|---|---|---|
-| Ejemplo hipotético | URL | 50 000 | 10 000 | 5x | Error habitual | Demo 25 s | Muestra solución concreta | Demo de nuestro producto con datos ficticios etiquetados | Pendiente |
+- **Cuenta** · Ejemplo hipotético
+- **Reel y fecha** · URL
+- **Vistas** · 50 000
+- **Mediana por cuenta** · 10 000
+- **Score** · 5x
+- **Apertura** · Error habitual
+- **Formato/duración** · Demo 25 s
+- **Hipótesis de por qué funcionó** · Muestra solución concreta
+- **Versión original** · Demo de nuestro producto con datos ficticios etiquetados
+- **Resultado propio 24/72 h** · Pendiente
 
 ## Prompt para un agente
 > Estudia un conjunto de cuentas comparables al nicho. Recoge únicamente datos públicos, registra URL y fecha. Calcula outliers contra mediana de reels con exposición comparable, no contra seguidores. Describe el patrón narrativo como hipótesis; evita copiar texto, audio, estética distintiva o reutilizar clips. Propón tres ideas originales con prueba que podamos mostrar, un hook diferente por variante, una CTA medible y una plantilla para evaluar 24/72 h. No publiques ni inventes métricas.

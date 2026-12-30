@@ -6,6 +6,8 @@ status: research
 
 # Galerías de prompts visuales y webs animadas
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 11 fichas con imágenes</summary>

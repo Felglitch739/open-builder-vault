@@ -6,6 +6,8 @@ status: research
 
 # Diseño de READMEs visuales y perfiles GitHub
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [GitSkins](../../catalog/ui-ux/perfil.md#ficha-gitskins) · [GPRM](../../catalog/ui-ux/perfil.md#ficha-gprm) · [GPRM · código](../../catalog/ui-ux/perfil.md#ficha-gprm-codigo)
 <!-- catalog:end -->

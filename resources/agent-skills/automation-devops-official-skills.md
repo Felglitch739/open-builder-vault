@@ -6,6 +6,8 @@ status: research
 
 # Automatización y DevOps: skills oficiales para agentes
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 4 fichas con imágenes</summary>

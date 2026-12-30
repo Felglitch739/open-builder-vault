@@ -6,6 +6,8 @@ status: research
 
 # Seguridad Roblox antes del lanzamiento — checklist defensivo
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 4 fichas con imágenes</summary>

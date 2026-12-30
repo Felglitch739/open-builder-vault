@@ -6,6 +6,8 @@ status: research
 
 # HyperFrames / Render y motion
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [HyperFrames](../../catalog/video-motion/componer.md#ficha-hyperframes)
 <!-- catalog:end -->

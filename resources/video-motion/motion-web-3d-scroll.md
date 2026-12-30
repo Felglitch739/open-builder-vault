@@ -6,6 +6,8 @@ status: research
 
 # Motion web, 3D y scroll — motores y complementos
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 20 fichas con imágenes</summary>

@@ -7,6 +7,8 @@ status: research
 
 # Contexto, consumo y herramientas de agentes — riesgos primero
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 9 fichas con imágenes</summary>

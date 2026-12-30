@@ -5,6 +5,8 @@ status: research
 ---
 # Ropilot, SFXMint, RoClicks y vexp: herramientas para Roblox
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 6 fichas con imágenes</summary>

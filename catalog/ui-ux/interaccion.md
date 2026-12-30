@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/ui-ux/README.md"><img src="../../assets/catalog/ui-ux/interaccion-title.svg" width="600" alt="Animar la interfaz"></a>
+
 [← UI / UX](../../resources/ui-ux/README.md) · [A–Z](../README.md) · [Anterior](sistemas.md) · [Siguiente →](bloques.md)
 
-# Animar la interfaz
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 8 fichas</summary>
 
 [Motion Primitives](#ficha-motion-primitives) · [Spell UI](#ficha-spell-ui) · [TripleD UI](#ficha-tripled-ui) · [Magic UI](#ficha-magic-ui) · [Aceternity UI](#ficha-aceternity-ui) · [Animate UI](#ficha-animate-ui) · [Animate UI · código](#ficha-animate-ui-codigo) · [libraries.dev](#ficha-libraries-dev)
 
+</details>
+
 <a id="ficha-motion-primitives"></a>
 
-### 01 · Motion Primitives
+## 01 · Motion Primitives
 
 <a href="https://github.com/ibelick/motion-primitives"><img src="https://opengraph.githubassets.com/7e422f895368b519ebd276c6a203c0442a5e9c1f75a3a99684908c957678ab7e/ibelick/motion-primitives" width="390" alt="Vista de GitHub · Motion Primitives"></a>
 
@@ -24,7 +29,7 @@ Componentes animados para React, Motion y Tailwind.
 
 <a id="ficha-spell-ui"></a>
 
-### 02 · Spell UI
+## 02 · Spell UI
 
 <a href="https://spell.sh"><img src="https://spell.sh/og" width="390" alt="Imagen del sitio · Spell UI"></a>
 
@@ -40,7 +45,7 @@ Componentes React con efectos visuales y gradientes.
 
 <a id="ficha-tripled-ui"></a>
 
-### 03 · TripleD UI
+## 03 · TripleD UI
 
 <a href="https://ui.tripled.work"><img src="https://iimydr2b8o.ufs.sh/f/Zqn6AViLMoTtrDdNxsib920zRingEy8GoSLBITJVjwbtYFxm" width="390" alt="Imagen del sitio · TripleD UI"></a>
 
@@ -56,14 +61,14 @@ Bloques de interfaz con Motion y shadcn.
 
 <a id="ficha-magic-ui"></a>
 
-### 04 · Magic UI
+## 04 · Magic UI
 
 <a href="https://magicui.design"><img src="https://magicui.design/og" width="390" alt="Imagen del sitio · Magic UI"></a>
 
 Efectos y componentes animados para interfaces React.
 
 **Entorno** · React/TypeScript/Tailwind/Motion<br>
-**Coste** · Núcleo libre; Pro aparte<br>
+**Coste** · Núcleo libre · Pro aparte<br>
 **Licencia** · Sin confirmar
 
 <sub>Imagen del sitio · <code>research</code></sub>
@@ -72,14 +77,14 @@ Efectos y componentes animados para interfaces React.
 
 <a id="ficha-aceternity-ui"></a>
 
-### 05 · Aceternity UI
+## 05 · Aceternity UI
 
 <a href="https://ui.aceternity.com"><img src="https://ui.aceternity.com/banner.png" width="390" alt="Imagen del sitio · Aceternity UI"></a>
 
 Componentes, páginas y efectos visuales para React.
 
 **Entorno** · React<br>
-**Coste** · Gratis parcial; All-Access<br>
+**Coste** · Gratis parcial · All-Access<br>
 **Licencia** · Sin confirmar
 
 <sub>Imagen del sitio · <code>research</code></sub>
@@ -88,7 +93,7 @@ Componentes, páginas y efectos visuales para React.
 
 <a id="ficha-animate-ui"></a>
 
-### 06 · Animate UI
+## 06 · Animate UI
 
 <a href="https://animate-ui.com"><img src="https://animate-ui.com/og-image.png?v=2" width="390" alt="Imagen del sitio · Animate UI"></a>
 
@@ -104,7 +109,7 @@ Primitivas animadas compatibles con varios sistemas de UI.
 
 <a id="ficha-animate-ui-codigo"></a>
 
-### 07 · Animate UI · código
+## 07 · Animate UI · código
 
 <a href="https://github.com/imskyleen/animate-ui"><img src="https://opengraph.githubassets.com/e2af752a41acc90c348667dd5ba4cd3bf2b76d06adfd92ef372a00f7fa049699/imskyleen/animate-ui" width="390" alt="Vista de GitHub · Animate UI · código"></a>
 
@@ -120,7 +125,7 @@ Revisa cómo están construidas las primitivas y las condiciones de reutilizaci�
 
 <a id="ficha-libraries-dev"></a>
 
-### 08 · libraries.dev
+## 08 · libraries.dev
 
 <a href="https://libraries.dev"><img src="https://libraries.dev/assets/favicon.svg" width="64" alt="Imagen del sitio · libraries.dev"></a>
 

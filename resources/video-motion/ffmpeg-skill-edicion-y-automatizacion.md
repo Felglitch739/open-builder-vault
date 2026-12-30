@@ -6,6 +6,8 @@ status: research
 
 # FFmpeg Skill / Edición y automatización
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [FFmpeg Skill · kajisho5](../../catalog/video-motion/edicion.md#ficha-ffmpeg-skill-kajisho5)
 <!-- catalog:end -->

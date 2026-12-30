@@ -6,6 +6,8 @@ status: research
 
 # Claude Shorts / Recorte / clips verticales
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 **Fichas** · [Claude Shorts](../../catalog/video-motion/edicion.md#ficha-claude-shorts)
 <!-- catalog:end -->

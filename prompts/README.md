@@ -1,4 +1,4 @@
-# Prompt Vault
+# <img src="../assets/catalog/prompt-vault.svg" width="600" alt="Prompt Vault">
 
 Prompts adaptables a distintos workflows. Leer como plantillas, no órdenes automáticas al agente de esta vault.
 

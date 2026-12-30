@@ -6,6 +6,8 @@ status: research
 
 # Skills específicas de animación, VFX y SFX para Roblox
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 8 fichas con imágenes</summary>

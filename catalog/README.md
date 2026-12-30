@@ -1,6 +1,6 @@
 [← Inicio](../README.md) · [Cómo leer las fichas](../METHOD.md#fichas-visuales)
 
-# Índice A–Z
+# <img src="../assets/catalog/index.svg" width="600" alt="Índice A–Z">
 
 306 fichas en seis categorías. Toca una letra o busca un nombre en la página.
 

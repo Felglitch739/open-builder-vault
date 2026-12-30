@@ -6,6 +6,8 @@ status: research
 
 # Modelado 3D para Roblox: referencia → Blender → asset de juego (25 dic 2026)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 4 fichas con imágenes</summary>

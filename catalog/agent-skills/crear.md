@@ -1,14 +1,19 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/agent-skills/README.md"><img src="../../assets/catalog/agent-skills/crear-title.svg" width="600" alt="Crear skills y MCP"></a>
+
 [← Agent skills](../../resources/agent-skills/README.md) · [A–Z](../README.md) · [Anterior](pruebas.md) · [Siguiente →](infra.md)
 
-# Crear skills y MCP
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 5 fichas</summary>
 
 [Anthropic Skills](#ficha-anthropic-skills) · [MCP Builder](#ficha-mcp-builder) · [Skill Creator](#ficha-skill-creator) · [Expo Skills](#ficha-expo-skills) · [iOS Simulator Skill](#ficha-ios-simulator-skill)
 
+</details>
+
 <a id="ficha-anthropic-skills"></a>
 
-### 01 · Anthropic Skills
+## 01 · Anthropic Skills
 
 <a href="https://github.com/anthropics/skills"><img src="https://opengraph.githubassets.com/8a891402d471e422bfc80d3b7357c7d3b955d7a63ad66b7e6068aad70294b042/anthropics/skills" width="390" alt="Vista de GitHub · Anthropic Skills"></a>
 
@@ -24,7 +29,7 @@ Consulta ejemplos de instrucciones reutilizables y licencias por carpeta.
 
 <a id="ficha-mcp-builder"></a>
 
-### 02 · MCP Builder
+## 02 · MCP Builder
 
 <a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder"><img src="https://opengraph.githubassets.com/8a891402d471e422bfc80d3b7357c7d3b955d7a63ad66b7e6068aad70294b042/anthropics/skills" width="390" alt="Vista de GitHub · MCP Builder"></a>
 
@@ -40,7 +45,7 @@ Guía la creación de servidores MCP y la definición de sus herramientas.
 
 <a id="ficha-skill-creator"></a>
 
-### 03 · Skill Creator
+## 03 · Skill Creator
 
 <a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator"><img src="https://opengraph.githubassets.com/8a891402d471e422bfc80d3b7357c7d3b955d7a63ad66b7e6068aad70294b042/anthropics/skills" width="390" alt="Vista de GitHub · Skill Creator"></a>
 
@@ -56,7 +61,7 @@ Diseña y evalúa instrucciones reutilizables para un agente.
 
 <a id="ficha-expo-skills"></a>
 
-### 04 · Expo Skills
+## 04 · Expo Skills
 
 <a href="https://github.com/expo/skills"><img src="https://opengraph.githubassets.com/90de8f44127fe1b1d689b0a5214d08574ff80531eec2efeacb955d521296c990/expo/skills" width="390" alt="Vista de GitHub · Expo Skills"></a>
 
@@ -72,7 +77,7 @@ Planifica builds, actualizaciones y diagnóstico de aplicaciones móviles.
 
 <a id="ficha-ios-simulator-skill"></a>
 
-### 05 · iOS Simulator Skill
+## 05 · iOS Simulator Skill
 
 <a href="https://github.com/conorluddy/ios-simulator-skill"><img src="https://repository-images.githubusercontent.com/1078249898/40a8a824-8d9d-4410-9679-168e2d695bdf" width="390" alt="Imagen del repositorio · iOS Simulator Skill"></a>
 

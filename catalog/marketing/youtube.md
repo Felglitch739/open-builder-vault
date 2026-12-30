@@ -1,16 +1,21 @@
+<a id="en-esta-guia"></a>
+
+# <a href="../../resources/marketing/README.md"><img src="../../assets/catalog/marketing/youtube-title.svg" width="600" alt="Investigar en YouTube"></a>
+
 [← Marketing y contenido](../../resources/marketing/README.md) · [A–Z](../README.md) · [Anterior](crecimiento.md) · [Siguiente →](retencion.md)
 
-# Investigar en YouTube
-
-<a id="en-esta-guia"></a>
+<details>
+<summary>Ir a una de las 5 fichas</summary>
 
 [YouTube Studio Research](#ficha-youtube-studio-research) · [NexLev](#ficha-nexlev) · [NexLev Niche Finder](#ficha-nexlev-niche-finder) · [NexLev Chrome Extension](#ficha-nexlev-chrome-extension) · [NexLev MCP](#ficha-nexlev-mcp)
 
+</details>
+
 <a id="ficha-youtube-studio-research"></a>
 
-### 01 · YouTube Studio Research
+## 01 · YouTube Studio Research
 
-<a href="https://support.google.com/youtube/answer/17232321?hl=en"><img src="https://www.youtube.com/yts/img/favicon_144-vfliLAfaB.png" width="390" alt="YouTube Creators · YouTube Studio Research"></a>
+<a href="https://support.google.com/youtube/answer/17232321?hl=en"><img src="https://www.gstatic.com/marketing-cms/assets/images/66/9a/e9f656434e01b752e1f711ab52bf/creators-home-page-meta-image-export-1.webp=n-w1440-h756-fcrop64=1,00000944fffff63f-rw" width="390" alt="YouTube Creators · YouTube Studio Research"></a>
 
 Busca temas y contrasta el interés de la audiencia con datos de tu canal.
 
@@ -24,13 +29,13 @@ Busca temas y contrasta el interés de la audiencia con datos de tu canal.
 
 <a id="ficha-nexlev"></a>
 
-### 02 · NexLev
+## 02 · NexLev
 
 <a href="https://www.nexlev.io/"><img src="https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120" width="68" alt="NexLev en Chrome Web Store · NexLev"></a>
 
 Investiga canales, palabras clave y videos destacados de YouTube.
 
-**Entorno** · Web; MCP para ChatGPT y Claude<br>
+**Entorno** · Web · MCP para ChatGPT y Claude<br>
 **Coste** · Planes Free, Lite y Pro según nota<br>
 **Licencia** · Servicio propietario
 
@@ -40,7 +45,7 @@ Investiga canales, palabras clave y videos destacados de YouTube.
 
 <a id="ficha-nexlev-niche-finder"></a>
 
-### 03 · NexLev Niche Finder
+## 03 · NexLev Niche Finder
 
 <a href="https://www.nexlev.io/niche-finder"><img src="https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120" width="68" alt="NexLev en Chrome Web Store · NexLev Niche Finder"></a>
 
@@ -56,7 +61,7 @@ Compara nichos de YouTube y revisa estimaciones de demanda antes de crear conten
 
 <a id="ficha-nexlev-chrome-extension"></a>
 
-### 04 · NexLev Chrome Extension
+## 04 · NexLev Chrome Extension
 
 <a href="https://chromewebstore.google.com/detail/nexlev-youtube-research-a/ddlgficaecdmmddmjmnhcmlidjokcijd"><img src="https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120" width="68" alt="NexLev en Chrome Web Store · NexLev Chrome Extension"></a>
 
@@ -72,7 +77,7 @@ Extensión para investigar canales, palabras clave y videos de YouTube.
 
 <a id="ficha-nexlev-mcp"></a>
 
-### 05 · NexLev MCP
+## 05 · NexLev MCP
 
 <a href="https://www.nexlev.io/mcp"><img src="https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120" width="68" alt="NexLev en Chrome Web Store · NexLev MCP"></a>
 

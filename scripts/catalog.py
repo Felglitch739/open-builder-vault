@@ -96,7 +96,7 @@ def card(x, number, cat, path):
     preview = linked_img(url, image, f"{x['credit']} · {name}", x['width'])
     return f"""<a id="{anchor}"></a>
 
-### {number:02} · {name}
+## {number:02} · {name}
 
 {preview}
 
@@ -112,6 +112,22 @@ def card(x, number, cat, path):
 """
 
 
+def masthead(title, subtitle):
+    # Share the outlined wordmark with the cover.
+    wordmark = re.search(r'<svg x="34".*?</svg>', read('assets/motion/hero.svg'), re.S)[0]
+    wordmark = wordmark.replace('x="34" y="10" width="158" height="54"',
+                                'x="457" y="11" width="119" height="41"')
+    size = min(39, 900 // max(len(title), 1))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 126">
+<title>{escape(title)}</title>
+<rect width="600" height="126" rx="15" fill="#1D1F1A"/>
+<path d="M26 57H574" stroke="#41453A" stroke-width="2"/>
+<text x="26" y="40" font-family="monospace" font-size="20" fill="#C7CE92">{escape(subtitle.upper())}</text>
+<text x="24" y="103" font-family="DM Sans,Arial,sans-serif" font-weight="bold" font-size="{size}" fill="#F5F2EB">{escape(title)}</text>
+{wordmark}
+</svg>"""
+
+
 def render(g):
     cat, title, topics = g['category'], g['title'], g['topics']
     total = sum(len(t['items']) for t in topics)
@@ -121,6 +137,9 @@ def render(g):
         path = 'catalog/' + stem + '.md'
         svg = 'assets/catalog/' + stem + '.svg'
         emit(svg, thumbnail(t, i + 1))
+        banner = 'assets/catalog/' + stem + '-title.svg'
+        emit(banner, masthead(t['title'], f"{title} / {i+1:02} de {len(topics):02}"))
+        header = linked_img(f'../../resources/{cat}/README.md', '../../' + banner, t['title'], 600)
         tiles.append(linked_img('../../' + path, '../../' + svg, t['title'], 385))
         nav = [f'[← {title}](../../resources/{cat}/README.md)', '[A–Z](../README.md)']
         for j, label in [(i-1, 'Anterior'), (i+1, 'Siguiente →')]:
@@ -131,13 +150,18 @@ def render(g):
         for n, x in enumerate(t['items'], 1):
             jumps.append(f"[{x['name']}](#ficha-{slug(x['name'])})")
             cards.append(card(x, n, title, path))
-        emit(path, f"""{menu}
+        emit(path, f"""<a id="en-esta-guia"></a>
 
-# {t['title']}
+# {header}
 
-<a id="en-esta-guia"></a>
+{menu}
+
+<details>
+<summary>Ir a una de las {len(jumps)} fichas</summary>
 
 {' · '.join(jumps)}
+
+</details>
 
 {chr(10).join(cards)}
 
@@ -166,6 +190,7 @@ for cat in ORDER:
     assert group['category'] == cat
     render(group)
 
+emit('assets/catalog/index.svg', masthead('Índice A–Z', 'Open Builder Vault'))
 index = defaultdict(list)
 for name, href, title in sorted(entries, key=lambda e: slug(e[0])):
     letter = slug(name)[0].upper()
@@ -174,7 +199,7 @@ for name, href, title in sorted(entries, key=lambda e: slug(e[0])):
 links = ' · '.join(f'[{k}](#grupo-{k.lower()})' for k in index)
 parts = [f"""[← Inicio](../README.md) · [Cómo leer las fichas](../METHOD.md#fichas-visuales)
 
-# Índice A–Z
+# <img src="../assets/catalog/index.svg" width="600" alt="Índice A–Z">
 
 {len(entries)} fichas en seis categorías. Toca una letra o busca un nombre en la página.
 
@@ -198,6 +223,14 @@ for note, references in backlinks.items():
         s = s[:heading.end()] + '\n\n' + START + END + s[heading.end():]
     before, tail = s.split(START)
     emit(name, before + START + '\n' + block + '\n' + END + tail.split(END)[1])
+
+for filename, label in [('prompts/README.md', 'Prompt Vault'), ('METHOD.md', 'Método de curación'),
+                        ('CONTRIBUTING.md', 'Contribuir'), ('CHANGELOG.md', 'Historial de cambios')]:
+    image = 'assets/catalog/' + slug(label) + '.svg'
+    emit(image, masthead(label, 'Open Builder Vault'))
+    prefix = '../' if '/' in filename else ''
+    heading = f'# <img src="{prefix}{image}" width="600" alt="{label}">'
+    emit(filename, re.sub(r'^# [^\n]*', heading, read(filename), count=1))
 
 changed = []
 for name, text in generated.items():

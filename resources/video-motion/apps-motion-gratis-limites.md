@@ -5,6 +5,8 @@ status: research
 ---
 # Cinco apps de motion: exports, límites y usos
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 <!-- catalog:start -->
 <details>
 <summary>Ver 5 fichas con imágenes</summary>
