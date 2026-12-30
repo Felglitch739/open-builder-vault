@@ -22,20 +22,14 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 
 [Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/motion/agent-skills.svg" width="390" alt="Agent skills — 13 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/ui-ux/README.md"><img src="assets/motion/ui-ux.svg" width="390" alt="UI / UX — 12 notas"></a><br><a href="resources/ui-ux/README.md"><b>UI / UX →</b></a></td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/video-motion/README.md"><img src="assets/motion/video-motion.svg" width="390" alt="Video &amp; motion — 21 notas"></a><br><a href="resources/video-motion/README.md"><b>Video &amp; motion →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/audio-transcription/README.md"><img src="assets/motion/audio-transcription.svg" width="390" alt="Audio — 3 notas"></a><br><a href="resources/audio-transcription/README.md"><b>Audio →</b></a></td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/roblox/README.md"><img src="assets/motion/roblox.svg" width="390" alt="Roblox Game Dev — 17 notas"></a><br><a href="resources/roblox/README.md"><b>Roblox Game Dev →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/marketing/README.md"><img src="assets/motion/marketing.svg" width="390" alt="Marketing — 4 notas"></a><br><a href="resources/marketing/README.md"><b>Marketing →</b></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="resources/agent-skills/README.md"><img src="assets/motion/agent-skills.svg" width="390" alt="Agent skills — 13 notas"></a>
+  <a href="resources/ui-ux/README.md"><img src="assets/motion/ui-ux.svg" width="390" alt="UI / UX — 12 notas"></a>
+  <a href="resources/video-motion/README.md"><img src="assets/motion/video-motion.svg" width="390" alt="Video &amp; motion — 21 notas"></a>
+  <a href="resources/audio-transcription/README.md"><img src="assets/motion/audio-transcription.svg" width="390" alt="Audio — 3 notas"></a>
+  <a href="resources/roblox/README.md"><img src="assets/motion/roblox.svg" width="390" alt="Roblox Game Dev — 17 notas"></a>
+  <a href="resources/marketing/README.md"><img src="assets/motion/marketing.svg" width="390" alt="Marketing — 4 notas"></a>
+</p>
 
 <details>
 <summary>Últimas incorporaciones / 30 dic 2026</summary>

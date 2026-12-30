@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 — Navegación móvil
+
+- Tarjetas enlazadas sin texto duplicado, con tipografía más grande y una columna en pantallas pequeñas.
+
 ## 2026-12-30 — Movimiento en la portada
 
 - La carpeta se abre cada nueve segundos. El título, el punto de felixmf. y los seis iconos se animan una vez al cargar.
