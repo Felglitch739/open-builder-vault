@@ -200,6 +200,6 @@ No es necesario instalar nada para explorar la biblioteca. Consulta las licencia
 
 ---
 
-<p align="center"><a href="https://www.felixmf.lat"><img src="assets/felix-signature.svg" alt="Firma de Félix Martínez · felixmf.lat" width="100%"></a></p>
+<p align="center"><a href="https://www.felixmf.lat"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/signature.svg"><img src="assets/felix-signature.svg" alt="Firma de Félix Martínez · felixmf.lat" width="100%"></picture></a></p>
 
 <p align="center"><a href="https://www.felixmf.lat"><b>felixmf.</b></a> &nbsp;·&nbsp; <a href="https://github.com/Felglitch739">GitHub</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contribuye al catálogo</a></p>

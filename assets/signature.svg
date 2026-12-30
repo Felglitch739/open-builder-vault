@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 180">
+<title>Creado por Félix Martínez</title>
+<rect width="1040" height="180" rx="16" fill="#1D1F1A"/>
+<svg x="40" y="13" width="280" height="144" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 144">
+  <title>Félix — Firma personal 01A (papel)</title>
+  <g fill="none" stroke="#F5F2EB" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="6.5" d="M20 111C39 100 54 67 68 40 75 26 86 17 95 21 106 26 90 38 71 44 56 49 41 52 26 53M36 77c14-1 27-5 39-12"/>
+    <path stroke-width="6" d="M65 91c12-1 28-9 29-19 1-8-8-8-16-1-8 8-13 20-8 26 8 11 28-5 40-18 15-16 28-39 28-49 0-7-6-7-12 1-11 14-24 42-26 57-3 17 10 14 24 3l20-18c-5 8-13 23-7 25 7 3 17-8 26-18 8-8 16-15 23-19M159 72c7 9 13 22 25 26 13 5 29-4 45-18"/>
+    <path stroke-width="5.5" d="m85 58 11-11m52 13 3-4M42 121c57-15 126-17 207-12"/>
+  </g>
+</svg>
+
+<path d="M355 35V145" stroke="#8E9B7C"/>
+<text x="408" y="86" fill="#F5F2EB" font-family="Georgia,serif" font-style="italic" font-size="43">Félix Martínez</text>
+<text x="410" y="124" fill="#C7CE92" font-family="monospace" font-size="19">FELIXMF.LAT ↗</text></svg>
