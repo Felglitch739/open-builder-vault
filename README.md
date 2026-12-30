@@ -1,25 +1,44 @@
-<p align="center"><img src="assets/hero.svg" alt="Open Builder Vault — Research with care. Build with intent." width="100%"></p>
 <p align="center">
-  <a href="#explorar">Explorar</a> · <a href="#elige-tu-ruta">Rutas de aprendizaje</a> · <a href="prompts/README.md">Prompt vault</a> · <a href="METHOD.md">Método</a> · <a href="CONTRIBUTING.md">Contribuir</a>
+  <a href="https://github.com/Felglitch739/open-builder-vault"><img src="assets/hero.svg" alt="Open Builder Vault — felixmf. — 69 notas de research en seis dominios" width="100%"></a>
 </p>
 
-<p align="center"><b>Una biblioteca abierta de herramientas, prompts y workflows para builders.</b><br>
-Not another list of links. Research, practical context and a reason to use each resource.</p>
+<p align="center">
+  <a href="#explorar"><b>Explorar</b></a> &nbsp;·&nbsp;
+  <a href="#elige-tu-ruta">Rutas</a> &nbsp;·&nbsp;
+  <a href="prompts/README.md">Prompts</a> &nbsp;·&nbsp;
+  <a href="METHOD.md">Método</a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md">Contribuir</a>
+</p>
+
+**Una colección abierta de lo que vale la pena explorar cuando estás construyendo software, diseñando interfaces o creando cosas con IA.**
+
+El objetivo es convertir referencias dispersas en decisiones útiles: qué hace una herramienta, cuándo tiene sentido usarla, qué exige y qué conviene revisar antes de adoptarla.
+
+`69 NOTAS` · `06 DOMINIOS` · `MARKDOWN FIRST`
 
 > [!NOTE]
 > La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
 
-**Actualización del catálogo:** 69 notas de research · hábitos, retención y gamificación con propósito.
-
 ## Explorar
 
-<p align="center"><img src="assets/atlas.svg" alt="Seis módulos: agentes, UI/UX, video, audio, Roblox y marketing." width="100%"></p>
+Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 
-| Directorio | Directorio |
+| 01–06 · Índice | Explora por área |
 |:--|:--|
-| [01 · Agent skills →](resources/agent-skills/README.md) | [02 · UI / UX →](resources/ui-ux/README.md) |
-| [03 · Video & motion →](resources/video-motion/README.md) | [04 · Audio →](resources/audio-transcription/README.md) |
-| [05 · Roblox Game Dev →](resources/roblox/README.md) | [06 · Marketing →](resources/marketing/README.md) |
+| [![Agent skills — 12 notas](assets/agent-skills.svg)](resources/agent-skills/README.md)<br>[**Agent skills →**](resources/agent-skills/README.md) | [![UI / UX — 12 notas](assets/ui-ux.svg)](resources/ui-ux/README.md)<br>[**UI / UX →**](resources/ui-ux/README.md) |
+| [![Video & motion — 21 notas](assets/video-motion.svg)](resources/video-motion/README.md)<br>[**Video & motion →**](resources/video-motion/README.md) | [![Audio — 3 notas](assets/audio-transcription.svg)](resources/audio-transcription/README.md)<br>[**Audio →**](resources/audio-transcription/README.md) |
+| [![Roblox Game Dev — 17 notas](assets/roblox.svg)](resources/roblox/README.md)<br>[**Roblox Game Dev →**](resources/roblox/README.md) | [![Marketing — 4 notas](assets/marketing.svg)](resources/marketing/README.md)<br>[**Marketing →**](resources/marketing/README.md) |
+
+<details>
+<summary>Últimas incorporaciones / 30 dic 2026</summary>
+
+- [MotionSites: cinematic scroll y diseño 3D](resources/ui-ux/galerias-de-prompts-visuales-y-webs-animadas.md) · cuatro skills y scrollytelling.
+- [Método de lanzamiento e iteración en Roblox](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md) · MVP, pruebas y retención.
+- [Hábitos y gamificación con propósito](resources/marketing/duolingo-habitos-retencion-gamificacion.md) · separar actividad real y recurrencia.
+
+[Ver el historial completo →](CHANGELOG.md)
+
+</details>
 
 ## Elige tu ruta
 
@@ -67,7 +86,7 @@ Not another list of links. Research, practical context and a reason to use each 
 
 </details>
 
-## Cómo funciona el radar
+## Del descubrimiento a la práctica
 
 ```mermaid
 flowchart LR
@@ -81,7 +100,7 @@ flowchart LR
 
 Cada nota tiene una categoría, fecha de revisión, estado y fuentes. Diferenciamos un recurso descubierto de uno probado. Lee el [método de curación](METHOD.md).
 
-## Usarla en tu flujo
+## Usa la vault en tu flujo
 
 - **GitHub:** explora los índices, usa Go to file y abre los desplegables de arriba.
 - **Obsidian:** clona el repositorio y selecciona la carpeta como vault. Todos los enlaces son Markdown relativos.
@@ -105,4 +124,10 @@ git clone https://github.com/Felglitch739/open-builder-vault.git
 
 No es necesario instalar nada para explorar la biblioteca. Consulta las licencias de cada recurso antes de reutilizar su código, diseños, modelos o assets.
 
-<p align="center"><sub>Curated for builders. Improve the craft, not the tool count.</sub></p>
+---
+
+<p align="center"><a href="https://www.felixmf.lat"><img src="assets/signature.svg" alt="Ideas guardadas. Builds mejores. Curated by felixmf." width="100%"></a></p>
+
+<p align="center"><a href="https://www.felixmf.lat"><b>felixmf.</b></a> &nbsp;·&nbsp; <a href="https://github.com/Felglitch739">GitHub</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contribuye al catálogo</a></p>
+
+<p align="center"><sub>BUILDING IN PUBLIC / RESEARCH WITH INTENT.</sub></p>

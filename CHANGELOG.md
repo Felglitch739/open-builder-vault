@@ -96,3 +96,8 @@
 ## 2026-12-30 · MotionSites Cinematic Scroll
 
 - [Reel @gittrend.io](https://www.instagram.com/reel/DhkmzAFsX0T/): identificadas diez referencias de scroll y un pack de cuatro skills/39 diseños. Revisados repos oficiales, licencia, método de scrollytelling, dependencias y límites de memoria del motor. Se amplió la nota existente de galerías UI/UX; no nuevas notas ni instalaciones.
+
+## 2026-12-30 · Identidad visual felixmf.
+
+- Se rediseñó el README público con portada editorial, seis tarjetas enlazables, firma de marca, rutas desplegables y navegación Markdown accesible.
+- Se mantuvieron las 69 notas, enlaces, método y licencia. Los SVG son recursos locales; no requieren JavaScript ni servicios externos.
