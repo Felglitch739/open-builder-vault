@@ -18,7 +18,9 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 
 ## Explorar
 
-**Nuevo** · [Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
+**Nuevo** · [Ponytail, Caveman y RTK](resources/agent-skills/claude-context-and-security.md#ahorrar-tokens) · [Elephant-Goldfish de Google](resources/agent-skills/claude-context-and-security.md#elephant-goldfish-de-google)
+
+[Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
 
 <table width="100%">
   <tr>
@@ -128,6 +130,32 @@ un jugador nuevo y propone una prueba para comprobarlo.
 ```text
 Convierte [beneficio] en tres aperturas para [audiencia]. Para cada una
 propón una demostración que pueda grabar sin inventar resultados.
+```
+
+</details>
+
+<details>
+<summary><b>06 · Mi agente gasta demasiados tokens</b></summary>
+
+[Compara Caveman, Ponytail y RTK](resources/agent-skills/claude-context-and-security.md#ahorrar-tokens). Elige según el problema que observas.
+
+```text
+Para [tarea], busca primero una solución que ya exista en el proyecto.
+Resume los logs y conserva el error exacto. Mantén las pruebas necesarias.
+Al terminar, dime qué cambió, cómo lo verificaste y qué sigue pendiente.
+```
+
+</details>
+
+<details>
+<summary><b>07 · Quiero saber si mi plan se entiende sin leer todo el chat</b></summary>
+
+[Elephant-Goldfish de Google](resources/agent-skills/claude-context-and-security.md#elephant-goldfish-de-google). Pega este prompt en una sesión nueva junto con el borrador.
+
+```text
+Revisa [especificación] usando solo el documento y las fuentes que adjunto.
+Busca decisiones implícitas, contradicciones y casos sin criterio de éxito.
+Por cada hallazgo cita la frase, plantea una pregunta y propone una prueba.
 ```
 
 </details>

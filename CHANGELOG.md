@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 — Consumo y revisión de diseños
+
+- Dos rutas nuevas y una [comparativa de Caveman, Ponytail y RTK con una guía separada de Elephant-Goldfish](resources/agent-skills/claude-context-and-security.md). Se amplió una nota existente.
+
 ## 2026-12-30 — Portada y rutas
 
 - Identidad de Félix Martínez y seis rutas con prompts para copiar.

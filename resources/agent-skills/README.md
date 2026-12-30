@@ -14,6 +14,8 @@ Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime
 
 - [Skills de dirección creativa, motion y diagramas](creative-direction-skills.md)
 
+- [Ponytail, Caveman y RTK · ahorro de tokens](claude-context-and-security.md#ahorrar-tokens)
+- [Elephant-Goldfish de Google · revisión independiente](claude-context-and-security.md#elephant-goldfish-de-google)
 - [Contexto, consumo y herramientas de agentes — riesgos primero](claude-context-and-security.md)
 
 - [Antigravity Remote Agents y automatización con límites](remote-agent-workflows.md)

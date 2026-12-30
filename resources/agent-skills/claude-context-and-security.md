@@ -1,10 +1,41 @@
 ---
 category: agent-skills
 reviewed_through: 2026-12-25
+selected_additions: 2026-12-30
 status: research
 ---
 
 # Contexto, consumo y herramientas de agentes — riesgos primero
+
+## Ahorrar tokens
+
+Revisión documental del 30 de diciembre de 2026 · `research` · Sin pruebas locales. Las licencias cubren el software. El modelo y los servicios conectados pueden cobrar por uso.
+
+| ¿Dónde se va el presupuesto? | Qué probar | Ejemplo y límite |
+|---|---|---|
+| El agente explica cada paso tres veces | [Caveman](https://github.com/JuliusBrussee/caveman) · Apache-2.0 · Codex y Claude Code | Prueba primero la skill de respuestas breves. Pide solo causa, cambio y prueba. Conserva mensajes de error literales. El proxy opcional procesa tráfico del agente y requiere una revisión aparte. |
+| Un arreglo pequeño termina en cinco archivos nuevos | [Ponytail](https://github.com/DietrichGebert/ponytail) · MIT · Codex y Claude Code | Para corregir un formulario, busca primero el validador existente. Conserva pruebas y accesibilidad. Revisa los hooks del plugin. [Ejemplo en Roblox](../roblox/herramientas-y-repos-verificados-para-el-flujo-de-desarrollo.md). |
+| La terminal devuelve miles de líneas | [RTK](https://github.com/rtk-ai/rtk) · Apache-2.0 · CLI para agentes | Compara el resumen de una suite con la salida original. Si falta la causa, revisa el log completo. Sus hooks pueden reescribir comandos y algunas configuraciones envían contenido a modelos externos. |
+
+**Prueba rápida** — Repite una tarea desde el mismo commit en sesiones nuevas, con el mismo modelo y una sola herramienta distinta. Registra tokens de entrada y salida, coste total, reintentos y pruebas superadas. Si la respuesta se acorta pero necesitas tres turnos más, cuenta los tres.
+
+## Elephant-Goldfish de Google
+
+[Plugin oficial](https://github.com/google/elephant-goldfish-model) · [Entornos compatibles](https://github.com/google/elephant-goldfish-model/blob/main/docs/harnesses.md) · Apache-2.0 · `research` · 2026-12-30
+
+**Elephant** conserva el contexto y redacta una especificación. Los revisores **Goldfish** reciben el borrador y las fuentes citadas sin la conversación anterior. Así pueden detectar decisiones que solo se entienden si estuviste en la conversación. Las revisiones adicionales pueden consumir más tokens.
+
+Por ejemplo, el equipo acuerda en el chat que una reserva pendiente vence a los diez minutos. El borrador solo dice «liberar reservas vencidas». Un revisor independiente debería preguntar por el plazo, cuándo empieza y qué pasa si el pago llega justo al vencer.
+
+1. Redacta el flujo esperado, sus excepciones y los criterios de aceptación.
+2. Abre una sesión nueva por revisor. Comparte solo el borrador y las fuentes autorizadas. Verifica qué archivos y herramientas puede consultar cada sesión.
+3. Pide que cada hallazgo cite una frase y proponga una prueba. Devuelve las dudas al autor antes de implementar.
+
+Puedes ensayar este flujo manualmente en dos chats. El aislamiento depende del entorno, la memoria compartida y los permisos. Revisa la guía del plugin para Codex, ChatGPT o Antigravity antes de configurarlo.
+
+## Otras herramientas de contexto
+
+Revisión original del 25 de diciembre de 2026.
 
 | Recurso | Función | Decisión |
 |---|---|---|
