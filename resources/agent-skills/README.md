@@ -2,6 +2,7 @@
 
 Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime.
 
+- [Del bug al PR · Playwright, capturas, CI y comentarios](del-bug-al-pr.md)
 - [Vibe Coding (8)](vibe-coding-8.md)
 - [Seguridad (8)](seguridad-8.md)
 - [UI Design (8)](ui-design-8.md)

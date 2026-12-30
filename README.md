@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Felglitch739/open-builder-vault"><img src="assets/hero.svg" alt="Open Builder Vault — felixmf. — 69 notas de research en seis dominios" width="100%"></a>
+  <a href="https://github.com/Felglitch739/open-builder-vault"><img src="assets/hero.svg" alt="Open Builder Vault — felixmf. — 70 notas en seis categorías · Félix Martínez" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,22 +10,19 @@
   <a href="CONTRIBUTING.md">Contribuir</a>
 </p>
 
-**Una colección abierta de lo que vale la pena explorar cuando estás construyendo software, diseñando interfaces o creando cosas con IA.**
+Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, skills y referencias que quiero tener a la mano cuando estoy construyendo algo. En cada nota explico para qué sirven y qué revisaría antes de usarlas.
 
-El objetivo es convertir referencias dispersas en decisiones útiles: qué hace una herramienta, cuándo tiene sentido usarla, qué exige y qué conviene revisar antes de adoptarla.
+**¿Qué quieres resolver hoy?** [Elige una ruta](#elige-tu-ruta) o [busca en las notas](https://github.com/Felglitch739/open-builder-vault/search?q=path%3Aresources&type=code).
 
-`69 NOTAS` · `06 DOMINIOS` · `MARKDOWN FIRST`
-
-> [!NOTE]
-> La revisión es documental: los enlaces y las descripciones proceden de repositorios, documentación y publicaciones públicas. No garantiza funcionamiento, seguridad o compatibilidad. Los precios, licencias y versiones pueden cambiar.
+> `research` significa que revisé las fuentes. Las pruebas reproducibles llevan la etiqueta `tested`. [Cómo evalúo cada recurso](METHOD.md)
 
 ## Explorar
 
-Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
+**Nuevo** · [Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
 
 <table width="100%">
   <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/agent-skills.svg" width="390" alt="Agent skills — 12 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/agent-skills.svg" width="390" alt="Agent skills — 13 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
     <td width="50%" align="left" valign="top"><a href="resources/ui-ux/README.md"><img src="assets/ui-ux.svg" width="390" alt="UI / UX — 12 notas"></a><br><a href="resources/ui-ux/README.md"><b>UI / UX →</b></a></td>
   </tr>
   <tr>
@@ -51,6 +48,21 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 
 ## Elige tu ruta
 
+Abre una tarea y copia el bloque en tu agente. Ajusta lo que aparece entre corchetes.
+
+<details>
+<summary><b>00 · Mi PR falla y no sé por dónde empezar</b></summary>
+
+[Elige la skill según el fallo](resources/agent-skills/del-bug-al-pr.md).
+
+```text
+Revisa [PR] en modo lectura. Identifica el primer error que explica los fallos.
+Dame el enlace al job, una hipótesis y cómo probarla localmente.
+Omite secretos y datos personales. No edites ni publiques nada.
+```
+
+</details>
+
 <details>
 <summary><b>01 · Quiero que mi agente programe mejor</b></summary>
 
@@ -58,6 +70,11 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 - Añade [revisión de seguridad](resources/agent-skills/seguridad-8.md) cuando corresponda.
 - Lee las [reglas de instalación y selección](resources/agent-skills/orden-recomendado-y-reglas-de-instalacion.md).
 - No apiles orquestadores o skills que hacen lo mismo.
+
+```text
+Divide [cambio] en pasos pequeños. Para cada paso indica el archivo afectado,
+una prueba y cómo revertirlo. Primero entrégame solo el plan.
+```
 
 </details>
 
@@ -68,6 +85,11 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 - Aplica la [revisión anti-slop](resources/ui-ux/checklist-anti-ai-slop-para-revisar-interfaces.md).
 - Reutiliza el [prompt de UI](prompts/ui-review.md) y exige capturas comparables.
 
+```text
+Revisa [pantalla] a 375 y 1280 px. Señala tres obstáculos para [tarea].
+Ordena los cambios por impacto y explica cómo comprobar cada mejora.
+```
+
 </details>
 
 <details>
@@ -75,6 +97,11 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 
 - Investiga [motion graphics](resources/video-motion/README.md), [audio](resources/audio-transcription/README.md) y motores nativos antes de añadir herramientas.
 - Define un storyboard, crea un clip mínimo y comprueba el render.
+
+```text
+Planea una demo de 15 segundos para [función]. Divide el tiempo en planos.
+Indica qué acción se ve y cómo se entiende sin audio.
+```
 
 </details>
 
@@ -85,6 +112,11 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 - Profundiza en [animación por capas](resources/roblox/game-feel-mejorar-cada-animacion-por-capas-25-dic-2026.md), [UI](resources/roblox/roblox-ui-con-ia-referencias-sistema-visual-y-revision-anti-slop-25-dic-2026.md) y [funnel analytics](resources/roblox/roblox-analytics-detectar-en-que-paso-se-van-los-jugadores-25-dic-2026.md).
 - Utiliza el [prompt de game feel](prompts/roblox-game-feel.md), sin romper lógica ni rendimiento.
 
+```text
+Analiza los primeros 60 segundos de [juego]. Marca dónde puede perderse
+un jugador nuevo y propone una prueba para comprobarlo.
+```
+
 </details>
 
 <details>
@@ -92,6 +124,11 @@ Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 
 - Mejora el guion con [hooks de contenido](resources/marketing/README.md).
 - Valida propuesta, términos, evidencia y audiencia con [marketing skills](resources/agent-skills/marketing-8.md).
+
+```text
+Convierte [beneficio] en tres aperturas para [audiencia]. Para cada una
+propón una demostración que pueda grabar sin inventar resultados.
+```
 
 </details>
 
@@ -135,8 +172,6 @@ No es necesario instalar nada para explorar la biblioteca. Consulta las licencia
 
 ---
 
-<p align="center"><a href="https://www.felixmf.lat"><img src="assets/signature.svg" alt="Ideas guardadas. Builds mejores. Curated by felixmf." width="100%"></a></p>
+<p align="center"><a href="https://www.felixmf.lat"><img src="assets/signature.svg" alt="Firma de Félix Martínez · felixmf.lat" width="100%"></a></p>
 
 <p align="center"><a href="https://www.felixmf.lat"><b>felixmf.</b></a> &nbsp;·&nbsp; <a href="https://github.com/Felglitch739">GitHub</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contribuye al catálogo</a></p>
-
-<p align="center"><sub>BUILDING IN PUBLIC / RESEARCH WITH INTENT.</sub></p>

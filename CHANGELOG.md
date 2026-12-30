@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 — Portada y rutas
+
+- Identidad de Félix Martínez y seis rutas con prompts para copiar.
+- [Cuatro skills de Codex](resources/agent-skills/del-bug-al-pr.md) en una nota de investigación. 70 notas en total.
+
 ## 2026-12-25 — Edición inicial
 
 - 43 notas de investigación en seis categorías, con enlaces a fuentes y repositorios.
