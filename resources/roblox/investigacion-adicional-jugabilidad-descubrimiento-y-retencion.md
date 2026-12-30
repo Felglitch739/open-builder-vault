@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-28
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -24,7 +24,7 @@ Seguridad y datos: monedas, inventario, mejoras y recompensas se calculan/valida
 
 ## Mapa legible de simulador (26 dic 2026)
 
-[Reel de PluginForge](https://www.instagram.com/reel/DhbpCrOKGz5/): muestra un lobby, parcelas personales, tiendas y una ruta de biomas sucesivos. Es un patrón común de orientación y progresión, no una receta universal de viralidad. El autor anuncia Game Builder (14 biomas, 280 modelos y efectos); no se corroboraron una ficha oficial inequívoca, licencia, precio o seguridad, así que queda como referencia visual, no instalación recomendada.
+[Reel de PluginForge](https://www.instagram.com/reel/DhbpCrOKGz5/): muestra un lobby, parcelas personales, tiendas y una ruta de biomas sucesivos. Es un patrón común de orientación y progresión, no una receta universal de viralidad. El autor anuncia Game Builder (14 biomas, 280 modelos y efectos); la ficha y el precio se corroboraron el 30 de diciembre (ver sección PluginForge); licencia y seguridad de ejecución siguen sin verificar.
 
 Hipótesis de diseño: los espacios conocidos reducen el aprendizaje, una parcela visible materializa el progreso, y una región próxima ofrece un objetivo comprensible. El bucle debería ser satisfactorio aun sin tiendas ni montones de contenido. Usar un mapa original, compacto, con referencias y siluetas diferenciadas; probar móvil y evitar desplazamientos vacíos.
 
@@ -61,5 +61,22 @@ Fuente: [@oksitaine, 26 dic](https://www.instagram.com/reel/DhaHqjKyrr1/). El re
 4. Tras un resultado flojo, distinguir exposición (impresiones), conversión (play-through), onboarding (embudo), satisfacción (sesión y retorno D1/D7) y fallos técnicos. Corregir el cuello de botella, repetir el test y comparar cohortes similares; no interpretar un único flop como prueba de inviabilidad ni sostener un proyecto indefinidamente sin evidencia.
 
 **Verificado con documentación primaria:** [Discovery](https://create.roblox.com/docs/discovery) señala que anuncios y fuentes externas pueden facilitar la consideración inicial, pero el ranking orgánico de Recommended for You depende de los usuarios adquiridos por ese propio canal. [Acquisition](https://create.roblox.com/docs/production/analytics/acquisition) aconseja mejorar retención y engagement antes de adquirir más usuarios; [Retention](https://create.roblox.com/docs/production/analytics/retention) permite comparar cohortes y analizar FTUE. Los anuncios no garantizan distribución, y los juegos pequeños no quedan excluidos por su tamaño: las señales se calculan por usuario. No se recomienda pagar anuncios sin pruebas ni prometer viralidad.
+
+## PluginForge: catálogo oficial y prototipos de mapas (30 dic 2026)
+
+Fuente social: [reel @pluginforge_](https://www.instagram.com/reel/DhitMB_nE6-/). El autor propone un lobby de 205 × 134 studs, seis parcelas de 24 studs, tiendas cerca de la salida y un valle de 52 studs de ancho, 12 studs por debajo del lobby. Son dimensiones de su ejemplo, no recomendaciones universales ni evidencia de retención. [Catálogo del autor en Creator Store](https://create.roblox.com/store/category/plugins?creatorName=mebeczekmnb) consultado en vivo el 30 de diciembre (6 plugins).
+
+| Plugin | Precio mostrado (USD) | Alcance según ficha |
+|---|---:|---|
+| [Game Builder – Simulator Map Maker](https://create.roblox.com/store/asset/80950506606476) | $7.99 | Generación y edición del mapa; 14 temas de zona/cielo, 3 variantes de lobby, 280 modelos, paredes hasta 4 niveles, ambientación y guardado de mapas. |
+| [Scatter Brush](https://create.roblox.com/store/asset/111874621994215) | Gratis | Pincel para distribuir árboles, rocas, hierba, flores y modelos propios; control de espaciado, tamaño y rotación, deshacer. |
+| [Icon Library PF](https://create.roblox.com/store/asset/102782395498773) | Gratis | 200 imágenes de 512 px transparentes; inserción en GUI, reemplazo de imagen y copia de ID. |
+| [UI Generator 2.0](https://create.roblox.com/store/asset/84799742621321) | $5.99 | 13 plantillas y 8 temas, HUD/vistas de tienda, inventario, misiones, recompensas, animaciones opcionales; el desarrollador implementa la lógica. |
+| [Ambient Creator](https://create.roblox.com/store/asset/82683232598810) | $4.99 | Iluminación, ambiente y clima (nombre de ficha; detalle no inspeccionado). |
+| [Icon Library PRO](https://create.roblox.com/store/asset/126372365067397) | $4.99 | Variante PRO de biblioteca de iconos (nombre de ficha; detalle no inspeccionado). |
+
+**Estado:** ficha oficial, precios y alcance anunciado verificados; los cuatro primeros detalles se leyeron en Creator Store. No se ejecutaron ni inspeccionaron código/permisos, no se confirmó licencia independiente de reutilización de sus assets, ni se realizaron compras, instalaciones o pruebas. La versión comercial no implica código abierto. Game Builder es un constructor de mapas, no un juego funcional; sus sistemas no sustituyen lógica propia, persistencia, economía ni validación servidor. UI Generator anuncia edición con IA y conexión de botones al servidor; no se verificaron flujos de red y no se debe confiar en eventos generados para otorgar recompensas.
+
+**Evaluación recomendada:** comenzar por Scatter Brush/Icon Library PF en un place vacío y aislado, revisar permisos, scripts, remotos y assets/licencia; comparar resultados y rendimiento móvil con Studio nativo. Si ya se dispone de MCP de Studio y Rojo, probar primero un blockout paramétrico propio con piezas/modelos originales: spawn, parcelas, recorrido visual, una zona y una interacción, luego medir claridad y tiempo de construcción. No sobreescribir escenas existentes. Para distinguir un simulator de otros, cambiar el verbo principal o la consecuencia física de cada mejora, no sólo el tema, color o cantidad de zonas. Conservar accesos y mejoras fácilmente reconocibles y probar la primera experiencia con usuarios nuevos antes de pagar publicidad o expandir contenido.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
