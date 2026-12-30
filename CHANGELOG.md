@@ -136,3 +136,7 @@
 ## 2026-12-30 · PluginForge
 
 - Actualizada la [nota de jugabilidad y mapas](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md): fichas oficiales y precios de seis plugins, cuatro descripciones revisadas, límites y prueba aislada sugerida. No se añadieron nuevas notas ni se instalaron herramientas.
+
+## 2026-12-30 · Animales 3D e iconos para simuladores
+
+- Ampliada la [nota de modelado Roblox](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md): packs CC0/CC BY, opciones gratis y de pago, Pet Factory y prueba de importación/animación. Sin compras, instalaciones ni cargas a Studio.
