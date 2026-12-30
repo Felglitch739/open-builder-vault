@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Felglitch739/open-builder-vault"><img src="assets/hero.svg?v=2" alt="Open Builder Vault — felixmf. — 70 notas en seis categorías · Félix Martínez" width="100%"></a>
+  <a href="https://github.com/Felglitch739/open-builder-vault"><img src="assets/motion/hero.svg" alt="Open Builder Vault — felixmf. — 70 notas en seis categorías · Félix Martínez" width="100%"></a>
 </p>
 
 <p align="center">
@@ -24,16 +24,16 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 
 <table width="100%">
   <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/agent-skills.svg?v=2" width="390" alt="Agent skills — 13 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/ui-ux/README.md"><img src="assets/ui-ux.svg?v=2" width="390" alt="UI / UX — 12 notas"></a><br><a href="resources/ui-ux/README.md"><b>UI / UX →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/motion/agent-skills.svg" width="390" alt="Agent skills — 13 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/ui-ux/README.md"><img src="assets/motion/ui-ux.svg" width="390" alt="UI / UX — 12 notas"></a><br><a href="resources/ui-ux/README.md"><b>UI / UX →</b></a></td>
   </tr>
   <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/video-motion/README.md"><img src="assets/video-motion.svg?v=2" width="390" alt="Video &amp; motion — 21 notas"></a><br><a href="resources/video-motion/README.md"><b>Video &amp; motion →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/audio-transcription/README.md"><img src="assets/audio-transcription.svg?v=2" width="390" alt="Audio — 3 notas"></a><br><a href="resources/audio-transcription/README.md"><b>Audio →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/video-motion/README.md"><img src="assets/motion/video-motion.svg" width="390" alt="Video &amp; motion — 21 notas"></a><br><a href="resources/video-motion/README.md"><b>Video &amp; motion →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/audio-transcription/README.md"><img src="assets/motion/audio-transcription.svg" width="390" alt="Audio — 3 notas"></a><br><a href="resources/audio-transcription/README.md"><b>Audio →</b></a></td>
   </tr>
   <tr>
-    <td width="50%" align="left" valign="top"><a href="resources/roblox/README.md"><img src="assets/roblox.svg?v=2" width="390" alt="Roblox Game Dev — 17 notas"></a><br><a href="resources/roblox/README.md"><b>Roblox Game Dev →</b></a></td>
-    <td width="50%" align="left" valign="top"><a href="resources/marketing/README.md"><img src="assets/marketing.svg?v=2" width="390" alt="Marketing — 4 notas"></a><br><a href="resources/marketing/README.md"><b>Marketing →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/roblox/README.md"><img src="assets/motion/roblox.svg" width="390" alt="Roblox Game Dev — 17 notas"></a><br><a href="resources/roblox/README.md"><b>Roblox Game Dev →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/marketing/README.md"><img src="assets/motion/marketing.svg" width="390" alt="Marketing — 4 notas"></a><br><a href="resources/marketing/README.md"><b>Marketing →</b></a></td>
   </tr>
 </table>
 
