@@ -92,3 +92,7 @@
 ## 2026-12-28 · Cerrar MVP, probar, medir e iterar Roblox
 
 - Revisión visual de [@oksitaine](https://www.instagram.com/reel/DhaHqjKyrr1/) y documentación oficial Discovery, Acquisition y Retention: checklist de MVP, pruebas con jugadores nuevos y diagnóstico de resultados antes de invertir en anuncios. Se amplió la nota existente de jugabilidad/descubrimiento, sin agregar herramientas duplicadas.
+
+## 2026-12-30 · MotionSites Cinematic Scroll
+
+- [Reel @gittrend.io](https://www.instagram.com/reel/DhkmzAFsX0T/): identificadas diez referencias de scroll y un pack de cuatro skills/39 diseños. Revisados repos oficiales, licencia, método de scrollytelling, dependencias y límites de memoria del motor. Se amplió la nota existente de galerías UI/UX; no nuevas notas ni instalaciones.
