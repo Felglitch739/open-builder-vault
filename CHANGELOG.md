@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 — Movimiento en la portada
+
+- La carpeta se abre cada nueve segundos. El título, el punto de felixmf. y los seis iconos se animan una vez al cargar.
+
 ## 2026-12-30 — Firma animada
 
 - La firma se dibuja en el pie del README y queda estática si se prefiere reducir el movimiento.
