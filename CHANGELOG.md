@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 — Firma animada
+
+- La firma se dibuja en el pie del README y queda estática si se prefiere reducir el movimiento.
+
 ## 2026-12-30 — Consumo y revisión de diseños
 
 - Dos rutas nuevas y una [comparativa de Caveman, Ponytail y RTK con una guía separada de Elephant-Goldfish](resources/agent-skills/claude-context-and-security.md). Se amplió una nota existente.
