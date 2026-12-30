@@ -132,3 +132,7 @@
 
 - Se rediseñó el README público con portada editorial, seis tarjetas enlazables, firma de marca, rutas desplegables y navegación Markdown accesible.
 - Se mantuvieron las 69 notas, enlaces, método y licencia. Los SVG son recursos locales; no requieren JavaScript ni servicios externos.
+
+## 2026-12-30 · PluginForge
+
+- Actualizada la [nota de jugabilidad y mapas](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md): fichas oficiales y precios de seis plugins, cuatro descripciones revisadas, límites y prueba aislada sugerida. No se añadieron nuevas notas ni se instalaron herramientas.
