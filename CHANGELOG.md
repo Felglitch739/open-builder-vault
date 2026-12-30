@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 — Lectura en móvil
+
+- Diagrama vertical con alternativa en texto. Enlaces breves en 19 notas y 40 iconos originales en las cinco listas de skills.
+
 ## 2026-12-30 — Navegación móvil
 
 - Tarjetas enlazadas sin texto duplicado, con tipografía más grande y una columna en pantallas pequeñas.

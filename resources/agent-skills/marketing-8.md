@@ -6,9 +6,25 @@ status: research
 
 # Marketing (8)
 
-> Contexto de procedencia: [Fuente: @codehype_ y @harisahmad.ai, carrusel del 10 dic 2026. Revisado 25 dic 2026. El título dice 30, pero cinco diapositivas contienen ocho nombres cada una: 40 en total. El post no enlaza repos individuales; abajo se identifican coincidencias verificadas y alternativas cuando el nombre es ambiguo. No todos son skills autónomos ni compatibles de forma idéntica con Antigravity.](https://www.instagram.com/p/DgxErDzEwzA/)
+> [Carrusel original de @codehype_ y @harisahmad.ai](https://www.instagram.com/p/DgxErDzEwzA/) · 10 dic 2026. Las cinco listas suman 40 nombres, aunque el título anuncia 30. El carrusel no enlaza los repos. Indicamos las coincidencias probables y alternativas. La compatibilidad con Antigravity varía.
 
-[Copywriting.skill, ContentStrategy, SEOAudit.skill, MarketingPsychology, AISEO.skill, PricingStrategy, ProgrammaticSEO y A/BTesting.skill — el paquete coreyhaines31/marketingskills (MIT) contiene las ocho correspondencias: copywriting, content-strategy, seo-audit, marketing-psychology, ai-seo, pricing (antes pricing-strategy), programmatic-seo y ab-testing (antes ab-test-setup). Codex figura entre sus agentes; verificar instalación con Antigravity. No son ocho paquetes independientes. Primero configurar product-marketing con cliente ideal, propuesta real, marca, evidencia y competencia; después copywriting/SEO para productos SaaS y content-strategy/social para comunidades. AI SEO no garantiza menciones; pSEO solo para páginas útiles con contenido distinto y datos reales; A/B requiere volumen y medición; evitar manipulación y claims sin respaldo.](https://github.com/coreyhaines31/marketingskills)
+<img src="../../assets/skills/copywriting.svg" width="32" align="absmiddle" alt=""> **Copywriting** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/content-strategy.svg" width="32" align="absmiddle" alt=""> **Content Strategy** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/seo-audit.svg" width="32" align="absmiddle" alt=""> **SEO Audit** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/marketing-psychology.svg" width="32" align="absmiddle" alt=""> **Marketing Psychology** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/ai-seo.svg" width="32" align="absmiddle" alt=""> **AI SEO** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/pricing.svg" width="32" align="absmiddle" alt=""> **Pricing** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/programmatic-seo.svg" width="32" align="absmiddle" alt=""> **Programmatic SEO** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+<img src="../../assets/skills/a-b-testing.svg" width="32" align="absmiddle" alt=""> **A/B Testing** · [Fuente](https://github.com/coreyhaines31/marketingskills)
+
+El paquete coreyhaines31/marketingskills (MIT) contiene las ocho correspondencias: copywriting, content-strategy, seo-audit, marketing-psychology, ai-seo, pricing (antes pricing-strategy), programmatic-seo y ab-testing (antes ab-test-setup). Codex figura entre sus agentes; verificar instalación con Antigravity. No son ocho paquetes independientes. Primero configurar product-marketing con cliente ideal, propuesta real, marca, evidencia y competencia; después copywriting/SEO para productos SaaS y content-strategy/social para comunidades. AI SEO no garantiza menciones; pSEO solo para páginas útiles con contenido distinto y datos reales; A/B requiere volumen y medición; evitar manipulación y claims sin respaldo.
 
 ## Revisión ampliada: Marketing Council — 28 dic 2026
 

@@ -6,18 +6,38 @@ status: research
 
 # Vibe Coding (8)
 
-> Contexto de procedencia: [Fuente: @codehype_ y @harisahmad.ai, carrusel del 10 dic 2026. Revisado 25 dic 2026. El título dice 30, pero cinco diapositivas contienen ocho nombres cada una: 40 en total. El post no enlaza repos individuales; abajo se identifican coincidencias verificadas y alternativas cuando el nombre es ambiguo. No todos son skills autónomos ni compatibles de forma idéntica con Antigravity.](https://www.instagram.com/p/DgxErDzEwzA/)
+> [Carrusel original de @codehype_ y @harisahmad.ai](https://www.instagram.com/p/DgxErDzEwzA/) · 10 dic 2026. Las cinco listas suman 40 nombres, aunque el título anuncia 30. El carrusel no enlaza los repos. Indicamos las coincidencias probables y alternativas. La compatibilidad con Antigravity varía.
 
-[Superpowers.skill — obra/superpowers. Prioridad alta. Define requisitos y diseño antes de codificar, divide implementación en tareas, impulsa pruebas y depuración sistemática. Documenta Antigravity, Codex App/CLI y Gemini CLI. Usar en una rama y en un proyecto piloto; no combinar de entrada con otro orquestador completo.](https://github.com/obra/superpowers)
+<img src="../../assets/skills/superpowers.svg" width="32" align="absmiddle" alt=""> **Superpowers** · [Fuente](https://github.com/obra/superpowers)
 
-[GetShitDone.skill — GSD Core. Prioridad media-alta para proyectos de software si Superpowers no encaja. El repositorio anterior gsd-build/get-shit-done está archivado y remite a open-gsd/gsd-core, que documenta Codex y Antigravity CLI. Trabaja por especificaciones/fases con contexto persistente y verificación. Usa instalador específico del runtime; revisar scripts y hooks antes de ejecutarlo.](https://github.com/open-gsd/gsd-core)
+Prioridad alta. Define requisitos y diseño antes de codificar, divide implementación en tareas, impulsa pruebas y depuración sistemática. Documenta Antigravity, Codex App/CLI y Gemini CLI. Usar en una rama y en un proyecto piloto; no combinar de entrada con otro orquestador completo.
 
-[WebappTesting, MCPbuilder.skill y SkillCreator.skill — correspondencias: webapp-testing, mcp-builder y skill-creator del repositorio oficial de Anthropic. Webapp-testing verifica flujos con Playwright; mcp-builder guía la creación de servidores MCP; skill-creator crea y mejora instrucciones reutilizables. Revisar herramientas y rutas asumidas por Claude antes de portarlas; Codex ya cuenta con skill-creator propio, no duplicarlo sin necesidad.](https://github.com/anthropics/skills)
+<img src="../../assets/skills/gsd-core.svg" width="32" align="absmiddle" alt=""> **GSD Core** · [Fuente](https://github.com/open-gsd/gsd-core)
 
-[Playwright.skill — nombre ambiguo sin enlace. Alternativa de referencia oficial: skill/documentación de Playwright CLI para automatizar navegadores y pruebas. Elegir WebappTesting o Playwright como base y guardar tests reproducibles para flujos, navegación y accesibilidad.](https://github.com/microsoft/playwright.dev/blob/main/agent-cli/skills.mdx)
+Prioridad media-alta para proyectos de software si Superpowers no encaja. El repositorio anterior gsd-build/get-shit-done está archivado y remite a open-gsd/gsd-core, que documenta Codex y Antigravity CLI. Trabaja por especificaciones/fases con contexto persistente y verificación. Usa instalador específico del runtime; revisar scripts y hooks antes de ejecutarlo.
 
-[ExpoSkills.skill — expo/skills (oficial). Prioridad alta para apps Expo. Guías de React Native, builds, upgrades, EAS y depuración; el README contempla Codex y Antigravity. EAS y otros servicios pueden requerir cuenta o costes.](https://github.com/expo/skills)
+<img src="../../assets/skills/webapp-testing.svg" width="32" align="absmiddle" alt=""> **Webapp Testing** · [Fuente](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)
 
-[iOSsimulator.skill — coincidencia probable: conorluddy/ios-simulator-skill. Automatiza compilación y pruebas en Xcode. Requiere Mac y Xcode para simulador de Apple: prioridad baja en Windows. Preferir pruebas en Android real o una Mac autorizada si llega a necesitarlas.](https://github.com/conorluddy/ios-simulator-skill)
+Prueba flujos web con Playwright. Guarda los pasos para reproducir cada fallo.
+
+<img src="../../assets/skills/mcp-builder.svg" width="32" align="absmiddle" alt=""> **MCP Builder** · [Fuente](https://github.com/anthropics/skills/tree/main/skills/mcp-builder)
+
+Guía de Anthropic para crear servidores MCP. Revisa qué herramientas y rutas necesita antes de usarla en otro agente.
+
+<img src="../../assets/skills/skill-creator.svg" width="32" align="absmiddle" alt=""> **Skill Creator** · [Fuente](https://github.com/anthropics/skills/tree/main/skills/skill-creator)
+
+Crea y mejora instrucciones reutilizables. Codex ya incluye su propio creador de skills. Comprueba cuál tienes antes de añadir otro.
+
+<img src="../../assets/skills/playwright-cli.svg" width="32" align="absmiddle" alt=""> **Playwright CLI** · [Referencia](https://github.com/microsoft/playwright.dev/blob/main/agent-cli/skills.mdx)
+
+Nombre ambiguo sin enlace. Alternativa de referencia oficial: skill/documentación de Playwright CLI para automatizar navegadores y pruebas. Elegir WebappTesting o Playwright como base y guardar tests reproducibles para flujos, navegación y accesibilidad.
+
+<img src="../../assets/skills/expo-skills.svg" width="32" align="absmiddle" alt=""> **Expo Skills** · [Fuente](https://github.com/expo/skills)
+
+expo/skills (oficial). Prioridad alta para apps Expo. Guías de React Native, builds, upgrades, EAS y depuración; el README contempla Codex y Antigravity. EAS y otros servicios pueden requerir cuenta o costes.
+
+<img src="../../assets/skills/ios-simulator.svg" width="32" align="absmiddle" alt=""> **iOS Simulator** · [Fuente](https://github.com/conorluddy/ios-simulator-skill)
+
+Coincidencia probable: conorluddy/ios-simulator-skill. Automatiza compilación y pruebas en Xcode. Requiere Mac y Xcode para simulador de Apple: prioridad baja en Windows. Preferir pruebas en Android real o una Mac autorizada si llega a necesitarlas.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)

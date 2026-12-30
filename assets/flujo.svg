@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 492" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" fill="#F5F2EB">
+<title>Cómo revisamos una referencia</title>
+<rect width="400" height="492" rx="16" fill="#141512"/>
+<g stroke="#A9AC9F" stroke-width="2" fill="none">
+<path d="M200 68v26m-5-6 5 6 5-6M200 146v27m-5-6 5 6 5-6M200 223v18H100v49m-5-6 5 6 5-6M200 241h100v49m-5-6 5 6 5-6M100 346v13m-5-6 5 6 5-6M100 413v11m-5-6 5 6 5-6"/>
+</g>
+<rect x="40" y="18" width="320" height="50" rx="9" fill="#25291F"/>
+<text x="200" y="49" font-size="20" fill="#F5F2EB">Referencia pública</text>
+<rect x="40" y="96" width="320" height="50" rx="9" fill="#25291F"/>
+<text x="200" y="127" font-size="20" fill="#F5F2EB">Consultar fuentes originales</text>
+<rect x="40" y="174" width="320" height="50" rx="9" fill="#C7CE92"/>
+<text x="200" y="205" font-size="20" fill="#141512">¿Aporta algo nuevo?</text>
+<rect x="14" y="292" width="172" height="50" rx="9" fill="#25291F"/>
+<text x="100" y="313" font-size="18" fill="#F5F2EB">Escribir una nota</text>
+<text x="100" y="333" font-size="18" fill="#F5F2EB">verificable</text>
+<rect x="214" y="292" width="172" height="50" rx="9" fill="#25291F"/>
+<text x="300" y="313" font-size="18" fill="#F5F2EB">Descartar o</text>
+<text x="300" y="333" font-size="18" fill="#F5F2EB">quitar duplicados</text>
+<rect x="14" y="360" width="172" height="50" rx="9" fill="#25291F"/>
+<text x="100" y="381" font-size="18" fill="#F5F2EB">Prueba aislada</text>
+<text x="100" y="401" font-size="18" fill="#F5F2EB">opcional</text>
+<rect x="14" y="426" width="172" height="50" rx="9" fill="#25291F"/>
+<text x="100" y="447" font-size="18" fill="#F5F2EB">Actualizar la</text>
+<text x="100" y="467" font-size="18" fill="#F5F2EB">evidencia</text>
+<text x="126" y="273" fill="#C7CE92">Sí</text><text x="329" y="273">No</text></svg>

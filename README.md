@@ -156,15 +156,17 @@ Por cada hallazgo cita la frase, plantea una pregunta y propone una prueba.
 
 ## Del descubrimiento a la práctica
 
-```mermaid
-flowchart LR
-    A[Referencia pública] --> B[Fuentes originales]
-    B --> C{¿Aporta algo?}
-    C -->|No| D[Descartar o deduplicar]
-    C -->|Sí| E[Nota breve y verificable]
-    E --> F[Prueba aislada opcional]
-    F --> G[Actualizar evidencia]
-```
+<p align="center"><img src="assets/flujo.svg" width="400" alt="De la referencia pública a una nota verificada. El proceso también está disponible en texto."></p>
+
+<details>
+<summary>Leer el proceso en texto</summary>
+
+1. Busca la fuente original de la referencia.
+2. Si no aporta nada nuevo, descártala o elimina el duplicado.
+3. Si aporta algo, escribe una nota verificable. Puedes hacer una prueba aislada.
+4. Actualiza la evidencia y distingue lo que leíste de lo que probaste.
+
+</details>
 
 Cada nota tiene una categoría, fecha de revisión, estado y fuentes. Diferenciamos un recurso descubierto de uno probado. Lee el [método de curación](METHOD.md).
 

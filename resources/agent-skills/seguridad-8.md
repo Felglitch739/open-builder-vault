@@ -6,10 +6,26 @@ status: research
 
 # Seguridad (8)
 
-> Contexto de procedencia: [Fuente: @codehype_ y @harisahmad.ai, carrusel del 10 dic 2026. Revisado 25 dic 2026. El título dice 30, pero cinco diapositivas contienen ocho nombres cada una: 40 en total. El post no enlaza repos individuales; abajo se identifican coincidencias verificadas y alternativas cuando el nombre es ambiguo. No todos son skills autónomos ni compatibles de forma idéntica con Antigravity.](https://www.instagram.com/p/DgxErDzEwzA/)
+> [Carrusel original de @codehype_ y @harisahmad.ai](https://www.instagram.com/p/DgxErDzEwzA/) · 10 dic 2026. Las cinco listas suman 40 nombres, aunque el título anuncia 30. El carrusel no enlaza los repos. Indicamos las coincidencias probables y alternativas. La compatibilidad con Antigravity varía.
 
-[StaticAnalysis.skill, SharpEdges.skill, DifferentialReview, VariantAnalysis, FPCheck.skill, Supply Chain Risk Auditor.skill e InsecureDefaults — siete coincidencias directas en Trail of Bits: static-analysis, sharp-edges, differential-review, variant-analysis, fp-check, supply-chain-risk-auditor e insecure-defaults. Cubren escáneres estáticos (CodeQL/Semgrep), errores de API/configuración, revisión de diffs de Git, variantes de fallos, verificación de falsos positivos, riesgo de dependencias y valores predeterminados inseguros. Repo CC BY-SA 4.0 con marketplace documentado para Codex; el formato es plugin de Claude/Codex, no instalación Antigravity confirmada. Elegir differential-review, insecure-defaults y supply-chain-risk-auditor para revisar proyectos propios antes de desplegar. Confirmar findings manualmente.](https://github.com/trailofbits/skills)
+<img src="../../assets/skills/static-analysis.svg" width="32" align="absmiddle" alt=""> **Static Analysis** · [Fuente](https://github.com/trailofbits/skills)
 
-[ffufWebFuzzing — ffuf-web-fuzzing aparece en el marketplace separado trailofbits/skills-curated. Pruebas activas de aplicaciones web; baja prioridad por ahora frente a revisión de código y autorización. Usar solo sobre entornos propios de prueba o alcance autorizado explícitamente y con límites; no ejecutar sobre terceros ni servicios activos sin revisar impacto.](https://github.com/trailofbits/skills-curated/tree/main/plugins/ffuf-web-fuzzing)
+<img src="../../assets/skills/sharp-edges.svg" width="32" align="absmiddle" alt=""> **Sharp Edges** · [Fuente](https://github.com/trailofbits/skills)
+
+<img src="../../assets/skills/differential-review.svg" width="32" align="absmiddle" alt=""> **Differential Review** · [Fuente](https://github.com/trailofbits/skills)
+
+<img src="../../assets/skills/variant-analysis.svg" width="32" align="absmiddle" alt=""> **Variant Analysis** · [Fuente](https://github.com/trailofbits/skills)
+
+<img src="../../assets/skills/fp-check.svg" width="32" align="absmiddle" alt=""> **FP Check** · [Fuente](https://github.com/trailofbits/skills)
+
+<img src="../../assets/skills/supply-chain-risk-auditor.svg" width="32" align="absmiddle" alt=""> **Supply Chain Risk Auditor** · [Fuente](https://github.com/trailofbits/skills)
+
+<img src="../../assets/skills/insecure-defaults.svg" width="32" align="absmiddle" alt=""> **Insecure Defaults** · [Fuente](https://github.com/trailofbits/skills)
+
+Siete coincidencias directas en Trail of Bits: static-analysis, sharp-edges, differential-review, variant-analysis, fp-check, supply-chain-risk-auditor e insecure-defaults. Cubren escáneres estáticos (CodeQL/Semgrep), errores de API/configuración, revisión de diffs de Git, variantes de fallos, verificación de falsos positivos, riesgo de dependencias y valores predeterminados inseguros. Repo CC BY-SA 4.0 con marketplace documentado para Codex; el formato es plugin de Claude/Codex, no instalación Antigravity confirmada. Elegir differential-review, insecure-defaults y supply-chain-risk-auditor para revisar proyectos propios antes de desplegar. Confirmar findings manualmente.
+
+<img src="../../assets/skills/ffuf-web-fuzzing.svg" width="32" align="absmiddle" alt=""> **ffuf Web Fuzzing** · [Fuente](https://github.com/trailofbits/skills-curated/tree/main/plugins/ffuf-web-fuzzing)
+
+ffuf-web-fuzzing aparece en el marketplace separado trailofbits/skills-curated. Pruebas activas de aplicaciones web; baja prioridad por ahora frente a revisión de código y autorización. Usar solo sobre entornos propios de prueba o alcance autorizado explícitamente y con límites; no ejecutar sobre terceros ni servicios activos sin revisar impacto.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
