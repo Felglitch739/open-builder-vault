@@ -23,11 +23,20 @@ El objetivo es convertir referencias dispersas en decisiones útiles: qué hace 
 
 Cada tarjeta abre su índice. Entra sólo a la categoría que necesitas.
 
-| 01–06 · Índice | Explora por área |
-|:--|:--|
-| [![Agent skills — 12 notas](assets/agent-skills.svg)](resources/agent-skills/README.md)<br>[**Agent skills →**](resources/agent-skills/README.md) | [![UI / UX — 12 notas](assets/ui-ux.svg)](resources/ui-ux/README.md)<br>[**UI / UX →**](resources/ui-ux/README.md) |
-| [![Video & motion — 21 notas](assets/video-motion.svg)](resources/video-motion/README.md)<br>[**Video & motion →**](resources/video-motion/README.md) | [![Audio — 3 notas](assets/audio-transcription.svg)](resources/audio-transcription/README.md)<br>[**Audio →**](resources/audio-transcription/README.md) |
-| [![Roblox Game Dev — 17 notas](assets/roblox.svg)](resources/roblox/README.md)<br>[**Roblox Game Dev →**](resources/roblox/README.md) | [![Marketing — 4 notas](assets/marketing.svg)](resources/marketing/README.md)<br>[**Marketing →**](resources/marketing/README.md) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="left" valign="top"><a href="resources/agent-skills/README.md"><img src="assets/agent-skills.svg" width="390" alt="Agent skills — 12 notas"></a><br><a href="resources/agent-skills/README.md"><b>Agent skills →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/ui-ux/README.md"><img src="assets/ui-ux.svg" width="390" alt="UI / UX — 12 notas"></a><br><a href="resources/ui-ux/README.md"><b>UI / UX →</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top"><a href="resources/video-motion/README.md"><img src="assets/video-motion.svg" width="390" alt="Video &amp; motion — 21 notas"></a><br><a href="resources/video-motion/README.md"><b>Video &amp; motion →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/audio-transcription/README.md"><img src="assets/audio-transcription.svg" width="390" alt="Audio — 3 notas"></a><br><a href="resources/audio-transcription/README.md"><b>Audio →</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top"><a href="resources/roblox/README.md"><img src="assets/roblox.svg" width="390" alt="Roblox Game Dev — 17 notas"></a><br><a href="resources/roblox/README.md"><b>Roblox Game Dev →</b></a></td>
+    <td width="50%" align="left" valign="top"><a href="resources/marketing/README.md"><img src="assets/marketing.svg" width="390" alt="Marketing — 4 notas"></a><br><a href="resources/marketing/README.md"><b>Marketing →</b></a></td>
+  </tr>
+</table>
 
 <details>
 <summary>Últimas incorporaciones / 30 dic 2026</summary>
