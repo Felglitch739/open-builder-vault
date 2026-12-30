@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -34,5 +34,24 @@ Documentación oficial de Roblox: especificaciones de malla, texturas, rigging, 
 [Importador oficial (FBX/glTF/OBJ, previsualización, escala, import de rig/texturas):](https://create.roblox.com/docs/studio/importer)
 
 Estado: repos y documentación repasados; no se instalaron ni probaron en una experiencia. Recomendación: Blender MCP + procedural primero; UIverse para generación de mallas a partir de imagen si hardware/licencia lo permiten; Animate Roblox Characters cuando realmente necesites animar R6/R15.
+
+## Modelos de animales listos para prototipar (30 dic 2026)
+
+Priorizar muestras gratuitas con licencia comercial explícita y estilo coherente. CC0 permite uso comercial y adaptación sin atribución; CC BY 4.0 exige atribución y conservar información de licencia/cambios. Gratis no significa que cualquier asset de la Toolbox se pueda redistribuir. Revisión de fichas, no descarga ni runtime.
+
+| Recurso | Coste y licencia | Alcance |
+|---|---|---|
+| [Kenney Cube Pets](https://kenney.nl/assets/cube-pets) · [ficha GDevelop](https://gdevelop.io/asset-store/free/cube-pets-3d-cube-pets) | Gratis, CC0 según GDevelop | 24 modelos de animales cúbicos en ficha GDevelop; verificar contenido/licencia del ZIP actual de Kenney (su web bloqueó el índice de búsqueda). |
+| [Sneznyj Animated Cube Pets Free](https://3d.sneznyj.com/assets/cube-pets-free/) | Gratis, CC BY 4.0 | Chick, bunny, ladybug; 5 animaciones por animal; .rbxm con versión smooth y classic studs y animaciones por código, según autor. Atribuir al autor y licencia e indicar modificaciones; auditar scripts antes de importar. |
+| [Quaternius Ultimate Animated Animals](https://quaternius.com/packs/ultimateanimatedanimals.html) | Gratis, CC0 | 12 animales, animaciones incluidas, FBX/OBJ/glTF/Blend. |
+| [Quaternius Farm Animal Pack](https://quaternius.com/packs/farmanimal.html) | Gratis, CC0 | 7 animales de granja con animaciones. |
+| [Quaternius Cute Animated Monsters](https://quaternius.com/packs/cutemonsters) | Gratis, CC0 | 21 criaturas animadas, alternativas para biomas ficticios. |
+| [Quaternius Animated Dinosaur Pack](https://quaternius.com/packs/animateddinosaurs.html) | Gratis, CC0 | 6 dinosaurios con animaciones. |
+| [Vuena Free Rigged Low Poly Pets](https://vuena.itch.io/blocky-pets-free) | Gratis, CC0 en las dos muestras | Cat, fox, owl (13 clips cada uno); pig, sheep, cow en muestra de granja separada. FBX/GLB; pack completo distinto, de pago y licencia comercial propia. |
+| [Riclmbr 50 Rigged & Animated Studs Blocky Animals](https://riclmbr.itch.io/low-poly-animal-pack-50-rigged-animated-blocky-animals) | $3.24 USD en oferta, precio normal $4.99; CC0 anunciado | 50 animales, estética studs/blocky, rig, idle/walk, FBX/GLB/OBJ/Blend/PNG. No probado; comprobar licencia incluida antes de publicar y coste actual antes de comprar. |
+
+**[Pet Factory](https://3d.sneznyj.com/tools/pet-factory/)**: herramienta web gratuita de Sneznyj que admite GLB/glTF/FBX/OBJ con texturas, selecciona pose/cámara y genera iconos consistentes por animal/variante, exporta ZIP PNG/WebP, tabla Luau con nombres, rarezas y referencias, y modelos GLB con mutaciones. El autor indica ejecución local WebGL; no auditada. Los efectos animados del preview como lava o estrellas requieren implementación propia en Studio; no dar por hecho que se exportan. El derecho sobre el icono sigue la licencia del modelo original, incluida atribución si aplica. No usar probabilidades del generador como economía aprobada.
+
+**Flujo de prueba:** registrar URL, autor, versión, licencia y hash del archivo descargado; probar un cuadrúpedo, un ave y una criatura sencilla con poses idle/walk/reveal. Verificar jerarquía, escala, pivote, texturas, importación de clips, permisos de asset y coste de instanciar varias mascotas. Evitar scripts desconocidos en .rbxm, conservar assets visuales autorizados y animar localmente cuando sea posible. Exportar iconos a 256 o 512px según uso; no subir archivos de terceros sin permiso/licencia ni publicar como modelos reutilizables sin revisar los derechos y términos de Roblox. Referencia: [Studio Importer](https://create.roblox.com/docs/studio/importer) y [Creator Store](https://create.roblox.com/docs/production/creator-store). No se instalaron, descargaron, adquirieron ni probaron en Studio estos paquetes.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
