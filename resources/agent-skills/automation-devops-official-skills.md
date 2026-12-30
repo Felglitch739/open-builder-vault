@@ -6,14 +6,40 @@ status: research
 
 # Automatización y DevOps: skills oficiales para agentes
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 4 fichas con imágenes</summary>
+
+[n8n Skills](../../catalog/agent-skills/infra.md#ficha-n8n-skills) · [Supabase Agent Skills](../../catalog/agent-skills/infra.md#ficha-supabase-agent-skills) · [Docker Skills](../../catalog/agent-skills/infra.md#ficha-docker-skills) · [Cloudflare Skills](../../catalog/agent-skills/infra.md#ficha-cloudflare-skills)
+
+</details>
+<!-- catalog:end -->
+
 Fuente inicial: [48 Antigravity skills — @madetoscale2026, 24 dic 2026](https://www.instagram.com/reel/DhVkjwQxBia/). El video anuncia 6 categorías de ocho. Se observaron Superpowers, repos de seguridad/marketing, Remotion y un bloque de automatización con n8n, Supabase, Docker y Cloudflare. No se obtuvo una lista completa legible de las 48 etiquetas ni el documento ofrecido por DM. Cinco categorías ya tienen [notas de 40 skills](README.md); las cuatro siguientes son **referencias oficiales investigadas a partir del bloque adicional**, no atribución de ocho nombres exactos al reel.
 
-| Recurso | Para qué sirve | Licencia / compatibilidad |
-|---|---|---|
-| [n8n-io/skills](https://github.com/n8n-io/skills) | Crear y mantener workflows, expresiones, manejo de errores, credenciales, lifecycle, debugging y agentes. | Apache-2.0; repo documenta Codex y MCP. 14 skills de capacidad y una meta-skill; el MCP requiere instancia compatible, acceso y permisos de cuenta. |
-| [Supabase Agent Skills](https://github.com/supabase/agent-skills) | RLS, Auth, database y buenas prácticas PostgreSQL; actualizar decisiones contra docs. | MIT, [página oficial](https://supabase.com/features/agent-skills) documenta Codex. No sustituye auditoría de políticas ni pruebas de migración. |
-| [Docker skills](https://github.com/docker/skills) | Dockerfile, Compose, builds, optimización, troubleshooting y sandboxing. | Apache-2.0; Codex y Antigravity figuran como objetivos en repo. La plataforma Docker y servicios de terceros tienen sus propias condiciones. |
-| [Cloudflare skills](https://github.com/cloudflare/skills) | Workers, Agents SDK, plataformas y configuración de Cloudflare. | Apache-2.0; plugin Codex existe, MCP separado o nativo según host, posibles cuentas/costes. No habilitar permisos ni desplegar por defecto. |
+### [n8n-io/skills](https://github.com/n8n-io/skills) · [Ficha](../../catalog/agent-skills/infra.md#ficha-n8n-skills)
+
+**Para qué sirve** · Crear y mantener workflows, expresiones, manejo de errores, credenciales, lifecycle, debugging y agentes.
+
+**Licencia / compatibilidad** · Apache-2.0; repo documenta Codex y MCP. 14 skills de capacidad y una meta-skill; el MCP requiere instancia compatible, acceso y permisos de cuenta.
+
+### [Supabase Agent Skills](https://github.com/supabase/agent-skills) · [Ficha](../../catalog/agent-skills/infra.md#ficha-supabase-agent-skills)
+
+**Para qué sirve** · RLS, Auth, database y buenas prácticas PostgreSQL; actualizar decisiones contra docs.
+
+**Licencia / compatibilidad** · MIT, [página oficial](https://supabase.com/features/agent-skills) documenta Codex. No sustituye auditoría de políticas ni pruebas de migración.
+
+### [Docker skills](https://github.com/docker/skills) · [Ficha](../../catalog/agent-skills/infra.md#ficha-docker-skills)
+
+**Para qué sirve** · Dockerfile, Compose, builds, optimización, troubleshooting y sandboxing.
+
+**Licencia / compatibilidad** · Apache-2.0; Codex y Antigravity figuran como objetivos en repo. La plataforma Docker y servicios de terceros tienen sus propias condiciones.
+
+### [Cloudflare skills](https://github.com/cloudflare/skills) · [Ficha](../../catalog/agent-skills/infra.md#ficha-cloudflare-skills)
+
+**Para qué sirve** · Workers, Agents SDK, plataformas y configuración de Cloudflare.
+
+**Licencia / compatibilidad** · Apache-2.0; plugin Codex existe, MCP separado o nativo según host, posibles cuentas/costes. No habilitar permisos ni desplegar por defecto.
 
 ## Prioridad
 

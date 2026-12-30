@@ -6,6 +6,10 @@ status: research
 
 # Figma Community: cinco autores de ilustración, shaders y motion
 
+<!-- catalog:start -->
+**Fichas** · [3dicons](../../catalog/ui-ux/recursos.md#ficha-3dicons) · [3dicons para Figma](../../catalog/ui-ux/recursos.md#ficha-3dicons-para-figma)
+<!-- catalog:end -->
+
 Fuente: [carrusel de UX-UI Heroes](https://www.instagram.com/p/DhRenhgkVEV/), publicado el 22 de diciembre de 2026. Se leyeron sus ocho diapositivas: cinco personas, más portada, introducción y cierre. Son fuentes para aprender y estudiar recursos, no skills de Codex.
 
 | Autor / handle observado | Qué estudiar | Fuente corroborada |

@@ -1,6 +1,27 @@
 # Roblox Game Dev
 
-Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime.
+<!-- catalog:start -->
+[← Inicio](../../README.md) · [A–Z](../../catalog/README.md) · [Notas](#notas)
+
+<img src="../../assets/motion/roblox.svg" width="490" alt="Roblox Game Dev">
+
+**67 fichas** · Elige una carpeta para ver imágenes, requisitos, costes y fuentes.
+
+<p align="center">
+<a href="../../catalog/roblox/studio.md"><img src="../../assets/catalog/roblox/studio.svg" width="385" alt="Conectar Studio"></a>
+<a href="../../catalog/roblox/luau.md"><img src="../../assets/catalog/roblox/luau.svg" width="385" alt="Trabajar con Luau"></a>
+<a href="../../catalog/roblox/agentes.md"><img src="../../assets/catalog/roblox/agentes.svg" width="385" alt="Agentes para Studio"></a>
+<a href="../../catalog/roblox/asistentes.md"><img src="../../assets/catalog/roblox/asistentes.svg" width="385" alt="Organizar el proyecto"></a>
+<a href="../../catalog/roblox/modelar.md"><img src="../../assets/catalog/roblox/modelar.svg" width="385" alt="Modelar y animar"></a>
+<a href="../../catalog/roblox/interfaz.md"><img src="../../assets/catalog/roblox/interfaz.svg" width="385" alt="Diseñar para móvil"></a>
+<a href="../../catalog/roblox/efectos.md"><img src="../../assets/catalog/roblox/efectos.svg" width="385" alt="Movimiento y VFX"></a>
+<a href="../../catalog/roblox/sonido.md"><img src="../../assets/catalog/roblox/sonido.svg" width="385" alt="Crear sonido"></a>
+<a href="../../catalog/roblox/analitica.md"><img src="../../assets/catalog/roblox/analitica.svg" width="385" alt="Medir y experimentar"></a>
+<a href="../../catalog/roblox/publicar.md"><img src="../../assets/catalog/roblox/publicar.svg" width="385" alt="Preparar el lanzamiento"></a>
+</p>
+
+## Notas
+<!-- catalog:end -->
 
 - [Polish: un juego sencillo no tiene por qué sentirse descuidado](polish-un-juego-sencillo-no-tiene-por-que-sentirse-descuidado.md)
 - [Investigación adicional: jugabilidad, descubrimiento y retención](investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md)

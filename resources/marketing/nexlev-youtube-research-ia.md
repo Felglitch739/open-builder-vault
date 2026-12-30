@@ -6,6 +6,15 @@ status: research
 
 # NexLev y producción de YouTube con IA: investigación antes que volumen
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 5 fichas con imágenes</summary>
+
+[YouTube Studio Research](../../catalog/marketing/youtube.md#ficha-youtube-studio-research) · [NexLev](../../catalog/marketing/youtube.md#ficha-nexlev) · [NexLev Niche Finder](../../catalog/marketing/youtube.md#ficha-nexlev-niche-finder) · [NexLev Chrome Extension](../../catalog/marketing/youtube.md#ficha-nexlev-chrome-extension) · [NexLev MCP](../../catalog/marketing/youtube.md#ficha-nexlev-mcp)
+
+</details>
+<!-- catalog:end -->
+
 [Reel de @enpixeles.gpt, 17 dic 2026](https://www.instagram.com/reel/DhD7SlHqh1W/). Se observaron tres ideas: investigar nichos con NexLev, mejorar la naturalidad de la narración y usar Claude Code para automatizar guion, voz, imágenes y edición. Las cifras de vistas, crecimiento, pagos y tiempo del gráfico son ilustraciones promocionales sin evidencia independiente; no son previsiones de rentabilidad.
 
 ## NexLev

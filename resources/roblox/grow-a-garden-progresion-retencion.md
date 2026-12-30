@@ -6,6 +6,15 @@ status: research
 
 # Qué aprender de Grow a Garden: progresión, eventos y retorno voluntario
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 4 fichas con imágenes</summary>
+
+[Retención](../../catalog/roblox/analitica.md#ficha-retencion) · [Onboarding](../../catalog/roblox/analitica.md#ficha-onboarding) · [Experimentos](../../catalog/roblox/analitica.md#ficha-experimentos) · [Paid Random Items](../../catalog/roblox/publicar.md#ficha-paid-random-items)
+
+</details>
+<!-- catalog:end -->
+
 [Reel de @yelik.dev (13 dic 2026)](https://www.instagram.com/reel/Dg5zPokoB2b/) según su descripción: crecimiento al estar desconectado, rotación de tienda cada cinco minutos, eventos climáticos con multiplicadores altos y actualizaciones sociales. Es una interpretación del creador, no una auditoría del juego. Las cifras de tiempo/multiplicador no se comprobaron en gameplay; tampoco atribuir causalidad a estas mecánicas. [Roblox confirmó el récord histórico de concurrencia del juego en junio de 2025](https://about.roblox.com/newsroom/2025/06/roblox-infrastructure-supporting-record-breaking-games), no qué causó su éxito.
 
 | Idea general | Diseño responsable y medible |

@@ -6,6 +6,8 @@ status: research
 
 # Hooks negativos / Aperturas para reels y carruseles
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 > Contexto de procedencia: [Fuente: carrusel de @shubhek.gupta · 19 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/p/DhIbpeIIF1n/?img_index=3)
 
 Referencia creativa, no repo ni skill instalable. El autor propone seis enfoques para abrir contenido con tensión o curiosidad. La tercera diapositiva compartida se centra en cuestionar mitos. No garantiza alcance; comprobar con contenido propio.

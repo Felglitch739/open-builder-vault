@@ -6,6 +6,15 @@ status: research
 
 # Galerías de prompts visuales y webs animadas
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 11 fichas con imágenes</summary>
+
+[Header Design](../../catalog/ui-ux/inspiracion.md#ficha-header-design) · [Lafys](../../catalog/ui-ux/inspiracion.md#ficha-lafys) · [MotionSites.ai](../../catalog/ui-ux/web.md#ficha-motionsites-ai) · [AnimatedWebs](../../catalog/ui-ux/web.md#ficha-animatedwebs) · [Motionix](../../catalog/ui-ux/web.md#ficha-motionix) · [Cinematic Scroll](../../catalog/ui-ux/web.md#ficha-cinematic-scroll) · [MotionSites Agent Skills](../../catalog/ui-ux/web.md#ficha-motionsites-agent-skills) · [Cinematic Scroll Websites](../../catalog/ui-ux/web.md#ficha-cinematic-scroll-websites) · [Walk In](../../catalog/ui-ux/web.md#ficha-walk-in) · [3D Website Builder](../../catalog/ui-ux/web.md#ficha-3d-website-builder) · [MotionSites Web Builder](../../catalog/ui-ux/web.md#ficha-motionsites-web-builder)
+
+</details>
+<!-- catalog:end -->
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 carrusel de @dailywebdesign, acreditado a @ux.robin, 25 dic 2026. Revisadas sus seis diapositivas y las cinco páginas oficiales. No son repositorios open source ni skills instalables por sí mismos. [Ver publicación](https://www.instagram.com/p/DhYRlTNiUpH/)

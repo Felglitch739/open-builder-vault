@@ -6,6 +6,10 @@ status: research
 
 # Keyframes y Higgsfield — video programable y muestras creativas
 
+<!-- catalog:start -->
+**Fichas** · [Keyframes](../../catalog/video-motion/produccion.md#ficha-keyframes) · [Higgsfield](../../catalog/video-motion/produccion.md#ficha-higgsfield)
+<!-- catalog:end -->
+
 ## Keyframes: paquete comercial para explainers
 
 [Reel de @speedy_devv, 26 dic 2026](https://www.instagram.com/reel/DhaoPyUMDUL/). El autor afirma usar su producto para editar explainers de visualización técnica. Se observaron diagramas, gráficos animados, tipografía cinética y composiciones 3D. Sus métricas de redes son afirmaciones del vendedor; no garantizan resultados de otra cuenta.

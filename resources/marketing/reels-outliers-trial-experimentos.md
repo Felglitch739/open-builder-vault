@@ -5,6 +5,10 @@ status: research
 ---
 # Encontrar outliers y experimentar con Trial Reels
 
+<!-- catalog:start -->
+**Fichas** · [Trial Reels](../../catalog/marketing/retencion.md#ficha-trial-reels)
+<!-- catalog:end -->
+
 Fuente: [@marketing.shekhar](https://www.instagram.com/reel/DhR6MtSIM_1/), publicación 22 dic 2026. La descripción recomienda estudiar diez cuentas de un nicho, localizar reels que superen cinco veces el rendimiento típico del perfil, analizar apertura, duración y motivo de compartir, y crear versiones propias. Se propone como heurística, no prueba causal ni garantía de viralidad.
 
 ## Método práctico y repetible
@@ -27,4 +31,4 @@ Registrar vistas, alcance, tiempo medio de reproducción si se dispone, comparti
 ## Prompt para un agente
 > Estudia un conjunto de cuentas comparables al nicho. Recoge únicamente datos públicos, registra URL y fecha. Calcula outliers contra mediana de reels con exposición comparable, no contra seguidores. Describe el patrón narrativo como hipótesis; evita copiar texto, audio, estética distintiva o reutilizar clips. Propón tres ideas originales con prueba que podamos mostrar, un hook diferente por variante, una CTA medible y una plantilla para evaluar 24/72 h. No publiques ni inventes métricas.
 
-Fuentes oficiales adicionales: [métricas de tiempo de reproducción](https://about.fb.com/news/2023/04/instagram-reels-trending-audio-and-gifts-updates/) y [recomendaciones de contenido original](https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/). 
+Fuentes oficiales adicionales: [métricas de tiempo de reproducción](https://about.fb.com/news/2023/04/instagram-reels-trending-audio-and-gifts-updates/) y [recomendaciones de contenido original](https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/).

@@ -6,10 +6,21 @@ status: research
 
 # Diseño de READMEs visuales y perfiles GitHub
 
-| Recurso | Uso | Decisión |
-|---|---|---|
-| [GitSkins](https://www.gitskins.com/) | Diseñar perfiles README y portafolios a partir de información pública. | Explorar preview y [precios](https://www.gitskins.com/pricing); revisar permisos GitHub y licencias de plantillas antes de conectar o pagar. |
-| [GPRM](https://gprm.itsvg.in/) • [repo](https://github.com/VishwaGauravIn/github-profile-readme-maker) | Builder de README de perfil, código Markdown y badges. | Corrección: enlazar herramienta y repo original, no un blog comparativo. Revisar licencia de cada imagen dinámica. |
+<!-- catalog:start -->
+**Fichas** · [GitSkins](../../catalog/ui-ux/perfil.md#ficha-gitskins) · [GPRM](../../catalog/ui-ux/perfil.md#ficha-gprm) · [GPRM · código](../../catalog/ui-ux/perfil.md#ficha-gprm-codigo)
+<!-- catalog:end -->
+
+### [GitSkins](https://www.gitskins.com/) · [Ficha](../../catalog/ui-ux/perfil.md#ficha-gitskins)
+
+**Uso** · Diseñar perfiles README y portafolios a partir de información pública.
+
+**Decisión** · Explorar preview y [precios](https://www.gitskins.com/pricing); revisar permisos GitHub y licencias de plantillas antes de conectar o pagar.
+
+### [GPRM](https://gprm.itsvg.in/) • [repo](https://github.com/VishwaGauravIn/github-profile-readme-maker) · [Ficha](../../catalog/ui-ux/perfil.md#ficha-gprm)
+
+**Uso** · Builder de README de perfil, código Markdown y badges.
+
+**Decisión** · Corrección: enlazar herramienta y repo original, no un blog comparativo. Revisar licencia de cada imagen dinámica.
 
 Complementos ya catalogados: [Stack Diagram](../agent-skills/creative-direction-skills.md) para arquitectura y [Pele](../agent-skills/frontend-architecture-references.md) para diagramas SVG.
 

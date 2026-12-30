@@ -6,6 +6,15 @@ status: research
 
 # Galerías de referencia UI/UX y movimiento móvil (25 dic 2026)
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 10 fichas con imágenes</summary>
+
+[Landbook](../../catalog/ui-ux/inspiracion.md#ficha-landbook) · [Recent.design](../../catalog/ui-ux/inspiracion.md#ficha-recent-design) · [Landdding](../../catalog/ui-ux/inspiracion.md#ficha-landdding) · [SceneAI](../../catalog/ui-ux/inspiracion.md#ficha-sceneai) · [Pixlpin](../../catalog/ui-ux/producto.md#ficha-pixlpin) · [Pixlpin MCP](../../catalog/ui-ux/producto.md#ficha-pixlpin-mcp) · [60fps.design](../../catalog/ui-ux/producto.md#ficha-60fps-design) · [60fps Plugin](../../catalog/ui-ux/producto.md#ficha-60fps-plugin) · [Dedly](../../catalog/ui-ux/producto.md#ficha-dedly) · [Prompt Motion](../../catalog/ui-ux/producto.md#ficha-prompt-motion)
+
+</details>
+<!-- catalog:end -->
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 [Fuente: @uiux_suprith, 22 dic 2026, publicación de cinco referencias visuales.](https://www.instagram.com/p/DhQbWF9xJQm/)

@@ -6,6 +6,8 @@ status: research
 
 # Pulido de una app móvil: del prototipo al producto
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 [Fuente: reel de @jaydonkwan_ · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVh2C8Pz8r/)

@@ -1,0 +1,264 @@
+{
+  "category": "marketing",
+  "title": "Marketing y contenido",
+  "topics": [
+    {
+      "slug": "estrategia",
+      "title": "Definir una campaña",
+      "items": [
+        {
+          "name": "Marketing Skills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "summary": "Selecciona una estrategia de contenido y mide el resultado antes de escalarla.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Marketing Council",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-council/SKILL.md",
+          "summary": "Reúne perspectivas diferentes para convertir una duda de producto en un experimento.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Product Marketing",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing",
+          "summary": "Registra audiencia, oferta y evidencia antes de redactar una campaña.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Content Strategy",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy",
+          "summary": "Elige temas y formatos según la audiencia y el objetivo del producto.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Copywriting",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+          "summary": "Redacta una propuesta de valor y una llamada a la acción para una página.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Marketing Psychology",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology",
+          "summary": "Contrasta hipótesis sobre las decisiones de compra de tu audiencia.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        }
+      ]
+    },
+    {
+      "slug": "crecimiento",
+      "title": "Posicionar y medir",
+      "items": [
+        {
+          "name": "SEO Audit",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit",
+          "summary": "Revisa cómo se descubre una página y prioriza mejoras de contenido.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "AI SEO",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+          "summary": "Organiza información útil y verificable para buscadores y asistentes.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Programmatic SEO",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo",
+          "summary": "Planifica páginas por datos cuando cada una aporta información diferente.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "Pricing",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+          "summary": "Compara paquetes, límites y criterios para comunicar precios.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        },
+        {
+          "name": "A/B Testing",
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
+          "summary": "Define una hipótesis, una métrica y un criterio de cierre antes de probar dos variantes.",
+          "compat": "Codex · Claude Code",
+          "cost": "Consumo del agente",
+          "license": "MIT",
+          "status": "research",
+          "note": "agent-skills/marketing-8.md",
+          "image": "https://opengraph.githubassets.com/cfca70fc54b1eecbe4ba7bf1989b3d26c1449ef6162c689f6c3a5c42a69ee5cc/coreyhaines31/marketingskills",
+          "width": 390,
+          "credit": "Vista de GitHub"
+        }
+      ]
+    },
+    {
+      "slug": "youtube",
+      "title": "Investigar en YouTube",
+      "items": [
+        {
+          "name": "YouTube Studio Research",
+          "url": "https://support.google.com/youtube/answer/17232321?hl=en",
+          "summary": "Busca temas y contrasta el interés de la audiencia con datos de tu canal.",
+          "compat": "YouTube Studio",
+          "cost": "Acceso con cuenta",
+          "license": "Términos de YouTube",
+          "status": "research",
+          "note": "marketing/nexlev-youtube-research-ia.md",
+          "image": "https://www.youtube.com/yts/img/favicon_144-vfliLAfaB.png",
+          "width": 390,
+          "credit": "YouTube Creators"
+        },
+        {
+          "name": "NexLev",
+          "url": "https://www.nexlev.io/",
+          "summary": "Investiga canales, palabras clave y videos destacados de YouTube.",
+          "compat": "Web; MCP para ChatGPT y Claude",
+          "cost": "Planes Free, Lite y Pro según nota",
+          "license": "Servicio propietario",
+          "status": "research",
+          "note": "marketing/nexlev-youtube-research-ia.md",
+          "image": "https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120",
+          "width": 68,
+          "credit": "NexLev en Chrome Web Store"
+        },
+        {
+          "name": "NexLev Niche Finder",
+          "url": "https://www.nexlev.io/niche-finder",
+          "summary": "Compara nichos de YouTube y revisa estimaciones de demanda antes de crear contenido.",
+          "compat": "Web",
+          "cost": "Pro según la nota",
+          "license": "Servicio",
+          "status": "research",
+          "note": "marketing/nexlev-youtube-research-ia.md",
+          "image": "https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120",
+          "width": 68,
+          "credit": "NexLev en Chrome Web Store"
+        },
+        {
+          "name": "NexLev Chrome Extension",
+          "url": "https://chromewebstore.google.com/detail/nexlev-youtube-research-a/ddlgficaecdmmddmjmnhcmlidjokcijd",
+          "summary": "Extensión para investigar canales, palabras clave y videos de YouTube.",
+          "compat": "Extensión de Chrome",
+          "cost": "Sin confirmar",
+          "license": "Sin confirmar",
+          "status": "research",
+          "note": "marketing/nexlev-youtube-research-ia.md",
+          "image": "https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120",
+          "width": 68,
+          "credit": "NexLev en Chrome Web Store"
+        },
+        {
+          "name": "NexLev MCP",
+          "url": "https://www.nexlev.io/mcp",
+          "summary": "Consulta métricas y nichos de YouTube desde un agente con permisos de lectura.",
+          "compat": "ChatGPT · Claude",
+          "cost": "Free, Lite o Pro",
+          "license": "Según plan",
+          "status": "research",
+          "note": "marketing/nexlev-youtube-research-ia.md",
+          "image": "https://lh3.googleusercontent.com/JEAVcJJDA5kq5ubJOvmH0JpUo6WOlGjWLixWKeWd0ak53m9fsilEqB4q3i2JZqs0ePqkG0wtM6tVpcdpW84X6xso=s120",
+          "width": 68,
+          "credit": "NexLev en Chrome Web Store"
+        }
+      ]
+    },
+    {
+      "slug": "retencion",
+      "title": "Probar nuevos formatos",
+      "items": [
+        {
+          "name": "Trial Reels",
+          "url": "https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/",
+          "summary": "Prueba un reel con una audiencia nueva antes de compartirlo con tus seguidores.",
+          "compat": "Instagram",
+          "cost": "Según disponibilidad",
+          "license": "Términos de Instagram",
+          "status": "research",
+          "note": "marketing/reels-outliers-trial-experimentos.md",
+          "image": "https://about.fb.com/wp-content/uploads/2024/12/IG-Trial-Reels_Header.jpg?w=1200",
+          "width": 390,
+          "credit": "Imagen del sitio"
+        },
+        {
+          "name": "Duolingo · Rachas",
+          "url": "https://blog.duolingo.com/improving-the-streak/",
+          "summary": "Estudia cómo medir la creación de un hábito sin confundir recurrencia con aprendizaje.",
+          "compat": "Caso de estudio",
+          "cost": "Lectura abierta",
+          "license": "Contenido del autor",
+          "status": "research",
+          "note": "marketing/duolingo-habitos-retencion-gamificacion.md",
+          "image": "https://d35aaqx5ub95lt.cloudfront.net/images/duolingo-touch-icon2.png",
+          "width": 64,
+          "credit": "Duolingo"
+        }
+      ]
+    }
+  ]
+}

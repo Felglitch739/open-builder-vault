@@ -6,6 +6,15 @@ status: research
 
 # Modelado 3D para Roblox: referencia → Blender → asset de juego (25 dic 2026)
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 4 fichas con imágenes</summary>
+
+[Claude Roblox Blender Skill](../../catalog/roblox/modelar.md#ficha-claude-roblox-blender-skill) · [Scenario Blender Expert](../../catalog/roblox/modelar.md#ficha-scenario-blender-expert) · [Animate Roblox Characters](../../catalog/roblox/modelar.md#ficha-animate-roblox-characters) · [Studio Importer](../../catalog/roblox/modelar.md#ficha-studio-importer)
+
+</details>
+<!-- catalog:end -->
+
 @nochuhere_, 18 dic 2026. Video visto: compara un modelo de mascota tosco con otro de alas más definidas, malla visible y resultado colorido en Studio; el creador ofrece una skill gratuita. No verifiqué la topología, rig, rendimiento o la entrega del reel directamente. [Ver publicación](https://www.instagram.com/reel/DhHlR9QutqA/)
 
 [1. Claude Roblox Blender Skill / UIverse](https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse) — PRIORIDAD ALTA si se dispone de GPU compatible. Encontré el repositorio público (VynoxGames, anteriormente uiverse-dev) que enlaza el tutorial del mismo creador. La versión vigente muestra la skill blender-3d-uiverse; MIT. Hunyuan3D-2mini genera la forma desde una vista; Blender por Python/MCP limpia, orienta, separa las piezas, reduce topología, revisa renders desde varios ángulos y exporta un FBX con partes coloreables. No es puramente Claude dibujando mallas; el generador es aparte. El README documenta Windows con build portátil, Blender 4.2+, Python/Pillow y NVIDIA de 8 GB VRAM o más. Codex puede leer SKILL.md pero adaptación no probada. Verificar licencia comunitaria de Hunyuan antes de monetizar. Para computadoras con gráfica integrada AMD, priorizar la ruta procedural; comprobar la GPU antes de descargar el modelo. Los pasos de Blender sí pueden ejecutarse sin ese generador.

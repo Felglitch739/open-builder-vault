@@ -1,6 +1,27 @@
 # UI/UX y dirección visual
 
-Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime.
+<!-- catalog:start -->
+[← Inicio](../../README.md) · [A–Z](../../catalog/README.md) · [Notas](#notas)
+
+<img src="../../assets/motion/ui-ux.svg" width="490" alt="UI / UX">
+
+**73 fichas** · Elige una carpeta para ver imágenes, requisitos, costes y fuentes.
+
+<p align="center">
+<a href="../../catalog/ui-ux/inspiracion.md"><img src="../../assets/catalog/ui-ux/inspiracion.svg" width="385" alt="Buscar referencias"></a>
+<a href="../../catalog/ui-ux/producto.md"><img src="../../assets/catalog/ui-ux/producto.svg" width="385" alt="Estudiar flujos reales"></a>
+<a href="../../catalog/ui-ux/web.md"><img src="../../assets/catalog/ui-ux/web.svg" width="385" alt="Diseñar sitios animados"></a>
+<a href="../../catalog/ui-ux/recursos.md"><img src="../../assets/catalog/ui-ux/recursos.svg" width="385" alt="Iconos e ilustraciones"></a>
+<a href="../../catalog/ui-ux/tipo.md"><img src="../../assets/catalog/ui-ux/tipo.svg" width="385" alt="Tipografía y fondos"></a>
+<a href="../../catalog/ui-ux/prototipo.md"><img src="../../assets/catalog/ui-ux/prototipo.svg" width="385" alt="Prototipos y mockups"></a>
+<a href="../../catalog/ui-ux/sistemas.md"><img src="../../assets/catalog/ui-ux/sistemas.svg" width="385" alt="Componentes y kits"></a>
+<a href="../../catalog/ui-ux/interaccion.md"><img src="../../assets/catalog/ui-ux/interaccion.svg" width="385" alt="Animar la interfaz"></a>
+<a href="../../catalog/ui-ux/bloques.md"><img src="../../assets/catalog/ui-ux/bloques.svg" width="385" alt="Construir con bloques"></a>
+<a href="../../catalog/ui-ux/perfil.md"><img src="../../assets/catalog/ui-ux/perfil.svg" width="385" alt="Personalizar GitHub"></a>
+</p>
+
+## Notas
+<!-- catalog:end -->
 
 - [Checklist anti-AI-slop para revisar interfaces](checklist-anti-ai-slop-para-revisar-interfaces.md)
 - [Pulido de una app móvil: del prototipo al producto](pulido-de-una-app-movil-del-prototipo-al-producto.md)

@@ -6,6 +6,10 @@ status: research
 
 # Show My Code — mapa interactivo y explicación de codebases
 
+<!-- catalog:start -->
+**Fichas** · [Show My Code](../../catalog/agent-skills/plan.md#ficha-show-my-code)
+<!-- catalog:end -->
+
 **Prioridad alta para documentación y aprendizaje.** [Publicación de Felipe Salinas (19 dic 2026)](https://www.instagram.com/p/DhKADquBE03/) y [repositorio original MIT](https://github.com/felipesalinasr/show-my-code). Es una skill de agente, no un IDE ni un analizador de seguridad.
 
 ## Qué hace según la documentación

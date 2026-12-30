@@ -6,6 +6,10 @@ status: research
 
 # Roblox Analytics: detectar en qué paso se van los jugadores (25 dic 2026)
 
+<!-- catalog:start -->
+**Fichas** · [AnalyticsService](../../catalog/roblox/analitica.md#ficha-analyticsservice)
+<!-- catalog:end -->
+
 @oksitaine, reel del 15 nov 2026. Explica los embudos de Roblox; en su caso reporta que cuatro de cinco jugadores de consola abandonaban su tutorial. Es su ejemplo; no implica que otras experiencias tengan esa tasa de abandono. [Ver publicación](https://www.instagram.com/reel/DfyuNtjSTe1/)
 
 PRIORIDAD ALTA · No hay que instalar otra skill/MCP ni contratar analítica externa. Roblox AnalyticsService ofrece eventos nativos de onboarding, progresión, tienda, economía y eventos personalizados. El panel de Funnel permite comparar conversiones por plataforma (móvil, PC, consola) y cohorte. Documentación oficial: [Ver fuente](https://create.roblox.com/docs/production/analytics/funnel-events)

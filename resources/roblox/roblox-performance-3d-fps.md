@@ -5,6 +5,10 @@ status: research
 ---
 # Roblox: auditoría de FPS y assets 3D con evidencia
 
+<!-- catalog:start -->
+**Fichas** · [MicroProfiler](../../catalog/roblox/analitica.md#ficha-microprofiler)
+<!-- catalog:end -->
+
 Fuente: [@momentumcash, TikTok](https://www.tiktok.com/@momentumcash/video/7710962494893722911), video de 13 s sobre Claude, Roblox y Blender. Se observaron frames sobre el coste de modelos y eliminación de sombras innecesarias, y una sugerencia sobre objetos que no se mueven por separado. No se obtuvo su prompt completo ni se comprobó ninguna mejora de FPS. El siguiente prompt es propio, basado en documentación oficial.
 
 ## Método

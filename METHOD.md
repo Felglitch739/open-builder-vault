@@ -26,4 +26,13 @@ Esta biblioteca documenta **qué usar, para qué, cuándo y con qué límites**.
 
 **Privacidad:** usar datos sintéticos y entornos de prueba; no autorizar integraciones, subidas ni permisos extensos por defecto. Nunca incluir datos internos en un commit público.
 
-[← Inicio](README.md)
+## Fichas visuales
+
+Revisión editorial del 30 de diciembre de 2026. Cada ficha enlaza al recurso y a una nota con contexto. La fecha de investigación original está en la nota. El coste y la licencia pueden cambiar. «Consulta abierta» describe el acceso al código o a la documentación. Los modelos, servicios y equipos necesarios pueden tener costes adicionales.
+
+- `research` indica revisión documental. `hold` señala una limitación pendiente y `archived` un repositorio archivado. Una imagen cargada no acredita una prueba del producto.
+- Las imágenes se enlazan desde sitios de los autores, sus perfiles, tiendas oficiales o repositorios. «Vista de GitHub» identifica una vista previa generada por GitHub. Algunas fichas usan el icono del dominio servido por Google. Las skills sin portada independiente comparten la imagen de su paquete.
+- Las marcas y las imágenes pertenecen a sus titulares. No se incluye una licencia de reutilización. Si una vista previa deja de cargar, el enlace de la fuente y la nota siguen disponibles.
+- Las fichas distinguen el producto, su repositorio y sus complementos cuando tienen usos o destinos diferentes. Los enlaces de soporte, precios, bibliografía y publicaciones de procedencia se conservan en las notas.
+
+[Índice A–Z](catalog/README.md) · [Inicio](README.md)

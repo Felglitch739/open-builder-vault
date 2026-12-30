@@ -6,6 +6,15 @@ status: research
 
 # Roblox UI con IA: referencias, sistema visual y revisión anti-slop (25 dic 2026)
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 8 fichas con imágenes</summary>
+
+[CollectionService](../../catalog/roblox/luau.md#ficha-collectionservice) · [Roblox UI Skill](../../catalog/roblox/interfaz.md#ficha-roblox-ui-skill) · [Bloxma](../../catalog/roblox/interfaz.md#ficha-bloxma) · [Porter Buddy](../../catalog/roblox/interfaz.md#ficha-porter-buddy) · [UIScale](../../catalog/roblox/interfaz.md#ficha-uiscale) · [GuiButton.Activated](../../catalog/roblox/interfaz.md#ficha-guibutton-activated) · [9-Slice](../../catalog/roblox/interfaz.md#ficha-9-slice) · [TweenService](../../catalog/roblox/efectos.md#ficha-tweenservice)
+
+</details>
+<!-- catalog:end -->
+
 @cuhfilme, 30 sep 2026. Muestra un HUD de simulador con hotbar, moneda, accesos laterales y una tienda de marco ilustrado con productos y CTA de color. Revisé el video visualmente sin audio; no pude confirmar el nombre de una skill del creador. En los comentarios recomiendan reunir capturas de referencias para el agente y se menciona Bloxma. Las siguientes herramientas se verificaron de manera independiente; no atribuirlas todas al reel. [Ver publicación](https://www.instagram.com/reel/Dd7nPHeyPnI/)
 
 [1. Roblox UI Skill (isaiahagi/roblox-ui-skill)](https://github.com/isaiahagi/roblox-ui-skill) — PRIORIDAD ALTA para experimentar. MIT, Codex/Claude, dos skills ($roblox-ui y $roblox-ui-review) que separan construcción y crítica, guías por género incluyendo simuladores, revisión de UI en Studio, catálogo visual/código/proceso, kit Luau y linter Node. Cuidado: README de v0.2.0 advierte que aún no han ejecutado linter, auditoría, kit, ejemplos ni instalador. Revisar archivos antes de ejecutar e instalar sólo en copia/rama con permiso; usar principios y evaluación primero. No confundir con skill de cuhfilme.

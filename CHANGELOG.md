@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30 — Catálogo visual
+
+- [306 fichas](catalog/README.md) en seis categorías y 47 guías por tarea. Enlaces a proyectos, imágenes externas con procedencia, entorno, coste, licencia y estado.
+- Navegación entre índice, guías y notas. Las comparativas extensas se leen en una columna.
+- Se mantiene la portada y la firma de Félix. Las fichas se regeneran desde JSON con Python.
+
 ## 2026-12-30 — Lectura en móvil
 
 - Diagrama vertical con alternativa en texto. Enlaces breves en 19 notas y 40 iconos originales en las cinco listas de skills.

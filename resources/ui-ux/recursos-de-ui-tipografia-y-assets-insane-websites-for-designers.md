@@ -6,6 +6,15 @@ status: research
 
 # Recursos de UI, tipografía y assets: Insane Websites for Designers
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 6 fichas con imágenes</summary>
+
+[Mobbin](../../catalog/ui-ux/producto.md#ficha-mobbin) · [Fontjoy](../../catalog/ui-ux/tipo.md#ficha-fontjoy) · [Lummi](../../catalog/ui-ux/tipo.md#ficha-lummi) · [Grainient](../../catalog/ui-ux/tipo.md#ficha-grainient) · [Uiverse.io](../../catalog/ui-ux/bloques.md#ficha-uiverse-io) · [Galaxy · Uiverse](../../catalog/ui-ux/bloques.md#ficha-galaxy-uiverse)
+
+</details>
+<!-- catalog:end -->
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 @dailywebdesign / @ui.abraham, 23 dic 2026. Revisé las 7 diapositivas (portada + 6 recursos) el 25 dic. [Ver publicación](https://www.instagram.com/p/DhSr6fsjdOw/)

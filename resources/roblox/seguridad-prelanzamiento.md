@@ -6,6 +6,15 @@ status: research
 
 # Seguridad Roblox antes del lanzamiento — checklist defensivo
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 4 fichas con imágenes</summary>
+
+[RemoteEvents](../../catalog/roblox/luau.md#ficha-remoteevents) · [client-server boundary](../../catalog/roblox/publicar.md#ficha-client-server-boundary) · [security tactics](../../catalog/roblox/publicar.md#ficha-security-tactics) · [server-side detection](../../catalog/roblox/publicar.md#ficha-server-side-detection)
+
+</details>
+<!-- catalog:end -->
+
 [Reel @playfuseabrainrot, 26 dic 2026](https://www.instagram.com/reel/DhafKZ9vDiO/): el autor anuncia que intentó vulnerar su propio juego antes del lanzamiento. En los cuadros observados se ve una prueba relacionada con teletransporte/interacción y un rechazo. No se inspeccionó su código, no se verificaron sus resultados ni se obtuvo transcripción completa. La lección útil: probar que el servidor rechaza acciones que un cliente no debe poder realizar.
 
 ## Pruebas de aceptación (sólo en juego propio y entorno de prueba)

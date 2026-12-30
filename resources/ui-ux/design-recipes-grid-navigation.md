@@ -6,6 +6,10 @@ status: research
 
 # Recetas de grid, navegación y vocabulario de efectos
 
+<!-- catalog:start -->
+**Fichas** · [Ariakit Recipes – Navigation](../../catalog/ui-ux/prototipo.md#ficha-ariakit-recipes-navigation)
+<!-- catalog:end -->
+
 ## Grid responsive
 
 Referencia histórica [@ux_dose](https://vt.tiktok.com/ZSpTDVrG5/), no reobservada en esta revisión. Punto de partida, no regla universal: móvil 4 columnas (margen/gutter 16), tablet 8 (32/24), escritorio 12 (contenedor con máximo y gutter 24). Validar flujo, contenido, accesibilidad y anchuras reales. Una tabla densa o una pantalla de juego pueden requerir otro grid.

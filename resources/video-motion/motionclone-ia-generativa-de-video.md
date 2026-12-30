@@ -6,6 +6,10 @@ status: research
 
 # MotionClone / IA generativa de video
 
+<!-- catalog:start -->
+**Fichas** · [MotionClone](../../catalog/video-motion/generacion.md#ficha-motionclone)
+<!-- catalog:end -->
+
 > Contexto de procedencia: Fuente: [carrusel de @juanbertorello.ia](https://www.instagram.com/p/DhGgmdQDEC2/) · 18 dic 2026. Revisado 22 dic 2026. Leí las diez diapositivas y contrasté el README de cada repositorio. No ejecuté instalaciones ni pruebas.
 
 Prioridad baja: implementación de investigación basada en modelos de difusión y módulos de movimiento, no un editor general ni una skill ligera; instalación y peso de modelos mayores. Considerar solo para un caso de generación con movimiento de referencia.

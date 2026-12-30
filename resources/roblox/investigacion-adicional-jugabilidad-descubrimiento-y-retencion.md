@@ -6,6 +6,10 @@ status: research
 
 # Investigación adicional: jugabilidad, descubrimiento y retención
 
+<!-- catalog:start -->
+**Fichas** · [Funnel Events](../../catalog/roblox/analitica.md#ficha-funnel-events) · [Developer Products](../../catalog/roblox/publicar.md#ficha-developer-products)
+<!-- catalog:end -->
+
 Onboarding oficial (FTUE): objetivo inmediato → acción central → recompensa real → siguiente objetivo. Probar primero con jugadores nuevos sin explicarles nada. Hipótesis inicial: que puedan completar la primera acción y recibir feedback en menos de un minuto; medir, no tomarlo como regla universal. [Ver fuente](https://create.roblox.com/docs/production/game-design/onboarding)
 
 Discovery oficial: una miniatura que muestre de qué va el juego y una experiencia distintiva ayudan a convertir impresiones en partidas. Evitar clones indistinguibles, promesas falsas y clickbait. No hay receta garantizada para volverse viral. [Ver fuente](https://create.roblox.com/docs/discovery-faq)

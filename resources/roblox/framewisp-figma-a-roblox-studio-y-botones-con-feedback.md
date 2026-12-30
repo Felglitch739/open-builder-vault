@@ -6,6 +6,10 @@ status: research
 
 # Framewisp: Figma a Roblox Studio y botones con feedback
 
+<!-- catalog:start -->
+**Fichas** · [Framewisp](../../catalog/roblox/interfaz.md#ficha-framewisp)
+<!-- catalog:end -->
+
 [Fuente: @phox_dev, 29 nov 2026. Reel y descripción vistos.](https://www.instagram.com/reel/DgV2v0XJIq5/)
 
 Construcción del botón: base oscura visible debajo de la cara principal, textura de semitono y reflejos contenidos en la cara; icono y texto independientes para moverlos sin deformar todo. Efectos Framewisp: _smooth (escala al hover y pulsación), _gleam (brillo que cruza la etiqueta), _lean (inclinación de icono). Se puede conseguir el mismo efecto visual con Luau/UI nativos, sin plugin.

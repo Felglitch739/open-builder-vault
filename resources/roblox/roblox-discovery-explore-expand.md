@@ -6,6 +6,8 @@ status: research
 
 # Roblox Discovery: explore → expand (sin hacks)
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 **Fuente de inspiración:** [Alosooo, TikTok, parte 1](https://www.tiktok.com/@muellqwix6s/video/7721683340151049494). En las escenas revisadas, el autor sugiere que Roblox prueba el juego con grupos pequeños y lo amplía si hacen clic, se quedan y regresan; muestra cifras de audiencia e ingresos que no verificamos. Su supuesto «trust score» no es una métrica oficial publicada (el propio video lo advierte). No existe un método comprobado para forzar el algoritmo.
 
 ## Qué sí confirma Roblox
@@ -20,12 +22,29 @@ Según [Discovery oficial](https://create.roblox.com/docs/discovery) y [FAQ de D
 
 ## Qué hacer esta semana (cuando esté listo para pruebas)
 
-| Señal | Experimento | Evidencia |
-|---|---|---|
-| PTR bajo | Miniaturas originales que representen el verdadero loop; activar personalización si está disponible | Impresiones y PTR por fuente |
-| Bounce inicial alto | Observar a 5–10 jugadores nuevos sin coaching; eliminar pasos que no aportan antes de la primera recompensa | Salidas <60 s / 61–180 s, embudo y errores |
-| Play days / playtime bajos | Hacer entretenido el ciclo principal y dar un objetivo comprensible para la próxima sesión | D1, D7, días jugados, duración real |
-| Retención dispar por dispositivo | Revisar carga, controles táctiles y rendimiento real | Embudo móvil vs PC, FPS y errores |
+### PTR bajo
+
+**Experimento** · Miniaturas originales que representen el verdadero loop; activar personalización si está disponible
+
+**Evidencia** · Impresiones y PTR por fuente
+
+### Bounce inicial alto
+
+**Experimento** · Observar a 5–10 jugadores nuevos sin coaching; eliminar pasos que no aportan antes de la primera recompensa
+
+**Evidencia** · Salidas <60 s / 61–180 s, embudo y errores
+
+### Play days / playtime bajos
+
+**Experimento** · Hacer entretenido el ciclo principal y dar un objetivo comprensible para la próxima sesión
+
+**Evidencia** · D1, D7, días jugados, duración real
+
+### Retención dispar por dispositivo
+
+**Experimento** · Revisar carga, controles táctiles y rendimiento real
+
+**Evidencia** · Embudo móvil vs PC, FPS y errores
 
 Las 5–10 pruebas son una sugerencia cualitativa, no tamaño estadístico suficiente. Para evaluar cambios de producto comparar cohortes similares, fecha/versión, dispositivo, fuente, impresiones y volumen; no atribuir causalidad a un día de tráfico. Dejar madurar D7 antes de interpretarlo.
 

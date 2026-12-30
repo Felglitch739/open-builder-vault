@@ -5,6 +5,10 @@ status: research
 ---
 # Duolingo: hábitos, retención y gamificación con propósito
 
+<!-- catalog:start -->
+**Fichas** · [Duolingo · Rachas](../../catalog/marketing/retencion.md#ficha-duolingo-rachas)
+<!-- catalog:end -->
+
 **Idea:** una app recurrente debe resolver la motivación para realizar una acción útil, no maximizar el tiempo dentro de la app.
 
 ## Referencia y evidencia

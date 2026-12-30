@@ -6,6 +6,8 @@ status: research
 
 # Pipeline para Codex: un efecto a la vez
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 0. Inventario y baseline: abrir una copia del lugar, listar acciones frecuentes (movimiento, interacción, recompensa, compra, upgrade, UI; adaptar a la mecánica real), registrar video corto o capturas iniciales y FPS. Priorizar la acción del core loop que más repite el jugador. No modificar economía/lógica.
 
 1. Mecánica y lectura: pose/estado inicial, acción, resultado y recuperación. 2. Anticipación: 1–2 poses expresivas o un cambio de escala/color; no introducir latencia en inputs. 3. Timing y movimiento: corregir curvas, peso, overshoot y settle; probar sin partículas. 4. VFX principal: flash corto, trayectoria/forma o burst que explique qué ocurrió. 5. VFX secundario: estelas, fragmentos, impacto y persistencia breve sólo cuando aporte. 6. SFX sincronizado: sonido previo, contacto, cierre; ajustar volúmenes y variaciones sutiles. 7. Feedback: HUD y cámara/rumble opcional, reducir shake y destellos; éxito/error inequívocos. 8. Limpieza y QA: volver a idle; eliminar instancias y conexiones, comprobar repetición, capturas antes/después y playtest móvil y multijugador. El servidor sigue siendo autoridad de puntuación, compras y recompensas.

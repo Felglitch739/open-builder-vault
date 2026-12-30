@@ -9,6 +9,12 @@ Las correcciones y sugerencias bien fundamentadas son bienvenidas. No se requier
 5. Actualiza el índice de categoría y CHANGELOG. Conserva los enlaces relativos.
 6. Abre un PR con un cambio pequeño y describe qué se comprobó. No incluyas datos personales, repos privados, tokens, archivos .env, capturas de clientes, materiales propietarios o assets de terceros sin permiso.
 
+## Añadir una ficha visual
+
+Puedes proponer solo una nota. Para incluir también una ficha, busca el tema adecuado en los [archivos JSON del catálogo](catalog/), copia la estructura de una entrada y usa la URL primaria. En `note` escribe la ruta desde `resources/`. Elige una vista previa pública del autor o del repositorio, sin credenciales ni enlaces temporales. Indica su procedencia en `credit`. Si pertenece al paquete, acláralo.
+
+Desde la raíz, con Python 3.10 o posterior, ejecuta `python scripts/catalog.py` y después `python scripts/catalog.py --check`. El generador solo usa la biblioteca estándar. Edita el JSON y conserva los bloques delimitados con comentarios en las notas. Comprueba la imagen y los enlaces en la vista de GitHub, también con pantalla estrecha.
+
 ## Checklist de PR
 
 - [ ] No es duplicado.

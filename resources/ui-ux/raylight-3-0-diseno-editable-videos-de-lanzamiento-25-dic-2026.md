@@ -6,6 +6,10 @@ status: research
 
 # Raylight 3.0 / diseño editable + videos de lanzamiento (25 dic 2026)
 
+<!-- catalog:start -->
+**Fichas** · [Raylight 3.0](../../catalog/ui-ux/prototipo.md#ficha-raylight-3-0) · [Raylight MCP](../../catalog/ui-ux/prototipo.md#ficha-raylight-mcp)
+<!-- catalog:end -->
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 @raylight.app, 25 dic 2026. Demonstración vista; el listado de funciones coincide con la página oficial del producto. [Ver publicación](https://www.instagram.com/reel/DhYqIkmA4n8/)

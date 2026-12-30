@@ -6,6 +6,8 @@ status: research
 
 # Polish: un juego sencillo no tiene por qué sentirse descuidado
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 [Fuente: @soysaucedev, reel del 26 nov 2026. Revisado visualmente (sin audio) el 25 dic 2026.](https://www.instagram.com/reel/DgOATybhng_/)
 
 En el reel aparecen ejemplos de z-fighting (superficies superpuestas que parpadean), tutoriales con pasos, indicadores dentro del mapa, contadores, botones e iconos de HUD, medidores de progreso y reacciones visuales. No es una lista de herramientas ni se verificó toda la narración. De estos ejemplos se deriva el siguiente checklist.

@@ -6,6 +6,10 @@ status: research
 
 # Whisper / Transcripción
 
+<!-- catalog:start -->
+**Fichas** · [Whisper](../../catalog/audio-transcription/voz.md#ficha-whisper)
+<!-- catalog:end -->
+
 > Contexto de procedencia: Fuente: [carrusel de @juanbertorello.ia](https://www.instagram.com/p/DhGgmdQDEC2/) · 18 dic 2026. Revisado 22 dic 2026. Leí las diez diapositivas y contrasté el README de cada repositorio. No ejecuté instalaciones ni pruebas.
 
 Transcripción multilingüe local con timestamps; exige Python, PyTorch y FFmpeg. Útil para subtítulos automáticos.

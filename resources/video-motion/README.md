@@ -1,6 +1,28 @@
 # Video, motion y 3D web
 
-Notas de research. Cotejar vigencia antes de instalar: no son pruebas de runtime.
+<!-- catalog:start -->
+[← Inicio](../../README.md) · [A–Z](../../catalog/README.md) · [Notas](#notas)
+
+<img src="../../assets/motion/video-motion.svg" width="490" alt="Video y movimiento">
+
+**76 fichas** · Elige una carpeta para ver imágenes, requisitos, costes y fuentes.
+
+<p align="center">
+<a href="../../catalog/video-motion/edicion.md"><img src="../../assets/catalog/video-motion/edicion.svg" width="385" alt="Editar y recortar"></a>
+<a href="../../catalog/video-motion/componer.md"><img src="../../assets/catalog/video-motion/componer.svg" width="385" alt="Renderizar con código"></a>
+<a href="../../catalog/video-motion/produccion.md"><img src="../../assets/catalog/video-motion/produccion.svg" width="385" alt="Preparar una demo"></a>
+<a href="../../catalog/video-motion/plantillas.md"><img src="../../assets/catalog/video-motion/plantillas.svg" width="385" alt="Plantillas y GIFs"></a>
+<a href="../../catalog/video-motion/dibujo.md"><img src="../../assets/catalog/video-motion/dibujo.svg" width="385" alt="Animar ilustraciones"></a>
+<a href="../../catalog/video-motion/generacion.md"><img src="../../assets/catalog/video-motion/generacion.svg" width="385" alt="Generar movimiento"></a>
+<a href="../../catalog/video-motion/cuadros.md"><img src="../../assets/catalog/video-motion/cuadros.svg" width="385" alt="Restaurar fotogramas"></a>
+<a href="../../catalog/video-motion/motores.md"><img src="../../assets/catalog/video-motion/motores.svg" width="385" alt="Motores para web"></a>
+<a href="../../catalog/video-motion/efectos.md"><img src="../../assets/catalog/video-motion/efectos.svg" width="385" alt="Efectos de interfaz"></a>
+<a href="../../catalog/video-motion/scroll.md"><img src="../../assets/catalog/video-motion/scroll.svg" width="385" alt="Scroll y tipografía"></a>
+<a href="../../catalog/video-motion/escenas.md"><img src="../../assets/catalog/video-motion/escenas.svg" width="385" alt="Crear escenas 3D"></a>
+</p>
+
+## Notas
+<!-- catalog:end -->
 
 - [HyperFrames / Render y motion](hyperframes-render-y-motion.md)
 - [FFmpeg Skill / Edición y automatización](ffmpeg-skill-edicion-y-automatizacion.md)

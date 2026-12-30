@@ -6,6 +6,15 @@ status: research
 
 # Skills específicas de animación, VFX y SFX para Roblox
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 8 fichas con imágenes</summary>
+
+[Scenario Roblox](../../catalog/roblox/asistentes.md#ficha-scenario-roblox) · [RoDesigner](../../catalog/roblox/asistentes.md#ficha-rodesigner) · [Animation Events](../../catalog/roblox/modelar.md#ficha-animation-events) · [Scenario Animation](../../catalog/roblox/modelar.md#ficha-scenario-animation) · [Roblox VFX Animation](../../catalog/roblox/efectos.md#ficha-roblox-vfx-animation) · [Cinematic UI VFX](../../catalog/roblox/efectos.md#ficha-cinematic-ui-vfx) · [Scenario VFX Audio](../../catalog/roblox/efectos.md#ficha-scenario-vfx-audio) · [Audio Assets](../../catalog/roblox/sonido.md#ficha-audio-assets)
+
+</details>
+<!-- catalog:end -->
+
 [1. Roblox VFX Animation (KanzeroG)](https://github.com/KanzeroG/roblox-vfx-animation) — PRIORIDAD ALTA. MIT; README documenta Codex CLI/Windows, Node 18+, Studio MCP y revisión con capturas. Incluye animaciones de rigs y efectos; PhotoCraft opcional para flipbooks en capas, Blender opcional. El crítico externo usa cuota y puede enviar clips; omitirlo por defecto. Probar en copia local. No se ejecutó.
 
 [2. Scenario Roblox Expert + Animation + VFX Audio](https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox) — ALTA. MIT; skills especializadas con guías, snippets, revisión visual por tiempo y chequeos de grafos de audio. El autor reporta 23 pruebas de animación y 17 de VFX/audio en Studio 0.743 (macOS, no Windows); confirmar localmente. La skill base es requisito; no requiere comprar audio para implementar sonido existente.

@@ -6,6 +6,8 @@ status: research
 
 # Checklist anti-AI-slop para revisar interfaces
 
+[Explorar categoría](README.md) · [Índice visual](../../catalog/README.md)
+
 > Contexto de procedencia: [Fuente: reel de @li.on.ai · 24 dic 2026. Revisado 24 dic 2026.](https://www.instagram.com/reel/DhVz2JJBWGq/)
 
 El reel presenta 20 señales de un diseño genérico. Son heurísticas de gusto, no pruebas de que exista IA ni reglas universales. El problema es repetir muchos recursos por defecto sin un motivo, no usar uno de ellos.

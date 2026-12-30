@@ -6,6 +6,10 @@ status: research
 
 # Gemini Tasks + HyperFrames, FFmpeg y Whisper
 
+<!-- catalog:start -->
+**Fichas** · [FFmpeg](../../catalog/video-motion/edicion.md#ficha-ffmpeg) · [HyperFrames · Gemini Agent](../../catalog/video-motion/componer.md#ficha-hyperframes-gemini-agent) · [Gemini Tasks](../../catalog/video-motion/componer.md#ficha-gemini-tasks)
+<!-- catalog:end -->
+
 [Reel de @pedrambuilds (25 dic 2026)](https://www.instagram.com/reel/DhY6GrQNldM/). El creador propone delegar videos animados desde Gemini Task con tres herramientas ya documentadas, usando referencias de ritmo y un tema. **No son tres herramientas nuevas.** La idea diferenciada es probar la orquestación desde una interfaz móvil/cloud, no sustituir el flujo local.
 
 ## Qué está confirmado

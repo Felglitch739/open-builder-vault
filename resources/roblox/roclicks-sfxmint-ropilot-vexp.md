@@ -5,14 +5,40 @@ status: research
 ---
 # Ropilot, SFXMint, RoClicks y vexp: herramientas para Roblox
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 6 fichas con imágenes</summary>
+
+[Ropilot](../../catalog/roblox/agentes.md#ficha-ropilot) · [RoClicks Skills](../../catalog/roblox/asistentes.md#ficha-roclicks-skills) · [vexp](../../catalog/roblox/asistentes.md#ficha-vexp) · [RoClicks Roblox VFX](../../catalog/roblox/efectos.md#ficha-roclicks-roblox-vfx) · [SFXMint](../../catalog/roblox/sonido.md#ficha-sfxmint) · [Roblox Game Score](../../catalog/roblox/sonido.md#ficha-roblox-game-score)
+
+</details>
+<!-- catalog:end -->
+
 Fuente: [SLOPFEST Studios, carrusel de 5 diapositivas](https://www.tiktok.com/@slop_fest_studios/photo/7719612624672935182). Cuatro recomendaciones observadas: Ropilot, SFXMint, Roblox Game Score y vexp; las valoraciones del creador no son benchmarks. Revisada documentación pública, sin instalación ni ejecución.
 
-| Recurso | Hallazgo verificado | Prioridad |
-|---|---|---|
-| [SFXMint](https://github.com/sfxmint/sfxmint-mcp) | Skill, MCP, búsqueda de efectos CC0 por evento y descarga WAV/MP3; Codex y Gemini CLI documentados. Sin clave 20 consultas/día, sin descargas; clave gratuita, 100 llamadas y 3 descargas/día a la fecha. | Alta, para audio de juego |
-| [RoClicks Skills](https://github.com/zriptic/roclicks-skills) | MIT; paquete de skills con pipeline, VFX, UI, construcción y toolkit de mallas Luau/Lune + Blender, entre otros. Instrucciones orientadas a Claude Code; revisar herramientas y adaptar a Codex, no asumir compatibilidad completa. | Alta para VFX/arte; adoptar piezas, no todo |
-| [Ropilot](https://ropilot.ai/use-claude-in-roblox) | SaaS con MCP y agente para edición y pruebas en Studio. BYO Claude/Codex; [tarifas](https://ropilot.ai/pricing) 500 acciones/mes gratis; cada operación consume cuota; plan de IA independiente. El servicio trata contexto de juego y prompts [según términos](https://ropilot.ai/terms). | Condicional: solapa Studio MCP |
-| [vexp](https://vexp.dev/docs) | Índice de código, grafo de dependencias, búsqueda y comprobaciones locales; Codex documentado, Starter sin cuenta según proveedor. Lua figura en su extensión, Luau específico no confirmado; no implica ahorro medido. | Prueba aislada en repo TS; Roblox sólo si indexa Luau correctamente |
+### [SFXMint](https://github.com/sfxmint/sfxmint-mcp) · [Ficha](../../catalog/roblox/sonido.md#ficha-sfxmint)
+
+**Hallazgo verificado** · Skill, MCP, búsqueda de efectos CC0 por evento y descarga WAV/MP3; Codex y Gemini CLI documentados. Sin clave 20 consultas/día, sin descargas; clave gratuita, 100 llamadas y 3 descargas/día a la fecha.
+
+**Prioridad** · Alta, para audio de juego
+
+### [RoClicks Skills](https://github.com/zriptic/roclicks-skills) · [Ficha](../../catalog/roblox/asistentes.md#ficha-roclicks-skills)
+
+**Hallazgo verificado** · MIT; paquete de skills con pipeline, VFX, UI, construcción y toolkit de mallas Luau/Lune + Blender, entre otros. Instrucciones orientadas a Claude Code; revisar herramientas y adaptar a Codex, no asumir compatibilidad completa.
+
+**Prioridad** · Alta para VFX/arte; adoptar piezas, no todo
+
+### [Ropilot](https://ropilot.ai/use-claude-in-roblox) · [Ficha](../../catalog/roblox/agentes.md#ficha-ropilot)
+
+**Hallazgo verificado** · SaaS con MCP y agente para edición y pruebas en Studio. BYO Claude/Codex; [tarifas](https://ropilot.ai/pricing) 500 acciones/mes gratis; cada operación consume cuota; plan de IA independiente. El servicio trata contexto de juego y prompts [según términos](https://ropilot.ai/terms).
+
+**Prioridad** · Condicional: solapa Studio MCP
+
+### [vexp](https://vexp.dev/docs) · [Ficha](../../catalog/roblox/asistentes.md#ficha-vexp)
+
+**Hallazgo verificado** · Índice de código, grafo de dependencias, búsqueda y comprobaciones locales; Codex documentado, Starter sin cuenta según proveedor. Lua figura en su extensión, Luau específico no confirmado; no implica ahorro medido.
+
+**Prioridad** · Prueba aislada en repo TS; Roblox sólo si indexa Luau correctamente
 
 ## SFX y música
 - [Guía oficial SFXMint para Roblox](https://sfxmint.com/guides/roblox-studio-mcp-sound-effects) documenta búsqueda, escucha, adquisición, IDs de audio y manifiesto. Elegir unos pocos SFX originales CC0 por evento: tap, launch, reveal, equip, reward, error; escuchar y ajustar volumen, solapamiento, mute y timing antes de descargar. 

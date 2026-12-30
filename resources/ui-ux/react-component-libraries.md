@@ -6,26 +6,112 @@ status: research
 
 # Componentes React y registros shadcn — biblioteca comparada
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 22 fichas con imágenes</summary>
+
+[Mobbin MCP](../../catalog/ui-ux/producto.md#ficha-mobbin-mcp) · [HorizonX](../../catalog/ui-ux/tipo.md#ficha-horizonx) · [Figma MCP](../../catalog/ui-ux/prototipo.md#ficha-figma-mcp) · [Kokonut UI](../../catalog/ui-ux/sistemas.md#ficha-kokonut-ui) · [Watermelon UI](../../catalog/ui-ux/sistemas.md#ficha-watermelon-ui) · [Watermelon Platform](../../catalog/ui-ux/sistemas.md#ficha-watermelon-platform) · [Arc UI](../../catalog/ui-ux/sistemas.md#ficha-arc-ui) · [Bencho](../../catalog/ui-ux/sistemas.md#ficha-bencho) · [Ingot UI](../../catalog/ui-ux/sistemas.md#ficha-ingot-ui) · [Componentry](../../catalog/ui-ux/sistemas.md#ficha-componentry) · [Motion Primitives](../../catalog/ui-ux/interaccion.md#ficha-motion-primitives) · [Spell UI](../../catalog/ui-ux/interaccion.md#ficha-spell-ui) · [TripleD UI](../../catalog/ui-ux/interaccion.md#ficha-tripled-ui) · [Magic UI](../../catalog/ui-ux/interaccion.md#ficha-magic-ui) · [Aceternity UI](../../catalog/ui-ux/interaccion.md#ficha-aceternity-ui) · [Animate UI](../../catalog/ui-ux/interaccion.md#ficha-animate-ui) · [Animate UI · código](../../catalog/ui-ux/interaccion.md#ficha-animate-ui-codigo) · [BagUI](../../catalog/ui-ux/bloques.md#ficha-bagui) · [21st.dev](../../catalog/ui-ux/bloques.md#ficha-21st-dev) · [DesignMe.dev](../../catalog/ui-ux/bloques.md#ficha-designme-dev) · [DesignMe · código](../../catalog/ui-ux/bloques.md#ficha-designme-codigo) · [Jiro Build](../../catalog/ui-ux/bloques.md#ficha-jiro-build)
+
+</details>
+<!-- catalog:end -->
+
 Revisión del catálogo histórico (nov–dic 2026), contrastada con sitios/repos oficiales el 25 dic 2026. Son opciones, no dependencias obligatorias. No se instaló ni ejecutó ninguna biblioteca.
 
-| Recurso | Qué resuelve | Uso / condiciones |
-|---|---|---|
-| [Motion Primitives](https://github.com/ibelick/motion-primitives) | Transiciones, revelados, componentes Motion + Tailwind. | Buena referencia para React; repo en beta; el dominio original no abrió en la búsqueda, se comprobó el README upstream. |
-| [Kokonut UI](https://kokonutui.com/) | React, UI y componentes para apps de IA: botones, chat, tarjetas. | Código abierto anunciado, CLI/MCP, Pro aparte; revisar estilo y licencia por componente. |
-| [Watermelon UI](https://ui.watermelon.sh/) | Galería, dashboards, secciones y registro shadcn. | [Fuente del catálogo](https://github.com/WatermelonCorp/watermelon-platform); docs y código upstream comprobados via búsqueda; API/MCP. |
-| [Arc UI](https://uiarc.dev/) | Microinteracciones cuidadas y bloques complejos, CLI/MCP. | v2: 224 componentes/110 bloques totales en el sitio; [precios](https://uiarc.dev/pricing): 123 componentes y 15 bloques libres, Pro $149/año o $249 una vez. |
-| [Bencho](https://bencho.dev/) | Componentes React interactivos, gráficas y pequeñas reacciones. | Explorar antes de implementar; comprobar derechos del recurso y si se requiere plan/pago. |
-| [Ingot UI](https://ingotui.com/) | Catálogo enterprise, dashboards, charts, React/Figma y MCP. | Útil para pantallas de operación densas; Free parcial; planes premium. |
-| [HorizonX](https://horizonx.so/) | Kits, texturas, shaders y diseños de Figma para páginas. | Producto premium; versión sin suscripción no verificada. |
-| [Jiro Build](https://jiro.build/) | Referencias de plantillas y prompts de diseño para agentes. | Catálogo comercial; no asumir que cada plantilla ofrece código libre. |
-| [Componentry](https://componentry.dev/) | Componentes React/Tailwind/Motion editables a través de shadcn CLI. | Buen candidato para un efecto preciso. |
-| [Spell UI](https://spell.sh/) | Efectos visuales, textos, gradientes y componentes React. | Referencia y código; comprobar licencia/plan por elemento antes de copiar. |
-| [BagUI](https://www.bagui.pro/) | Bloques React/shadcn para SaaS: héroes, tablas, pricing, dashboards. | Registro/MCP; comprobar compatibilidad React/Tailwind y acceso por bloque. |
-| [TripleD UI](https://ui.tripled.work/) | Componentes, páginas y bloques shadcn con Motion. | Sitio identificado, detalles del catálogo y licencia no revalidados; no asumir que sigue gratis en beta. |
-| [Magic UI](https://magicui.design/) | Efectos React/TS/Tailwind/Motion para interfaces y landings. | Núcleo libre, Pro de bloques/plantillas separado; no agregar de forma masiva. |
-| [Aceternity UI](https://ui.aceternity.com/) | Componentes, landings, 3D, interacciones y MCP. | Free parcial y All-Access; revisar condiciones, no etiquetar catálogo entero como MIT. |
-| [Animate UI](https://animate-ui.com/) | Primitivas animadas para Radix, Base UI y React Aria. | [MIT + Commons Clause](https://github.com/imskyleen/animate-ui/blob/main/LICENSE.md): admite usos de aplicaciones con condiciones; restringe la redistribución de componentes originales. Revisar imports, accesibilidad y compatibilidad. |
-| [21st.dev](https://21st.dev/) | Referencias, componentes, Taste, canvas y flujos para agentes. | El producto evolucionó desde el marketplace; revisar autor, licencia, plan y código de cada resultado. |
+### [Motion Primitives](https://github.com/ibelick/motion-primitives) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-motion-primitives)
+
+**Qué resuelve** · Transiciones, revelados, componentes Motion + Tailwind.
+
+**Uso / condiciones** · Buena referencia para React; repo en beta; el dominio original no abrió en la búsqueda, se comprobó el README upstream.
+
+### [Kokonut UI](https://kokonutui.com/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-kokonut-ui)
+
+**Qué resuelve** · React, UI y componentes para apps de IA: botones, chat, tarjetas.
+
+**Uso / condiciones** · Código abierto anunciado, CLI/MCP, Pro aparte; revisar estilo y licencia por componente.
+
+### [Watermelon UI](https://ui.watermelon.sh/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-watermelon-ui)
+
+**Qué resuelve** · Galería, dashboards, secciones y registro shadcn.
+
+**Uso / condiciones** · [Fuente del catálogo](https://github.com/WatermelonCorp/watermelon-platform); docs y código upstream comprobados via búsqueda; API/MCP.
+
+### [Arc UI](https://uiarc.dev/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-arc-ui)
+
+**Qué resuelve** · Microinteracciones cuidadas y bloques complejos, CLI/MCP.
+
+**Uso / condiciones** · v2: 224 componentes/110 bloques totales en el sitio; [precios](https://uiarc.dev/pricing): 123 componentes y 15 bloques libres, Pro $149/año o $249 una vez.
+
+### [Bencho](https://bencho.dev/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-bencho)
+
+**Qué resuelve** · Componentes React interactivos, gráficas y pequeñas reacciones.
+
+**Uso / condiciones** · Explorar antes de implementar; comprobar derechos del recurso y si se requiere plan/pago.
+
+### [Ingot UI](https://ingotui.com/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-ingot-ui)
+
+**Qué resuelve** · Catálogo enterprise, dashboards, charts, React/Figma y MCP.
+
+**Uso / condiciones** · Útil para pantallas de operación densas; Free parcial; planes premium.
+
+### [HorizonX](https://horizonx.so/) · [Ficha](../../catalog/ui-ux/tipo.md#ficha-horizonx)
+
+**Qué resuelve** · Kits, texturas, shaders y diseños de Figma para páginas.
+
+**Uso / condiciones** · Producto premium; versión sin suscripción no verificada.
+
+### [Jiro Build](https://jiro.build/) · [Ficha](../../catalog/ui-ux/bloques.md#ficha-jiro-build)
+
+**Qué resuelve** · Referencias de plantillas y prompts de diseño para agentes.
+
+**Uso / condiciones** · Catálogo comercial; no asumir que cada plantilla ofrece código libre.
+
+### [Componentry](https://componentry.dev/) · [Ficha](../../catalog/ui-ux/sistemas.md#ficha-componentry)
+
+**Qué resuelve** · Componentes React/Tailwind/Motion editables a través de shadcn CLI.
+
+**Uso / condiciones** · Buen candidato para un efecto preciso.
+
+### [Spell UI](https://spell.sh/) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-spell-ui)
+
+**Qué resuelve** · Efectos visuales, textos, gradientes y componentes React.
+
+**Uso / condiciones** · Referencia y código; comprobar licencia/plan por elemento antes de copiar.
+
+### [BagUI](https://www.bagui.pro/) · [Ficha](../../catalog/ui-ux/bloques.md#ficha-bagui)
+
+**Qué resuelve** · Bloques React/shadcn para SaaS: héroes, tablas, pricing, dashboards.
+
+**Uso / condiciones** · Registro/MCP; comprobar compatibilidad React/Tailwind y acceso por bloque.
+
+### [TripleD UI](https://ui.tripled.work/) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-tripled-ui)
+
+**Qué resuelve** · Componentes, páginas y bloques shadcn con Motion.
+
+**Uso / condiciones** · Sitio identificado, detalles del catálogo y licencia no revalidados; no asumir que sigue gratis en beta.
+
+### [Magic UI](https://magicui.design/) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-magic-ui)
+
+**Qué resuelve** · Efectos React/TS/Tailwind/Motion para interfaces y landings.
+
+**Uso / condiciones** · Núcleo libre, Pro de bloques/plantillas separado; no agregar de forma masiva.
+
+### [Aceternity UI](https://ui.aceternity.com/) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-aceternity-ui)
+
+**Qué resuelve** · Componentes, landings, 3D, interacciones y MCP.
+
+**Uso / condiciones** · Free parcial y All-Access; revisar condiciones, no etiquetar catálogo entero como MIT.
+
+### [Animate UI](https://animate-ui.com/) · [Ficha](../../catalog/ui-ux/interaccion.md#ficha-animate-ui)
+
+**Qué resuelve** · Primitivas animadas para Radix, Base UI y React Aria.
+
+**Uso / condiciones** · [MIT + Commons Clause](https://github.com/imskyleen/animate-ui/blob/main/LICENSE.md): admite usos de aplicaciones con condiciones; restringe la redistribución de componentes originales. Revisar imports, accesibilidad y compatibilidad.
+
+### [21st.dev](https://21st.dev/) · [Ficha](../../catalog/ui-ux/bloques.md#ficha-21st-dev)
+
+**Qué resuelve** · Referencias, componentes, Taste, canvas y flujos para agentes.
+
+**Uso / condiciones** · El producto evolucionó desde el marketplace; revisar autor, licencia, plan y código de cada resultado.
 
 ## Recomendación de selección
 

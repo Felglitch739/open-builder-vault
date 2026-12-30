@@ -6,16 +6,62 @@ status: research
 
 # Arquitectura frontend y fuentes para aprender del código
 
-| Recurso | Qué aporta | Recomendación |
-|---|---|---|
-| [Bulletproof React](https://github.com/alan2207/bulletproof-react) | Ejemplo de organización React por features, capas y pruebas. | Referencia, no migración obligatoria de un proyecto existente. |
-| [Patterns.dev](https://www.patterns.dev/) | Patrones JS, rendering, rendimiento y frameworks. | Fuente técnica; también [skills del proyecto](https://github.com/PatternsDev/skills). |
-| [Laws of UX](https://lawsofux.com/) | Heurísticas de interacción y carga cognitiva. | Aplicar por problema, validar con usuarios; no tratar como ley matemática. |
-| [Radix Primitives](https://www.radix-ui.com/primitives) | Primitivas React headless, foco, teclado y WAI-ARIA. | Base de sistema de diseño, separar semántica de estilo. |
-| [Refactoring UI](https://refactoringui.com/) | Libro/referencia para jerarquía, color y espaciado. | Recurso de pago con extractos; probar material disponible antes de adquirir. |
-| [Pele](https://pele.run/) | Render de diagramas Mermaid como SVG con temas CSS. | Adecuado para arquitectura, docs y componentes de diagrama; validar output y licencia. |
-| [screen-relay](https://github.com/vercel-labs/screen-relay) | Streaming y control de escritorio de baja latencia para agentes. | Experimental según origen; permisos de alto impacto, limitar superficie, localhost y sesión de prueba. Nunca exponer escritorios o credenciales a terceros. |
-| [Refero Styles](https://styles.refero.design/) | Referencias de productos convertidas a DESIGN.md legible por agentes. | Inspiración de tokens/estructura; adaptar a una identidad original, no clonar marca. |
+<!-- catalog:start -->
+<details>
+<summary>Ver 13 fichas con imágenes</summary>
+
+[Screen Relay](../../catalog/agent-skills/plan.md#ficha-screen-relay) · [Bulletproof React](../../catalog/agent-skills/arquitectura.md#ficha-bulletproof-react) · [Patterns.dev](../../catalog/agent-skills/arquitectura.md#ficha-patterns-dev) · [Patterns.dev Skills](../../catalog/agent-skills/arquitectura.md#ficha-patterns-dev-skills) · [Laws of UX](../../catalog/agent-skills/arquitectura.md#ficha-laws-of-ux) · [Radix Primitives](../../catalog/agent-skills/arquitectura.md#ficha-radix-primitives) · [Refactoring UI](../../catalog/agent-skills/arquitectura.md#ficha-refactoring-ui) · [Pele](../../catalog/agent-skills/arquitectura.md#ficha-pele) · [Refero Styles](../../catalog/agent-skills/arquitectura.md#ficha-refero-styles) · [Flow](../../catalog/agent-skills/movil.md#ficha-flow) · [GoCycling](../../catalog/agent-skills/movil.md#ficha-gocycling) · [Swift Pieces](../../catalog/agent-skills/movil.md#ficha-swift-pieces) · [Quadrim](../../catalog/agent-skills/movil.md#ficha-quadrim)
+
+</details>
+<!-- catalog:end -->
+
+### [Bulletproof React](https://github.com/alan2207/bulletproof-react) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-bulletproof-react)
+
+**Qué aporta** · Ejemplo de organización React por features, capas y pruebas.
+
+**Recomendación** · Referencia, no migración obligatoria de un proyecto existente.
+
+### [Patterns.dev](https://www.patterns.dev/) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-patterns-dev)
+
+**Qué aporta** · Patrones JS, rendering, rendimiento y frameworks.
+
+**Recomendación** · Fuente técnica; también [skills del proyecto](https://github.com/PatternsDev/skills).
+
+### [Laws of UX](https://lawsofux.com/) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-laws-of-ux)
+
+**Qué aporta** · Heurísticas de interacción y carga cognitiva.
+
+**Recomendación** · Aplicar por problema, validar con usuarios; no tratar como ley matemática.
+
+### [Radix Primitives](https://www.radix-ui.com/primitives) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-radix-primitives)
+
+**Qué aporta** · Primitivas React headless, foco, teclado y WAI-ARIA.
+
+**Recomendación** · Base de sistema de diseño, separar semántica de estilo.
+
+### [Refactoring UI](https://refactoringui.com/) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-refactoring-ui)
+
+**Qué aporta** · Libro/referencia para jerarquía, color y espaciado.
+
+**Recomendación** · Recurso de pago con extractos; probar material disponible antes de adquirir.
+
+### [Pele](https://pele.run/) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-pele)
+
+**Qué aporta** · Render de diagramas Mermaid como SVG con temas CSS.
+
+**Recomendación** · Adecuado para arquitectura, docs y componentes de diagrama; validar output y licencia.
+
+### [screen-relay](https://github.com/vercel-labs/screen-relay) · [Ficha](../../catalog/agent-skills/plan.md#ficha-screen-relay)
+
+**Qué aporta** · Streaming y control de escritorio de baja latencia para agentes.
+
+**Recomendación** · Experimental según origen; permisos de alto impacto, limitar superficie, localhost y sesión de prueba. Nunca exponer escritorios o credenciales a terceros.
+
+### [Refero Styles](https://styles.refero.design/) · [Ficha](../../catalog/agent-skills/arquitectura.md#ficha-refero-styles)
+
+**Qué aporta** · Referencias de productos convertidas a DESIGN.md legible por agentes.
+
+**Recomendación** · Inspiración de tokens/estructura; adaptar a una identidad original, no clonar marca.
 
 ## Código de productos móviles como referencia (no kits React)
 

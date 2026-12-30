@@ -6,6 +6,10 @@ status: research
 
 # Remotion / Render de video con React
 
+<!-- catalog:start -->
+**Fichas** · [Remotion](../../catalog/audio-transcription/sincronia.md#ficha-remotion)
+<!-- catalog:end -->
+
 > Contexto de procedencia: [Fuente: reel de @editorvlad · 23 dic 2026. Revisado 23 dic 2026.](https://www.instagram.com/reel/DhTJja4tzQY/) El texto del reel enumera Earshot, Parakeet y Remotion. Identifiqué sus proyectos oficiales por nombre y función; el autor no publicó URLs directas en la descripción. Revisión documental, no pruebas locales.
 
 Motor programable de video con React, previsualización y exportación; compatible con Codex mediante sus skills oficiales. No duplicarlo si ya está. Tiene licencia propia con condiciones para compañías y usos comerciales; consultar antes de ofrecerlo como servicio.

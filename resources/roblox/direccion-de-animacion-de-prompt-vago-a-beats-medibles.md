@@ -6,6 +6,10 @@ status: research
 
 # Dirección de animación: de prompt vago a beats medibles
 
+<!-- catalog:start -->
+**Fichas** · [Animation Editor](../../catalog/roblox/modelar.md#ficha-animation-editor) · [Motion Director · ThinXai](../../catalog/roblox/efectos.md#ficha-motion-director-thinxai)
+<!-- catalog:end -->
+
 [Fuente: @thinxai.channel, 8 dic 2026. Reel visto en el navegador.](https://www.instagram.com/reel/DgsOaHcAY1w/)
 
 Demuestra el mismo gigante de piedra aterrizando en una aldea con un pedido básico frente a uno dirigido. Seis capas observadas: sombra de anticipación (10 frames antes), caída acelerada, impacto (compresión visual 15%, pausa de 7 frames y movimiento de cámara), polvo/grietas, reacción de objetos cercanos antes de los lejanos con menor fuerza a distancia y recuperación del personaje (pausa de 1 s en cuclillas y levantamiento lento). Son parámetros del ejemplo, no reglas universales. No se escuchó audio.

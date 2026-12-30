@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="#explorar"><b>Explorar</b></a> &nbsp;·&nbsp;
+  <a href="catalog/README.md">A–Z</a> &nbsp;·&nbsp;
   <a href="#elige-tu-ruta">Rutas</a> &nbsp;·&nbsp;
   <a href="prompts/README.md">Prompts</a> &nbsp;·&nbsp;
   <a href="METHOD.md">Método</a> &nbsp;·&nbsp;
@@ -18,9 +19,8 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 
 ## Explorar
 
-**Nuevo** · [Ponytail, Caveman y RTK](resources/agent-skills/claude-context-and-security.md#ahorrar-tokens) · [Elephant-Goldfish de Google](resources/agent-skills/claude-context-and-security.md#elephant-goldfish-de-google)
+**[306 fichas de la A a la Z](catalog/README.md)** · Abre una categoría para explorar por tarea o busca un nombre en el índice. Cada ficha reúne imagen, uso, entorno, coste, licencia y fuente.
 
-[Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
 
 <p align="center">
   <a href="resources/agent-skills/README.md"><img src="assets/motion/agent-skills.svg" width="390" alt="Agent skills — 13 notas"></a>
@@ -33,6 +33,10 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 
 <details>
 <summary>Últimas incorporaciones / 30 dic 2026</summary>
+
+**Nuevo** · [Ponytail, Caveman y RTK](resources/agent-skills/claude-context-and-security.md#ahorrar-tokens) · [Elephant-Goldfish de Google](resources/agent-skills/claude-context-and-security.md#elephant-goldfish-de-google)
+
+[Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
 
 - [MotionSites: cinematic scroll y diseño 3D](resources/ui-ux/galerias-de-prompts-visuales-y-webs-animadas.md) · cuatro skills y scrollytelling.
 - [Método de lanzamiento e iteración en Roblox](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md) · MVP, pruebas y retención.

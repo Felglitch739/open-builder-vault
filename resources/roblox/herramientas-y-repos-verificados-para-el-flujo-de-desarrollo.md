@@ -6,6 +6,15 @@ status: research
 
 # Herramientas y repos verificados para el flujo de desarrollo
 
+<!-- catalog:start -->
+<details>
+<summary>Ver 26 fichas con imágenes</summary>
+
+[Roblox Studio MCP oficial](../../catalog/roblox/studio.md#ficha-roblox-studio-mcp-oficial) · [Roblox Studio Agent Plugin](../../catalog/roblox/studio.md#ficha-roblox-studio-agent-plugin) · [Rojo](../../catalog/roblox/studio.md#ficha-rojo) · [Rokit](../../catalog/roblox/studio.md#ficha-rokit) · [Luau Language Server](../../catalog/roblox/studio.md#ficha-luau-language-server) · [Lune](../../catalog/roblox/studio.md#ficha-lune) · [Roblox Game Boilerplate](../../catalog/roblox/studio.md#ficha-roblox-game-boilerplate) · [Wally](../../catalog/roblox/studio.md#ficha-wally) · [ProfileStore](../../catalog/roblox/luau.md#ficha-profilestore) · [Selene](../../catalog/roblox/luau.md#ficha-selene) · [StyLua](../../catalog/roblox/luau.md#ficha-stylua) · [Blink](../../catalog/roblox/luau.md#ficha-blink) · [ivar-anon · roblox-dev](../../catalog/roblox/agentes.md#ficha-ivar-anon-roblox-dev) · [benhelland · roblox-claude-skills](../../catalog/roblox/agentes.md#ficha-benhelland-roblox-claude-skills) · [ShiroKSH · skills](../../catalog/roblox/agentes.md#ficha-shiroksh-skills) · [Roblox Dev Skill](../../catalog/roblox/agentes.md#ficha-roblox-dev-skill) · [Roblox Agent Skills](../../catalog/roblox/agentes.md#ficha-roblox-agent-skills) · [Roblox Brain (TabooHarmony)](../../catalog/roblox/agentes.md#ficha-roblox-brain-tabooharmony) · [Roblox Brain (AkitoDevs)](../../catalog/roblox/agentes.md#ficha-roblox-brain-akitodevs) · [Graphify](../../catalog/roblox/asistentes.md#ficha-graphify) · [Agent Skills](../../catalog/roblox/asistentes.md#ficha-agent-skills) · [Skill Creator de Anthropic](../../catalog/roblox/asistentes.md#ficha-skill-creator-de-anthropic) · [Blender MCP](../../catalog/roblox/modelar.md#ficha-blender-mcp) · [React Luau](../../catalog/roblox/interfaz.md#ficha-react-luau) · [Fusion](../../catalog/roblox/interfaz.md#ficha-fusion) · [Ripple](../../catalog/roblox/efectos.md#ficha-ripple)
+
+</details>
+<!-- catalog:end -->
+
 [Roblox Studio MCP oficial](https://create.roblox.com/docs/studio/mcp) — Prioridad alta si todavía no lo usa. Permite al agente inspeccionar el lugar abierto, leer/editar Luau e instancias y ejecutar playtests sin publicar. Documentación con Codex CLI. Requiere Studio actualizado y MCP local; revisar cambios, usar copia/versionado antes de conectar un juego existente.
 
 [Ripple (littensy/ripple)](https://github.com/littensy/ripple) — Prioridad alta para game feel. Librería MIT de transiciones y springs; soporta UDim2, CFrame, Color3 y más. Disponible vía Wally (Luau) o npm para roblox-ts. Ideal para botones, paneles y feedback de progresión. Si solo se requieren animaciones básicas, TweenService nativo basta.
@@ -26,10 +35,17 @@ Estado: revisión documental y repos originales, no se instalaron ni se ejecutar
 
 [Carrusel @vynnstudiorbx](https://www.tiktok.com/@vynnstudiorbx/photo/7716293755392773398) (parte 2). Cuatro herramientas distintas observadas: Studio MCP, Rojo, Luau LSP y Lune. Las dos primeras ya se documentaron arriba; no reemplazarlas ni reinstalarlas sin motivo.
 
-| Recurso | Función real | Verificación y límite |
-|---|---|---|
-| [Luau Language Server](https://github.com/JohnnyMorganz/luau-lsp) | Diagnósticos, autocompletado, tipos de Roblox y resolución de require mediante sourcemap Rojo; CLI de análisis en CI, no sólo extensión del editor. | MIT, bins Windows y extensión VS Code/OpenVSX. Configurar plataforma Roblox y sourcemap; comprobar .luaurc actual y definiciones. Detecta ciertos errores de tipo/lint, no verifica lógica, seguridad ni comportamiento real. |
-| [Lune](https://github.com/lune-org/lune) | Runtime Luau independiente: ejecutar tests de funciones puras, automatizar tareas y manipular copias de place/model files. | MPL-2.0. [Instalación oficial](https://lune-org.github.io/docs/getting-started/1-installation/), opciones Windows y Rokit. No simula todo Roblox: servicios reales, remotes, UI, física y persistencia necesitan Studio/playtest. |
+### [Luau Language Server](https://github.com/JohnnyMorganz/luau-lsp) · [Ficha](../../catalog/roblox/studio.md#ficha-luau-language-server)
+
+**Función real** · Diagnósticos, autocompletado, tipos de Roblox y resolución de require mediante sourcemap Rojo; CLI de análisis en CI, no sólo extensión del editor.
+
+**Verificación y límite** · MIT, bins Windows y extensión VS Code/OpenVSX. Configurar plataforma Roblox y sourcemap; comprobar .luaurc actual y definiciones. Detecta ciertos errores de tipo/lint, no verifica lógica, seguridad ni comportamiento real.
+
+### [Lune](https://github.com/lune-org/lune) · [Ficha](../../catalog/roblox/studio.md#ficha-lune)
+
+**Función real** · Runtime Luau independiente: ejecutar tests de funciones puras, automatizar tareas y manipular copias de place/model files.
+
+**Verificación y límite** · MPL-2.0. [Instalación oficial](https://lune-org.github.io/docs/getting-started/1-installation/), opciones Windows y Rokit. No simula todo Roblox: servicios reales, remotes, UI, física y persistencia necesitan Studio/playtest.
 
 **Prueba incremental:** ejecutar `git status --short`, `rojo --version`, `luau-lsp --version`, `lune --version` (si existen), inspeccionar manifiesto de herramientas y configuración; no instalar automáticamente. Si hay Rojo y falta mapa, verificar ruta del .project.json y generar `rojo sourcemap default.project.json --output sourcemap.json` (si coincide con la estructura). Configurar las definiciones Roblox y probar `luau-lsp analyze --help`; usar la sintaxis de su versión para análisis de archivos, corregir advertencias reales sin migración masiva a strict. Para Lune fijar versión en gestor actual o binario revisado, escribir tests puros de módulos sin dependencia de DataModel o mock explícito, ejecutar `lune run tests/smoke.luau` cuando exista ese archivo. No editar places de producción por script, usar copias. Volver a Studio MCP para verificar integraciones, logs, móvil y dos clientes. Una prueba de Lune verde no valida todo un juego.
 
