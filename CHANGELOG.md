@@ -140,3 +140,7 @@
 ## 2026-12-30 · Animales 3D e iconos para simuladores
 
 - Ampliada la [nota de modelado Roblox](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md): packs CC0/CC BY, opciones gratis y de pago, Pet Factory y prueba de importación/animación. Sin compras, instalaciones ni cargas a Studio.
+
+## 2026-12-30 · OpenUI: interfaces generativas
+
+- Ampliada la [comparativa de componentes React](resources/ui-ux/react-component-libraries.md#openui-thesys-respuestas-de-ia-como-interfaces-interactivas--30-dic-2026) con OpenUI Lang y su skill oficial; licencia MIT, benchmark del autor, requisitos, datos y permisos. Revisión documental, no se instaló ni probó. Sin nuevas notas ni fichas visuales.
