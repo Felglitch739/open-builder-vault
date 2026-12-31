@@ -164,3 +164,7 @@
 ## 2026-12-31 · OpenWA-OTP
 
 - Ampliada [nota de automatización](resources/agent-skills/automation-devops-official-skills.md#openwa-otp--códigos-de-verificación-por-whatsapp-31-dic-2026) con comparación de proveedores, riesgos de Baileys y requisitos de OTP seguro. HOLD para autenticación real con cliente no oficial; sin instalación.
+
+## 2026-12-31 — Bloodshot
+
+- [Bloodshot: motor y skill para vídeo por código](resources/video-motion/nueve-skills-animacion-codigo.md#bloodshot--estudio-3d-y-composición-por-código-31-dic-2026). MIT, 0.1.0, Windows experimental; candidato para planos 3D, sin instalación ni render. Nota ampliada.
