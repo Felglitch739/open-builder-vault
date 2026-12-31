@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-30
+reviewed_through: 2026-12-31
 status: research
 ---
 
@@ -78,5 +78,15 @@ Fuente social: [reel @pluginforge_](https://www.instagram.com/reel/DhitMB_nE6-/)
 **Estado:** ficha oficial, precios y alcance anunciado verificados; los cuatro primeros detalles se leyeron en Creator Store. No se ejecutaron ni inspeccionaron código/permisos, no se confirmó licencia independiente de reutilización de sus assets, ni se realizaron compras, instalaciones o pruebas. La versión comercial no implica código abierto. Game Builder es un constructor de mapas, no un juego funcional; sus sistemas no sustituyen lógica propia, persistencia, economía ni validación servidor. UI Generator anuncia edición con IA y conexión de botones al servidor; no se verificaron flujos de red y no se debe confiar en eventos generados para otorgar recompensas.
 
 **Evaluación recomendada:** comenzar por Scatter Brush/Icon Library PF en un place vacío y aislado, revisar permisos, scripts, remotos y assets/licencia; comparar resultados y rendimiento móvil con Studio nativo. Si ya se dispone de MCP de Studio y Rojo, probar primero un blockout paramétrico propio con piezas/modelos originales: spawn, parcelas, recorrido visual, una zona y una interacción, luego medir claridad y tiempo de construcción. No sobreescribir escenas existentes. Para distinguir un simulator de otros, cambiar el verbo principal o la consecuencia física de cada mejora, no sólo el tema, color o cantidad de zonas. Conservar accesos y mejoras fácilmente reconocibles y probar la primera experiencia con usuarios nuevos antes de pagar publicidad o expandir contenido.
+
+## LOD, instancing y vegetación económica — 31 dic 2026
+
+[Reel de @himdibgames](https://www.instagram.com/reel/DhlLCCnBp-i/). El creador muestra un bosque de 22.284 árboles en su juego de motos y ~160 millones de triángulos si todos tienen detalle completo; cifras del reel, no medición propia. La técnica es bajar el nivel de detalle con distancia (LOD), simplificar o sustituir elementos distantes por siluetas/impostores, reutilizar geometría y descartar lo que no necesita dibujarse. Los comentarios sugieren instancing e impostores; no inferir motor ni mejoras de FPS exactas.
+
+En Roblox, [guía de rendimiento](https://create.roblox.com/docs/performance-optimization/improve) · [Streaming](https://create.roblox.com/docs/workspace/streaming) · [LOD](https://create.roblox.com/docs/videos/manage-level-of-detail-settings-on-roblox):
+- Diseñar módulos low-poly con pocos MeshParts y texturas; duplicar IDs de malla/material/textura compatibles mediante instancing, no reimportar cada árbol.
+- Usar `MeshPart.RenderFidelity` Automatic/Performance en decoración, evitar Precise salvo necesidad. Probar `Model.LevelOfDetail = SLIM` e instance streaming para grupos estáticos de vegetación grandes; evitar scripts manuales de LOD antes de medir.
+- Deshabilitar sombras de piezas decorativas pequeñas cuando no aporten, simplificar colisiones o desactivarlas donde no afectan gameplay. Evitar transparencias superpuestas y demasiadas luces/partículas.
+- Preservar silueta, estilo y continuidad visual. Comparar misma cámara antes/después: triángulos, draw calls (Render Stats Shift+F2), tiempo por frame y memoria; jugar en un Android real. Objetivo inicial 30 FPS estables en dispositivo modesto; 60 cuando sea viable, no promesa. Probar streaming y cámara lejana para no revelar un valle vacío ni perder interacción. No asumir que menos triángulos equivale a menos draw calls o memoria.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
