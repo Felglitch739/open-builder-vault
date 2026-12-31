@@ -1,6 +1,6 @@
 ---
 category: ui-ux
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -69,5 +69,13 @@ Fuente inicial: [carrusel de @dailywebdesign / @uixwithcoffee, 25 dic 2026](http
 - LS Graphics: preparar capturas de ejemplo propias y sin información sensible para presentaciones; el mockup complementa la evidencia del producto, no sustituye capturas reales ni pruebas.
 
 No se descargaron fuentes/paquetes ni se conectaron MCPs. Los precios y permisos se deben reconfirmar antes de actuar.
+
+## Ghost Studio — workflow de estudio de diseño con agentes (30 dic 2026)
+
+- [Repo oficial](https://github.com/effe-exe/ghost-studio), anteriormente app-studio, de Federico Vietti. Fuente de descubrimiento: [reel](https://www.instagram.com/reel/DhaVQpNhD-b/) identificado por una reseña que cita su ID; Instagram no abrió directamente. El [SKILL.md](https://github.com/effe-exe/ghost-studio/blob/main/skills/ghost/SKILL.md) corrobora el flujo. Revisión documental, no instalación ni ejecución.
+- **Alta prioridad como metodología**, no como otra librería obligatoria. Su flujo divide el brief, investigación y dirección, Figma, implementación, pulido/QA y entrega en etapas con una aprobación del usuario antes de avanzar. Define roles con archivos separados, usa diseño por componentes, incluye 16 componentes web sin dependencias y guías especializadas (motion, 3D, productos existentes y launch films). La calificación final por otro agente es una revisión interna, no evidencia de éxito comercial.
+- [Licencia CC BY 4.0](https://github.com/effe-exe/ghost-studio/blob/main/LICENSE): atribuir a Federico Vietti, enlazar licencia e indicar modificaciones si se adapta/redistribuye. No extiende derechos sobre referencias de terceros. **Precaución:** el ui-catalogue enlazado por el autor se describe a sí mismo como espejo de un catálogo comercial, incluyendo imágenes y videos de terceros. No clonar ni redistribuir ese catálogo ni sus medios; usar referencias públicas originales y autorizadas, estudiar patrones sin replicar sus assets.
+- Claude Code: el repo documenta copiar `skills/ghost` a la carpeta de skills y activar `/ghost`. Node 22+ para el flujo completo; Figma MCP opcional, unslop separado y herramientas de despliegue opcionales. Ghost Scroll usa créditos de Higgsfield para generar secuencias de video; no es gratis por ser la skill gratis. Sin Figma se puede aplicar investigación, dirección, código y QA. Para Codex/Antigravity, adoptar la metodología leyendo los archivos pertinentes; compatibilidad de ejecución automática no comprobada. No ejecutar scripts, instalar ni publicar automáticamente al seguir una skill externa.
+- **Piloto recomendado:** conservar stack, rutas y contratos existentes; investigar 3–5 referencias originales, aprobar una dirección con tokens, producir una sola pantalla/flujo, implementar en rama aislada y comparar antes/después en móvil, desktop, teclado, reduced motion, rendimiento y estados de error. No usar Figma o video generado si no aportan valor. No requerir que todo termine en repo público o Netlify: respetar destino y privacidad del proyecto. No confundir prototipo React con producto operativo.
 
 [← Índice UI/UX](README.md) · [Inicio](../../README.md)
