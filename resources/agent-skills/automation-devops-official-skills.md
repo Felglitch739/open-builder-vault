@@ -1,6 +1,6 @@
 ---
 category: agent-skills
-reviewed_through: 2026-12-30
+reviewed_through: 2026-12-31
 status: research
 ---
 
@@ -61,5 +61,14 @@ Las licencias de los repos cubren su código/instrucciones, no garantizan que su
 - [Quickstart](https://everyapp.com/docs/quickstart) documenta CLI `everyapp`, setup con dominio e instalación de repos; no ejecutar su instalador ni el prompt de configuración automáticamente. Requiere autorización para activar plan, DNS, OAuth y desplegar. Leer cada dependencia y elegir un subdominio de prueba independiente; limitar acceso, revisar costes, alertas, exportación/restauración y revocación. Mantener cuentas/datos ficticios hasta superar una prueba de acceso y recuperación.
 - **Prioridad media/alta condicional** si un equipo necesita varias herramientas internas y el plan cubre un problema concreto; no comprarlo ni migrar SaaS existentes por una demo. Para una sola app pequeña, considerar primero Cloudflare Workers Free, una alternativa gratuita existente o infraestructura ya pagada. Evitar dependencia del Gateway para flujos críticos sin soporte, seguridad, backups y portabilidad comprobados.
 - Revisión documental, sin instalación, despliegue, compra, conexión de cuentas ni pruebas runtime.
+
+## OpenWA-OTP — códigos de verificación por WhatsApp (31 dic 2026)
+
+- [Reel de @gittrend.io](https://www.instagram.com/reel/DhmUZ0ohdum/) del 30 dic, leído el caption y el nombre WA OTP Gateway en pantalla. [Repo verificado UmangSattawan/OpenWA-OTP](https://github.com/UmangSattawan/OpenWA-OTP), MIT, Node 20+/pnpm, API Express y consola React 19. No confundir con rmyndharis/OpenWA, un proyecto diferente.
+- El README anuncia emisión y comprobación de OTP, endpoints y claves por aplicación, límites de solicitudes y verificación resistente a comparaciones temporales; no se ha auditado la implementación. El código de ocho dígitos que aparece en la interfaz vincula el emisor, no es el OTP de seis dígitos de un usuario final.
+- Dos proveedores documentados: Baileys (cliente no oficial de WhatsApp Web, riesgo de bloqueo y rotura de sesión; el propio autor advierte que no es la opción de producción) y Meta Cloud API. **HOLD para autenticación real con Baileys**: no vincular números personales ni comerciales, no automatizar envíos por canales no autorizados. Código gratuito no significa servicio confiable o sin coste.
+- Producción: [plataforma oficial de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/), [plantillas Authentication](https://developers.facebook.com/docs/graph-api/reference/whats-app-business-account/upsert_message_templates/) y [precios](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Se factura por mensaje entregado según categoría y mercado, con excepciones específicas de Meta. Confirmar tarifa vigente y moneda de la cuenta antes de presupuesto; alojamiento y mantenimiento son adicionales.
+- Si se necesita verificación telefónica legítima, usar proveedor oficial y servicio de autenticación existente; el gateway no sustituye la identidad, autorización ni sesión de usuario. Vincular cada código al usuario/teléfono/acción/tenant y consumirlo una sola vez; caducidad, límites de intentos/reenvíos, protección contra enumeración y abusos, secretos sólo en backend, no registrar OTP ni datos innecesarios. Probar con datos sintéticos y emisor simulado; contemplar error, timeout, caducidad, repetición, límites, webhook autenticado y fallback email. No conectar cuenta real ni ejecutar código de terceros durante una investigación.
+- **Prioridad baja como dependencia**, útil como referencia de interfaz y flujo. No se instaló ni comprobó delivery real; no asumir que el SDK demuestra seguridad.
 
 [← Índice](README.md) · [Inicio](../../README.md)
