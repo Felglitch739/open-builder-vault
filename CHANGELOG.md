@@ -154,3 +154,8 @@
 ## 2026-12-30 · Wrappli
 
 - Ampliada [la nota de arquitectura frontend](resources/agent-skills/frontend-architecture-references.md#wrappli--sitios-web-como-apks-android-30-dic-2026) con empaquetado WebView local, GPL, límites y pruebas de seguridad. No instalado.
+
+
+## 2026-12-30 · EveryApp
+
+- Ampliada [nota de automatización](resources/agent-skills/automation-devops-official-skills.md#everyapp--herramientas-internas-en-cloudflare-30-dic-2026) con costes, arquitectura, apps y límites de plataforma alpha. No instalado ni desplegado.
