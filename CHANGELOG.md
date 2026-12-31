@@ -149,3 +149,8 @@
 ## 2026-12-30 · Ghost Studio
 
 - Ampliada [la nota de diseño para agentes](resources/ui-ux/diseno-agentes-tipografia-interface-lineage.md#ghost-studio--workflow-de-estudio-de-diseño-con-agentes-30-dic-2026) con flujo por etapas, requisitos, límites, atribución y alternativas a las referencias de procedencia dudosa. No instalado ni ejecutado.
+
+
+## 2026-12-30 · Wrappli
+
+- Ampliada [la nota de arquitectura frontend](resources/agent-skills/frontend-architecture-references.md#wrappli--sitios-web-como-apks-android-30-dic-2026) con empaquetado WebView local, GPL, límites y pruebas de seguridad. No instalado.
