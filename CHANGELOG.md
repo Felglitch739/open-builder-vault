@@ -173,3 +173,7 @@
 
 - [Render Anything Engine](resources/video-motion/nueve-skills-animacion-codigo.md#render-anything-engine-raea--31-dic-2026), skill oficial, FSL, candidato para vídeo local en Windows.
 - [Optimización de vegetación](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#lod-instancing-y-vegetación-económica--31-dic-2026), instancing, SLIM, streaming y QA. Revisión documental sin instalación.
+
+## 2026-12-31 — TwinDesk
+
+- [TwinDesk: escritorio conectado](resources/agent-skills/automation-devops-official-skills.md#twindesk--escritorio-y-dispositivos-conectados-31-dic-2026). GPL-3.0, revisión de permisos, cifrado, alcance y riesgos; candidato condicionado, sin instalación.
