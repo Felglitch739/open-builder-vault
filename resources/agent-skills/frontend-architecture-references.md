@@ -1,6 +1,6 @@
 ---
 category: agent-skills
-reviewed_through: 2026-12-25
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -73,5 +73,14 @@ status: research
 - [Quadrim](https://github.com/evermeer/Quadrim): juego 3D con cubo 4×4×4 y documentación de decisiones asistidas por agente; estudiar la trazabilidad, no reutilizar assets/código sin revisar licencia.
 
 Fuente histórica: [carrusel de apps](https://www.instagram.com/p/DfmjzoGiG_9/). Se comprobaron las fuentes upstream por separado. No instalar ni ejecutar estos proyectos para una tarea que sólo necesita referencias.
+
+## Wrappli — sitios web como APKs Android (30 dic 2026)
+
+- [Fuente: reel de @gittrend.io](https://www.instagram.com/reel/DhFCOC1Ove9/), caption observado. [Repo oficial arikw/wrappli](https://github.com/arikw/wrappli), Android 10+; aplicación gratuita de código abierto, no skill ni framework para generar código nativo desde una web. Disponible desde [releases](https://github.com/arikw/wrappli/releases) y vía Obtainium; F-Droid planeado según README.
+- Crea en el teléfono una APK individual por sitio, con package ID propio, icono/nombre y sesión WebView aislada, sin compilación desde cero por cada sitio. Permite cuentas separadas, permisos y rutas de VPN/firewall por app. [Arquitectura](https://github.com/arikw/wrappli/blob/master/docs/DEVELOPMENT.md): manager en Kotlin/Compose; shell WebView; motor JVM que modifica y firma un template; lector de Web App Manifest.
+- [Licencia y condiciones](https://github.com/arikw/wrappli/blob/master/LICENSING.md): GPL-3.0-or-later, uso comercial permitido respetando GPL; distribuir derivados requiere código correspondiente bajo GPL, o acuerdo comercial separado. No asumir que basta con cambiar el icono para redistribuir un producto cerrado.
+- Limitaciones: no convierte el frontend en UI nativa, faltan APIs PWA como background sync y badging, no garantiza OAuth ni capacidades de cámara/notificaciones de cada sitio. Push depende del sitio y permisos; el autor describe un servicio mediante Mozilla. El respaldo guarda clave de firma y configuración, no sesiones. Perder la clave impide actualizar APKs existentes.
+- **Prioridad media: prototipos y pruebas personales**, no POS de producción ni canal de distribución para clientes sin revisar. Verificar firmas/attestation de APK oficial, permisos, System WebView actualizado; no instalar APKs de agregadores ni usar cuentas/datos reales hasta validar. Probar en web demo con cuenta ficticia: login, navegación, back, pantalla móvil, offline, permisos, enlaces externos y sesión aislada. Para producción, comparar una PWA, TWA/Capacitor o frontend nativo según requisitos de dispositivo, soporte y licencias. No confundir aislamiento de sesiones con auditoría de seguridad.
+- No instalado ni ejecutado; evaluación documental.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
