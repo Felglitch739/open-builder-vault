@@ -144,3 +144,8 @@
 ## 2026-12-30 · OpenUI: interfaces generativas
 
 - Ampliada la [comparativa de componentes React](resources/ui-ux/react-component-libraries.md#openui-thesys-respuestas-de-ia-como-interfaces-interactivas--30-dic-2026) con OpenUI Lang y su skill oficial; licencia MIT, benchmark del autor, requisitos, datos y permisos. Revisión documental, no se instaló ni probó. Sin nuevas notas ni fichas visuales.
+
+
+## 2026-12-30 · Ghost Studio
+
+- Ampliada [la nota de diseño para agentes](resources/ui-ux/diseno-agentes-tipografia-interface-lineage.md#ghost-studio--workflow-de-estudio-de-diseño-con-agentes-30-dic-2026) con flujo por etapas, requisitos, límites, atribución y alternativas a las referencias de procedencia dudosa. No instalado ni ejecutado.
