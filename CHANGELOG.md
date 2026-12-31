@@ -168,3 +168,8 @@
 ## 2026-12-31 — Bloodshot
 
 - [Bloodshot: motor y skill para vídeo por código](resources/video-motion/nueve-skills-animacion-codigo.md#bloodshot--estudio-3d-y-composición-por-código-31-dic-2026). MIT, 0.1.0, Windows experimental; candidato para planos 3D, sin instalación ni render. Nota ampliada.
+
+## 2026-12-31 — Render Anything y LOD para Roblox
+
+- [Render Anything Engine](resources/video-motion/nueve-skills-animacion-codigo.md#render-anything-engine-raea--31-dic-2026), skill oficial, FSL, candidato para vídeo local en Windows.
+- [Optimización de vegetación](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#lod-instancing-y-vegetación-económica--31-dic-2026), instancing, SLIM, streaming y QA. Revisión documental sin instalación.
