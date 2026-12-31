@@ -1,6 +1,6 @@
 ---
 category: video-motion
-reviewed_through: 2026-12-26
+reviewed_through: 2026-12-31
 status: research
 ---
 # Nueve skills para animación con código y agentes
@@ -61,3 +61,13 @@ MIT con excepciones por asset (p. ej. datos de trazos Arphic); escenas Canvas/SV
 - Para dirección de motion: iArt ya está indexado; revisar su pack antes de instalar otra skill.
 - Huashu y Anidoodle son alternativas de alto interés para animación artística, no sustitutos automáticos de HyperFrames. Comparar 5 s de material original, segundo por frame, legibilidad, continuidad y distribución en 9:16.
 - Ningún repo verificado aquí se ha ejecutado, instalado ni sometido a revisión de seguridad. Usar recursos propios/autorizados; probar en sandbox, revisar scripts, licencias de fuentes/tipografías/assets, acceder a servicios externos o gastar créditos sólo con autorización. Música original o material autorizado.
+
+## Bloodshot — estudio 3D y composición por código (31 dic 2026)
+
+**Candidato / prioridad media-alta para tomas 3D; research, no probado.** Identificado en el [reel de @gittrend.io](https://www.instagram.com/reel/DhcwzjSSbd7/). [Repositorio oficial](https://github.com/anomalyco/bloodshot) · [skill oficial](https://github.com/anomalyco/bloodshot/blob/dev/skills/bloodshot/SKILL.md) · [setup](https://github.com/anomalyco/bloodshot/blob/dev/docs/setup.md) · [release 0.1.0](https://github.com/anomalyco/bloodshot/releases/tag/v0.1.0).
+
+Motor gratuito MIT escrito en Blood (toolchain 0.0.23); fase inicial 0.1.0, API sin estabilidad garantizada antes de 1.0. Permite programar escenas, geometría, materiales, cámaras y simulación, generar motion 2D y editar secuencias de forma reproducible. Incluye import/export GLB, composición, mezcla de audio y herramientas de QA; los ~5 MB anunciados son del ejecutable de película, no el vídeo ni el entorno completo. No depende de créditos de generación para render local; revisar licencias de assets y dependencias aparte.
+
+**Compatibilidad:** macOS Apple Silicon es el camino más maduro; Linux x64 y Windows x64 soportan builds headless (Windows experimental). En Windows exige Git, LLVM 19+, Visual Studio C++ Build Tools, SDK Windows 10/11 y dependencias nativas; setup descarga compilador Blood, wgpu y FFmpeg, entre otros. Vulkan/D3D12 y fallback CPU según escena/driver. El render 3D físicamente iluminado puede ser muy lento en una iGPU. No dar por probada compatibilidad ni velocidad en un equipo concreto. No ejecutar código nativo desconocido ni instaladores sin revisión.
+
+**Flujo para agentes:** leer la skill y guía específica de plataforma; fijar revisión del repo y usar entorno de prueba, ejecutar primero el ejemplo Copper Relay (`scripts/bloodshot.cmd verify copper_relay` en PowerShell, después del setup oficial). Consultar API con `catalog`, bloquear composición y poses, verificar, renderizar fotogramas de control y un tramo breve, revisar con `qa` y finalmente exportar. Mantener HyperFrames/Remotion para vídeos de UI y tipografía; considerar Bloodshot como proveedor de planos 3D intercalables vía FFmpeg. Probar 2–3 s a resolución reducida y medir segundos/fotograma antes de comprometer un video completo. No es un motor para efectos en tiempo real dentro de Roblox.
