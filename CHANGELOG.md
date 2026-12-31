@@ -181,3 +181,7 @@
 ## 2026-12-31 — Magic Scraper
 
 - [Magic Scraper](resources/agent-skills/automation-devops-official-skills.md#magic-scraper--extracción-trazable-a-json-y-csv-31-dic-2026). MIT, alpha, CLI/MCP local, trazabilidad, límites de privacidad y prueba offline; sin instalación.
+
+## 2026-12-31 — Normal baking y PBR
+
+- [Normal baking en Roblox](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#pbr-y-normal-baking-para-modelos-low-poly-31-dic-2026), flujo Blender a Studio, límites de height maps y QA móvil. Sin implementación.
