@@ -177,3 +177,7 @@
 ## 2026-12-31 — TwinDesk
 
 - [TwinDesk: escritorio conectado](resources/agent-skills/automation-devops-official-skills.md#twindesk--escritorio-y-dispositivos-conectados-31-dic-2026). GPL-3.0, revisión de permisos, cifrado, alcance y riesgos; candidato condicionado, sin instalación.
+
+## 2026-12-31 — Magic Scraper
+
+- [Magic Scraper](resources/agent-skills/automation-devops-official-skills.md#magic-scraper--extracción-trazable-a-json-y-csv-31-dic-2026). MIT, alpha, CLI/MCP local, trazabilidad, límites de privacidad y prueba offline; sin instalación.
