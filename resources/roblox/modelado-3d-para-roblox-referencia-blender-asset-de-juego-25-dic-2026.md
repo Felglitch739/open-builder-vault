@@ -1,6 +1,6 @@
 ---
 category: roblox
-reviewed_through: 2026-12-30
+reviewed_through: 2026-12-31
 status: research
 ---
 
@@ -53,5 +53,13 @@ Priorizar muestras gratuitas con licencia comercial explícita y estilo coherent
 **[Pet Factory](https://3d.sneznyj.com/tools/pet-factory/)**: herramienta web gratuita de Sneznyj que admite GLB/glTF/FBX/OBJ con texturas, selecciona pose/cámara y genera iconos consistentes por animal/variante, exporta ZIP PNG/WebP, tabla Luau con nombres, rarezas y referencias, y modelos GLB con mutaciones. El autor indica ejecución local WebGL; no auditada. Los efectos animados del preview como lava o estrellas requieren implementación propia en Studio; no dar por hecho que se exportan. El derecho sobre el icono sigue la licencia del modelo original, incluida atribución si aplica. No usar probabilidades del generador como economía aprobada.
 
 **Flujo de prueba:** registrar URL, autor, versión, licencia y hash del archivo descargado; probar un cuadrúpedo, un ave y una criatura sencilla con poses idle/walk/reveal. Verificar jerarquía, escala, pivote, texturas, importación de clips, permisos de asset y coste de instanciar varias mascotas. Evitar scripts desconocidos en .rbxm, conservar assets visuales autorizados y animar localmente cuando sea posible. Exportar iconos a 256 o 512px según uso; no subir archivos de terceros sin permiso/licencia ni publicar como modelos reutilizables sin revisar los derechos y términos de Roblox. Referencia: [Studio Importer](https://create.roblox.com/docs/studio/importer) y [Creator Store](https://create.roblox.com/docs/production/creator-store). No se instalaron, descargaron, adquirieron ni probaron en Studio estos paquetes.
+
+## PBR y normal baking para modelos low-poly (31 dic 2026)
+
+[Reel de @theriomorph_](https://www.instagram.com/reel/DhnadxMuhii/). El autor explica la diferencia de color, normal y height usando una roca de demostración; no es un asset de producción del juego y no se verificaron cifras de rendimiento. Fuentes: [Roblox PBR](https://create.roblox.com/docs/art/modeling/surface-appearance), [especificaciones de textura](https://create.roblox.com/docs/art/modeling/texture-specifications), [Blender Cycles baking](https://docs.blender.org/manual/en/latest/render/cycles/baking.html).
+
+- **Color/albedo:** pigmentos sin iluminación fija. **Normal:** altera el vector de iluminación y sugiere grietas/relieve sin cambiar malla, silueta ni colisión. **Height:** representa alturas; sólo desplazar realmente la geometría con un motor/modificador compatible cambia la silueta. No confundir height con bump/parallax. Roblox SurfaceAppearance admite ColorMap, NormalMap, RoughnessMap y MetalnessMap; no tiene un slot de height/displacement, así que el relieve que deba alterar contorno debe formar parte de la geometría exportada.
+- **Flujo:** diseñar silueta y un low-poly original; detallar high-poly (o material procedimental); UV sin solapes no intencionales, margen adecuado y tangentes. En Blender Cycles, habilitar Selected to Active, seleccionar high-poly y al final low-poly activo con imagen destino, bake Normal en tangent space OpenGL Y+; ajustar cage/rayos para evitar artefactos; guardar PNG y mapear color, rugosidad y metalidad cuando aporten. Exportar GLB/FBX e importar en Studio; colocar SurfaceAppearance en MeshPart y comprobar mapas con distintas luces/ángulos. Los datos normal/roughness/metalness se tratan como no-color en Blender y no deben contener sombras baked de una luz concreta. Si se necesitan relieves grandes, conservarlos en low-poly y simplificar la colisión por separado.
+- **QA móvil:** comparar primero una variante simple y una PBR con mismo encuadre; empezar con 256–512 texels por textura en props pequeños según tamaño en pantalla; reutilizar atlas/IDs; no aumentar texturas ni mallas si no mejoran la lectura. Medir tiempo por frame, draw calls, triángulos y memoria. Normal maps no son gratis en GPU/memoria: no usar cuatro mapas en todos los objetos por defecto. Para estilo clásico studs, preservar colores, siluetas y materiales legibles; reservar PBR para detalles protagonistas. No se ejecutó ni importó nada.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
