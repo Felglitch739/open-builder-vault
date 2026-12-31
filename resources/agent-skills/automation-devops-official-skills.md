@@ -1,6 +1,6 @@
 ---
 category: agent-skills
-reviewed_through: 2026-12-26
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -51,5 +51,15 @@ Fuente inicial: [48 Antigravity skills — @madetoscale2026, 24 dic 2026](https:
 4. Cloudflare sólo para una necesidad concreta de sus servicios. Revisar límites/planes y evitar cambiar DNS, producción o claves durante investigación.
 
 Las licencias de los repos cubren su código/instrucciones, no garantizan que sus servicios asociados sean gratuitos. Verificar los archivos SKILL.md de interés, versión, permisos e integraciones antes de instalación; no instalar los cuatro paquetes indiscriminadamente. Antigravity requiere validación por skill y runtime. No se instaló ni conectó ningún MCP.
+
+## EveryApp — herramientas internas en Cloudflare (30 dic 2026)
+
+- [Reel de @gittrend.io / @makeeveryapp](https://www.instagram.com/reel/DhTKxm4MLrl/), caption observado; [repo oficial MIT](https://github.com/every-app/every-app), [documentación](https://everyapp.com/docs). Es una plataforma **alpha** de alojamiento de apps internas y MCP común, no una skill ni un sustituto universal de un VPS. 
+- El Gateway comparte autenticación y gestión de claves/integraciones, media las llamadas a proveedores y enruta a Workers independientes; cada app tiene su propia base D1. El stack estándar usa Workers, D1, KV y R2. [Diseño y límites](https://everyapp.com/docs/how-it-works): Cloudflare Access, identidad firmada de corta duración, rutas públicas explícitas; el autor declara reporte diario de uso agregado opt-out. No se ha auditado aislamiento ni gestión de secretos. Revisar permisos de cada app y herramientas MCP; limitar tokens, desactivar telemetría si procede, no conectar correo real durante evaluación. 
+- [Apps disponibles](https://everyapp.com/docs/apps): OpenSEO (búsqueda de keywords y auditoría), OpenCRM (gestión de contactos), OpenScribe (notas de reuniones para Mac), OpenAnalytics (analítica web sin cookies, según autor), OpenMail (bandeja asistida por IA). Verificar licencia, requisitos y estado de cada app por separado.
+- [Precio oficial](https://everyapp.com/pricing): EveryApp gratuito, pero requiere Workers Paid desde **USD 5/mes por cuenta + uso**, dominio y R2 habilitado. Los 10 millones de solicitudes incluidos no equivalen a capacidad ilimitada: CPU, bases, KV/R2 y proveedores se facturan según sus propios límites. OpenSEO usa DataForSEO de pago por consumo; modelos IA también. [Cloudflare pricing](https://developers.cloudflare.com/workers/platform/pricing/). Los límites de gasto de integraciones no cubren todos los proveedores ni impiden todos los excesos. 
+- [Quickstart](https://everyapp.com/docs/quickstart) documenta CLI `everyapp`, setup con dominio e instalación de repos; no ejecutar su instalador ni el prompt de configuración automáticamente. Requiere autorización para activar plan, DNS, OAuth y desplegar. Leer cada dependencia y elegir un subdominio de prueba independiente; limitar acceso, revisar costes, alertas, exportación/restauración y revocación. Mantener cuentas/datos ficticios hasta superar una prueba de acceso y recuperación.
+- **Prioridad media/alta condicional** si un equipo necesita varias herramientas internas y el plan cubre un problema concreto; no comprarlo ni migrar SaaS existentes por una demo. Para una sola app pequeña, considerar primero Cloudflare Workers Free, una alternativa gratuita existente o infraestructura ya pagada. Evitar dependencia del Gateway para flujos críticos sin soporte, seguridad, backups y portabilidad comprobados.
+- Revisión documental, sin instalación, despliegue, compra, conexión de cuentas ni pruebas runtime.
 
 [← Índice](README.md) · [Inicio](../../README.md)
