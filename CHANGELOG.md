@@ -159,3 +159,8 @@
 ## 2026-12-30 · EveryApp
 
 - Ampliada [nota de automatización](resources/agent-skills/automation-devops-official-skills.md#everyapp--herramientas-internas-en-cloudflare-30-dic-2026) con costes, arquitectura, apps y límites de plataforma alpha. No instalado ni desplegado.
+
+
+## 2026-12-31 · OpenWA-OTP
+
+- Ampliada [nota de automatización](resources/agent-skills/automation-devops-official-skills.md#openwa-otp--códigos-de-verificación-por-whatsapp-31-dic-2026) con comparación de proveedores, riesgos de Baileys y requisitos de OTP seguro. HOLD para autenticación real con cliente no oficial; sin instalación.
