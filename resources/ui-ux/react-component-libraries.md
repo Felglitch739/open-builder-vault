@@ -1,6 +1,6 @@
 ---
 category: ui-ux
-reviewed_through: 2026-12-28
+reviewed_through: 2026-12-30
 status: research
 ---
 
@@ -139,5 +139,14 @@ Revisión del catálogo histórico (nov–dic 2026), contrastada con sitios/repo
 4. En [Figma MCP remoto](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/), leer componentes y variables existentes. La función de [escribir al canvas](https://developers.figma.com/docs/figma-mcp-server/write-to-canvas/) permite crear diseños editables, con permisos de edición y compatibilidad del cliente; el MCP de escritorio no hace esa escritura. Revisar límites por plan y permisos; usar una página de borrador/archivo autorizado.
 5. Diseñar una pantalla vertical completa, con auto-layout y nombres claros. Revisar el prototipo con usuario antes de implementar. Llevar diseño a su stack con los componentes del proyecto o unos pocos de DesignMe; validar datos, errores, responsive y teclado. No confundir prototipo visual con MVP funcional. No se conectó ni ejecutó ningún MCP/CLI aquí.
 
+## OpenUI (Thesys): respuestas de IA como interfaces interactivas — 30 dic 2026
+
+**Estado:** research, candidato de alta prioridad para productos de IA; no instalado ni probado. **Fuente de entrada:** [reel @gittrend.io](https://www.instagram.com/reel/DheIjhSh4FK/) (se leyó su descripción). [Repositorio auténtico](https://github.com/thesysdev/openui) · [licencia MIT](https://github.com/thesysdev/openui/blob/main/LICENSE) · [documentación](https://www.openui.com/docs) · [demos](https://www.openui.com/).
+
+- **Qué hace:** no es un generador de páginas web ni un editor de Figma; sirve para que el modelo componga UI usando un catálogo de componentes definido por el desarrollador. Se define el esquema y componentes (p. ej. una gráfica, un formulario, una tabla); se genera el system prompt, el modelo transmite OpenUI Lang y el renderer muestra los componentes progresivamente. React, Vue, Angular, Svelte, SwiftUI y Jetpack Compose están documentados; el paquete de canales convierte la salida en tarjetas de Slack, Teams, Discord, Telegram o WhatsApp. Verificar soporte/versión de cada renderer; no asumir portabilidad automática de componentes ni compatibilidad con Roblox/Luau.
+- **Benchmark del autor:** la cifra «hasta 67% menos tokens» es un máximo, no garantía. En su README, comparativa de siete escenarios con tiktoken: formulario 294 vs 893 tokens (JSON-Render); total 4,800 vs 10,180 (~53% menos salida). No significa 67% menos coste total ni evalúa todas las tareas o exactitud/latencia de red; medir entradas, salidas, fallos y calidad en una prueba propia. [Metodología](https://github.com/thesysdev/openui/tree/main/benchmarks).
+- **Coste/requisitos:** runtime MIT, conservar atribución al distribuir código. Node.js ≥20 para el [quickstart](https://www.openui.com/docs/getting-started); el CLI crea un proyecto Next.js e instala dependencias, por lo que no ejecutarlo en un repo existente sin revisión. El modelo puede ser de un proveedor propio; Gateway/Cloud son servicios opcionales con cuenta, límites/consumo y términos distintos; no implicar inferencia ilimitada gratis. No habilitar almacenamiento de trazas con datos personales; [configuración de trazas](https://www.openui.com/docs/review/setup). Mantener API keys en backend.
+- **Skill oficial para Claude Code/Codex:** [thesysdev/skills](https://github.com/thesysdev/skills) · [setup](https://www.openui.com/docs/mcp). Comando documentado (no ejecutado): `npx skills add thesysdev/skills --skill openui`. Revisar SKILL.md, dependencias, licencias y permisos antes de instalar. No es necesario descargar todo el framework para estudiar el patrón.
+- **Prueba prioritaria:** un asistente de fitness o hábitos puede devolver una ficha de rutina, gráfica de progreso o selector de opciones, sin abandonar la conversación; usar componentes de diseño propio, datos sintéticos y sólo lectura. Primero fixture de respuesta válida/incorrecta/incompleta, móvil/teclado/loading/error; comparar costo/latencia/corrección de render y fallback a texto. Cualquier mutación (guardar plan, editar datos, comprar, cancelar) debe tener autorización del usuario y validación de servidor independiente del renderer; no ejecutar código arbitrario por salida del modelo. Proteger aislamiento de cuentas y datos sensibles. No migrar las pantallas principales de un SaaS a UI dinámica si ya funcionan.
 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
