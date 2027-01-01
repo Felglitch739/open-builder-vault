@@ -89,4 +89,22 @@ En Roblox, [guía de rendimiento](https://create.roblox.com/docs/performance-opt
 - Deshabilitar sombras de piezas decorativas pequeñas cuando no aporten, simplificar colisiones o desactivarlas donde no afectan gameplay. Evitar transparencias superpuestas y demasiadas luces/partículas.
 - Preservar silueta, estilo y continuidad visual. Comparar misma cámara antes/después: triángulos, draw calls (Render Stats Shift+F2), tiempo por frame y memoria; jugar en un Android real. Objetivo inicial 30 FPS estables en dispositivo modesto; 60 cuando sea viable, no promesa. Probar streaming y cámara lejana para no revelar un valle vacío ni perder interacción. No asumir que menos triángulos equivale a menos draw calls o memoria.
 
+## Siete recursos para Claude y Roblox — prioridad en game feel (31 dic 2026)
+
+[Carrusel de @sansser.ai](https://www.instagram.com/p/DhmlUmLDd0U/). Se observaron los siete slides completos. Son tipos distintos de herramientas, no siete plugins Claude. El consejo del post: validar la acción central con un prototipo simple y un playtest de 10 minutos, luego mejorar feedback, onboarding y observar a alguien sin guiarlo. Las afirmaciones históricas del post no se verificaron.
+
+| Recurso | Tipo y decisión |
+| --- | --- |
+| [Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp) | Oficial; inspección y pruebas en Studio. Conservar conexión existente y una sola fuente de verdad; permisos mínimos. |
+| [Game Dev Agent Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0; 82 skills/12 motores, router y Game Loop. Alta prioridad, revisar e instalar sólo un subconjunto si se autoriza. |
+| [ProfileStore](https://github.com/MadStudioRoblox/ProfileStore) | Apache-2.0; perfiles DataStore con bloqueo de sesión. No migrar persistencia funcional sin prueba de compatibilidad. |
+| [Rojo](https://github.com/rojo-rbx/rojo) | MPL-2.0; sincroniza proyecto de archivos con Studio. Conservar si ya funciona. |
+| [Selene](https://github.com/Kampfkarren/selene) | MPL-2.0; linter Lua/Luau, config Roblox. Complementa tipado y tests, no sustituye Play. |
+| [Fusion](https://github.com/dphfox/Fusion) | MIT; UI declarativa y reactiva Luau. Útil en UI nueva, no reescribir HUD estable sin beneficio medible. |
+| [EasyVFX](https://github.com/VuxSussy/EasyVFX) | MIT; plugin local de Studio con 45 presets según README (el título aún dice 42), editor por bloques, runtime cliente, [plugin/skills Claude](https://github.com/VuxSussy/EasyVFX/tree/main/claude/easyvfx). Alta prioridad para una prueba de impacto/reveal. |
+
+**Game Dev Agent Skills:** ocho específicas: roblox-luau, roblox-datastores, roblox-ui, roblox-networking, roblox-characters, roblox-physics, roblox-studio-workflow y roblox-simulator-economy. Complementar selectivamente con game-loop, game-feel, game-visuals, audio-design, camera-systems y level-design. La [guía de instalación](https://gamedevskills.org/install/) ofrece bundles; revisar router y hooks antes de autorizar cambios. No instalar las 82 por inercia; no usar reglas de paid odds para diseñar presión de gasto o simuladores de azar. Probar economía con recompensas del servidor, datos ficticios, progresión clara, balance y sin paid RNG.
+
+**EasyVFX:** README describe recursos HD de Blender, control de color/tamaño/vida, API por script y eventos de Eclipse Animator. VFX local no significa que el jugador decida recompensas. Revisar fuente, scripts y licencia/accesibilidad de texturas externas; no autorizar publicación ni importar en lugar de producción. En una baseplate de prueba, limar primero un burst de 0.3–0.6 s, luego partículas secundarias, señal sonora propia/autorizada, UI y cámara opcional. Probar repetición, cleanup, ausencia de leaks, dos clientes, móvil y reducción de cámara/flash; no añadir todo el runtime si basta un efecto nativo. Los renders del README generados con Lune/Blender son aproximaciones, no evidencia de captura Studio. No se instaló.
+ 
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
