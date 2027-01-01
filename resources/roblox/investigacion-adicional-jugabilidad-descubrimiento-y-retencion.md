@@ -117,4 +117,30 @@ En Roblox, [guía de rendimiento](https://create.roblox.com/docs/performance-opt
 - **Plan de mapa:** reutilizar mallas/materiales iguales, organizar módulos, mantener geometría eficiente y siluetas legibles y moderar luces/sombras/transparencias. Elementos sólidos que separen zonas pueden reducir geometría oculta si encajan en el diseño. No construir barreras artificiales sólo para culling ni destruir/teletransportar objetos del servidor para ahorrar render. VFX cosméticos de distancia opcionales, con límites y cleanup, no modificar colisiones, rewards ni visibilidad de objetos necesarios.
 - **Prueba A/B:** mismo mapa, cámara, calidad gráfica y secuencia de 30–60 s; medir draw calls, triángulos, CPU/GPU frame time, picos, memoria y tiempo de entrada con MicroProfiler/estadísticas en hardware móvil real. A 60 FPS el presupuesto aproximado es 16.7 ms/frame. Comparar recepción de cámara larga, objetos que aparecen tarde, sombras y partículas, dos clientes y repetición; mantener sólo cambios medibles. No instalar plugins: capacidad nativa. No se probó en Studio.
 
+
+## Diez técnicas de rendimiento de juegos — adaptación Roblox (1 ene 2027)
+
+Fuente: [reel de @withunclehoss](https://www.instagram.com/reel/DhlglGXPn6P/), orientado a Godot/juegos con multitudes. El autor afirma haber consumido 58 mil millones de tokens a partir de sus propios logs; no es un benchmark comprobado ni objetivo recomendable. La idea útil es experimentar por separado y medir tiempo de cuadro antes y después; no copiar literalmente los prompts de otro motor.
+
+| Técnica | Adaptación a Roblox y prioridad |
+| --- | --- |
+| Colisiones continuas | Para una bola/objeto veloz propio del juego, si una prueba revela atravesamientos, evaluar una consulta nativa de volumen como Spherecast con filtros, conservando autoridad/validaciones del servidor. No cambiar física sana. |
+| Presupuesto de audio | Atenuación de SFX 3D y límite de voces cosméticas simultáneas por cliente si el perfil detecta exceso. Proteger sonidos importantes y no cortar indiscriminadamente el feedback de la acción propia. |
+| Precalentamiento | En Roblox no se controla la compilación de shaders como en Godot. Precargar con ContentProvider:PreloadAsync sólo assets críticos de primera interacción y pantalla de presentación, sin bloquear con todo el mapa. |
+| Object pooling | Reutilizar efectos breves y frecuentes si hay picos de creación/destrucción. Resetear emisión, conexiones, estado y referencias; fijar máximo; no retener objetos sin beneficio medido. |
+| LOD | MeshPart.RenderFidelity Automatic/Performance, mallas reutilizadas, streaming/SLIM cuando corresponda; verificar silueta y puesta en escena. |
+| Flow fields | Sólo para juegos con muchos NPC móviles que persiguen destinos compartidos; no introducir navegación si las mascotas permanecen en un corral. |
+| Spatial grid | Si hay búsquedas de proximidad costosas, evaluar consultas espaciales nativas WorldRoot:GetPartBoundsInRadius con OverlapParams antes de construir un índice propio. Filtrar resultados (bounding boxes no son geometría exacta) y frecuencia. |
+| Frustum culling | El renderizador ya lo implementa. Revisar contenido de map/streaming y VFX cosmético por distancia; no script por objeto cada frame. |
+| Occlusion culling | También corresponde al motor; no agregar raycasts masivos de visibilidad. |
+| VAT/animación masiva | Vertex animation textures de Godot no son una solución directa de Roblox. Preferir AnimationController para NPC estático, reutilizar tracks, animator throttling nativo y reducir actividad cosmética distante sólo si se mide un cuello de botella. |
+
+**Fuentes oficiales:** [Improve performance](https://create.roblox.com/docs/performance-optimization/improve) · [MicroProfiler](https://create.roblox.com/docs/performance-optimization/microprofiler) · [WorldRoot](https://create.roblox.com/docs/reference/engine/classes/WorldRoot) · [Sound](https://create.roblox.com/docs/sound/objects) · [Animator](https://create.roblox.com/docs/reference/engine/classes/Animator) · [RenderFidelity](https://create.roblox.com/docs/reference/engine/enums/RenderFidelity) · [Studio MCP](https://create.roblox.com/docs/studio/mcp).
+
+**Prompt reutilizable para Claude/Codex (original):**
+
+> Actúa como ingeniero de rendimiento Roblox. Inspecciona el checkout vigente y el juego abierto en Studio, sin modificar todavía. Elige un recorrido reproducible de 30–60 segundos, incluidas la primera interacción, una secuencia de acción animada y la pantalla de recompensa. Captura MicroProfiler, estadísticas de render/CPU/GPU y memoria, tiempo de entrada y picos de frame time; usa Studio MCP si la versión conectada expone la captura, en caso contrario recaba el dump manual. Distingue cliente, servidor, red y assets; identifica los tres cuellos de botella con evidencia, ubicaciones de código y costo visual. Para cada uno propone la modificación mínima nativa, mide antes/después bajo las mismas condiciones y conserva sólo mejoras sin regresiones. Itera un cambio por vez y registra cómo revertirlo. No refactorices ni rehagas mapa, no alteres probabilidades/persistencia/autoridad ni desactives feedback esencial; respeta fuente de verdad Rojo/Git y valida en móvil real y dos clientes. Informa mediana y percentil 95/99 de frame time (si disponibles), memoria, draw calls y tiempo de entrada; sin métricas inventadas. Si no tienes acceso a las capturas, entrega instrucciones y pendientes, no afirmes mejora.
+
+**Orden inicial recomendado:** medir → geometría/partículas/audio/precarga selectiva → otras optimizaciones sólo si el perfil justifica. Presupuesto 16.7 ms a 60 FPS, 33.3 ms a 30 FPS. No confundir FPS medio con ausencia de stutter. La investigación no incluyó instalación o prueba en Studio.
+
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
