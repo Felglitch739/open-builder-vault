@@ -237,3 +237,8 @@
 
 - [ntfy](resources/agent-skills/automation-devops-official-skills.md#ntfy--notificaciones-operativas-por-http-1-ene-2027): notificaciones HTTP, modalidad gratuita y ACL para uso privado.
 - [Mergestorm](resources/agent-skills/automation-devops-official-skills.md#mergestorm--threejs-game-rendering-skills-1-ene-2027): catálogo MIT de render, animación y rendimiento para agentes, diferencias con Roblox. Sin instalación.
+
+
+## 2027-01-01 — Diez técnicas de optimización en Roblox
+
+- [Rendimiento con MicroProfiler](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#diez-técnicas-de-rendimiento-de-juegos--adaptación-roblox-1-ene-2027): adaptación de referencia Godot, límites nativos y prompt de auditoría A/B para agentes. Sin implementación.
