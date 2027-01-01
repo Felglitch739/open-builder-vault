@@ -155,4 +155,21 @@ Método sugerido: auditoría inicial con capturas y navegación real en viewport
 
 **Alternativa Windows:** [amnweb/yasb](https://github.com/amnweb/yasb) ([licencia MIT](https://github.com/amnweb/yasb/blob/main/LICENSE), [docs](https://docs.yasb.dev/latest/installation.html)). Python, configuración y temas, widgets de sistema/ventanas/reloj y compatibilidad con GlazeWM/Komorebi opcional. El README advierte que YASB 3 es una reescritura en desarrollo; elegir una release estable compatible con la versión de Windows y no suponer que las configuraciones de v2 y v3 sean intercambiables. Mantener visible la barra original al evaluar una app de personalización, medir uso de CPU/RAM y comprobar suspensión, pantalla completa y múltiples monitores. No instalar ni habilitar scripts/tokens de terceros automáticamente.
 
+## Cuatro apps Android open source y un recurso extra (1 ene 2027)
+
+[Carrusel de @junaid_jamel](https://www.instagram.com/p/DhVTN45CPpQ/), seis diapositivas revisadas. La sexta es cierre, no otra aplicación.
+
+| Recurso | Licencia y utilidad | Evaluación |
+|---|---|---|
+| [DashHub](https://github.com/alexistb2904/DashHub) | MIT; convierte teléfono/tablet Android o navegador en superficie de control para PC, con paneles, accesos y widgets. Desktop Windows/Linux/macOS y servidor Docker opcional. | Candidato alto para trabajo con PC. Red local y emparejamiento autorizado; [privacidad](https://github.com/alexistb2904/DashHub/blob/main/docs/PRIVACY.md) y [seguridad](https://github.com/alexistb2904/DashHub/blob/main/SECURITY.md). |
+| [FocusBuddy](https://github.com/toprakpt1/Focusbuddy) | GPL-3.0 o posterior según README; Pomodoro Android con mascota, afirmada operación offline, XP, rachas y registro de foco; React Native/Expo. | Referencia de UX y gamificación amable. El README describe APK local sin firmar; verificar el paquete distribuido antes de probar. |
+| [Paperize](https://github.com/Anthonyy232/Paperize) | GPL-3.0; rotación local de imágenes de pantalla de inicio/bloqueo, horarios, blur y viñeta; Kotlin/Compose. | Candidato de personalización; README indica que no solicita permiso de Internet. Validar restricciones de batería del fabricante y comportamiento de distintos launchers. |
+| [Trail Sense](https://github.com/kylecorry31/Trail-Sense) | Código MIT; navegación y sensores Android sin conexión, rutas, brújula y mapas offline. Contenido de guía con licencia independiente. | Referencia para diseño de herramientas offline/sensores; hardware y calibración limitan exactitud. No confiar en esta app como único medio de navegación. |
+
+**DashHub:** puede manejar acciones y aprobaciones de agentes de IA desde otro dispositivo; no conceder control total ni aprobaciones automáticas, ni exponer la interfaz directamente a Internet. Comenzar con widgets locales de lectura y un dispositivo de prueba, sin conectar cuentas ni permitir ejecutar comandos. Mantener permisos mínimos, verificar instaladores firmados/versiones, desconectar/revocar dispositivos y medir estabilidad.
+
+**Extra en los comentarios (no es una quinta diapositiva):** [Mobicraft](https://github.com/luckydx109/mobicraft) v0.1.2, MIT o Apache-2.0, editor móvil Android 8+ arm64 de motion graphics basado en el motor Rust EffectCraft. Según README ofrece capas, curvas de animación, máscaras, composiciones, texto, cámara 3D, audio y exportación H.264 MP4, sin watermark/cuenta, proyectos locales. El autor sólo confirma pruebas automatizadas y flujo en emulador Android 11; rendimiento/GPU en teléfonos reales no probado. Exportación mientras la app está abierta, preview reducida para 1080p, sin tracking/rotoscopia. Evaluar una pieza propia de 5–10 s, guardado, reapertura y exportación; verificar APK y licencia de recursos de terceros, conservar original. No sustituir un editor estable antes de validar. Sin instalaciones.
+
+**Lección de diseño:** FocusBuddy muestra bien cómo convertir una sesión significativa en progreso visual (mascota + XP + resumen) sin saturar la pantalla principal. Usar como inspiración; no copiar código o arte GPL a un producto de licencia incompatible. DashHub y Mobicraft son referencias de interacción táctil y herramientas productivas. No se realizó prueba de runtime.
+
 [← Índice](README.md) · [Inicio](../../README.md)
