@@ -127,4 +127,26 @@ El valor de ~45 MB del reel corresponde al panel en reposo en una prueba del aut
 
 **Prueba recomendada:** primero usar un audio propio o autorizado de 1–2 min, medir latencia, exactitud de números y nombres, estabilidad de subtítulos y audio; evaluar exportación y consumo. Para eventos, clases o reuniones, solicitar permiso antes de transmitir/guardar voces, limitar retención y evitar información sensible. No asumir que la salida TTS se inyecta automáticamente al micrófono de una reunión, ni que el broadcast QR está terminado. Útil como apoyo de comprensión, no sustituto de interpretación certificada. Sin instalación ni ejecución.
 
+## Moltskin Browser — sesiones separadas para QA (1 ene 2027)
+
+[Reel](https://www.instagram.com/reel/DhgOkYaBj4S/) · [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser). MIT, beta, Chromium modificado, Windows x64, macOS Apple Silicon y Linux; dispone de integración mediante CLI/MCP y skill para agentes. El navegador mantiene cookies y almacenamiento separados por perfil. La huella modificada no es garantía de anonimato ni permiso para operar cuentas de terceros. Por su enfoque anti-detect y el acceso a sesiones autenticadas, **preferir perfiles/contextos normales de Playwright** para QA de roles propios; no usar para evadir CAPTCHA, restricciones, límites de servicio ni manipular cuentas. Si se evalúa, sólo en una app de laboratorio con usuarios ficticios y sin credenciales reales. El software es gratuito, modelos externos pueden costar. Sin instalación.
+
+## Syna — workspace colaborativo self-hosted (1 ene 2027)
+
+[Reel](https://www.instagram.com/reel/DhoY8g-hxoY/) · [usesyna/syna](https://github.com/usesyna/syna) · [documentación](https://usesyna.com/docs). AGPL-3.0; alternativa a Notion y Slack que reúne páginas, bases/tableros, chat, pizarras, formularios y automatizaciones. Incluye MCP con permisos por proyecto y nivel de confidencialidad, agentes con actividad registrada, skill oficial de instalación, importación y exportación. Backend FastAPI/Python, PostgreSQL 17/pgvector y React/Vite/TypeScript. Requiere Docker Compose v2 en Linux o macOS según README (Windows con WSL2 sería una vía de laboratorio por validar). Sin límite de usuarios según el autor; no requiere API de IA para funcionalidad base. Respuestas de IA y embeddings requieren proveedor configurado (puede ser local Ollama/LM Studio); servidor, almacenamiento y modelos externos tienen costes. Proyecto joven; idiomas de interfaz documentados inglés/italiano.
+
+**Candidato a piloto:** revisar demo con proyectos ficticios y dos roles; comprobar lectura, búsqueda, MCP y respuestas ante un documento restringido, revocación de acceso y auditoría; exportar datos y probar restaurar en otro host. Mantener control de credenciales y minimizar conectores; no importar correo, repos privados o información de clientes sin autorización. La promesa de permisos no sustituye verificación técnica. No migrar herramientas existentes ni instalar todavía.
+
+## InstaAddict — bot de engagement de Instagram (1 ene 2027)
+
+[Reel de @github_dev](https://www.instagram.com/reel/DhRcA8QSWOu/) · [joeahkim/InstaAddict](https://github.com/joeahkim/instaaddict). MIT, fork de GramAddict mantenido para cambios en la interfaz Android; automatiza engagement. Que use la aplicación real no lo convierte en integración oficial ni garantiza protección de la cuenta. **HOLD/no recomendado:** riesgo de sanciones y actividad inauténtica, no usar para seguidores, comentarios, likes o mensajes automáticos. Para marketing real, usar [Instagram API oficial](https://developers.facebook.com/docs/instagram/platform/instagram-api/changelog/) o publicación manual con revisión. No se instaló ni probó.
+
+## ShipRight Audit — auditoría de UI (1 ene 2027)
+
+[Reel](https://www.instagram.com/reel/DhhTaP8BHrs/) · comentario del autor declarado @ai.with.altaz. Según el reel realiza revisión pantalla por pantalla, desktop y móvil, y entrega propuestas de corrección reutilizables. **Pendiente de verificar repositorio y licencia**; el perfil público no cargó y la búsqueda no devolvió un repo inequívoco. No confundir con otros proyectos llamados ShipRight.
+
+Alternativas verificadas en repos oficiales (no son ShipRight): [Kappaemme-git/codex-design-audit-skill](https://github.com/Kappaemme-git/codex-design-audit-skill) (MIT, presets de portfolio, landing y dashboard, comparaciones antes/después), y [sabirmgd/ux-audit](https://github.com/sabirmgd/ux-audit) (MIT, skill para Claude que produce hallazgos con criterios de UX/accesibilidad y plan de arreglos). Revisar sus scripts/instrucciones antes de incorporar; no ejecutar instaladores ni aplicar cambios automáticamente.
+
+Método sugerido: auditoría inicial con capturas y navegación real en viewport móvil y desktop; priorizar los defectos por impacto y evidencia; revisar jerarquía, tokens comunes, foco, estados vacíos/carga/error y objetivo de cada flujo; corregir desde componentes compartidos y verificar regresiones con pruebas y capturas antes/después. Complementar con una prueba voluntaria con usuario nuevo, no aprobar por puntaje de IA. Sin instalación.
+
 [← Índice](README.md) · [Inicio](../../README.md)
