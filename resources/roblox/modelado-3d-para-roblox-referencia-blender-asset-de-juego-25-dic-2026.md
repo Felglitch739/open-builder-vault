@@ -71,4 +71,14 @@ Priorizar muestras gratuitas con licencia comercial explícita y estilo coherent
 - **Roblox:** [Material Manager / MaterialVariant](https://create.roblox.com/docs/parts/materials) para materiales tileables de muros, pisos y terreno (control de StudsPerTile, reutilización de IDs); SurfaceAppearance para un MeshPart con UV propias. MaterialVariant hereda propiedades físicas del material base: confirmar fricción/densidad y no cambiar globalmente el material de una superficie jugable sin test. No recrear studs como miles de piezas ni convertir todo el mapa en materiales hiperrealistas.
 - **Prueba:** un material repetible en pocos bloques, normal de baja intensidad, color estilizado, escala uniforme; comparar con material base a distancia de cámara y en móvil. Reutilizar mapas y aumentar de 512 a 1024 sólo cuando la diferencia sea visible, sin importar height ni mapas innecesarios. No se descargaron texturas ni se probó Studio.
 
+## Árboles estilizados y variantes estacionales (1 ene 2027)
+
+[Reel de @itstm3d](https://www.instagram.com/reel/DhlW2CUOXJp/) presenta tres árboles de estética low poly pintada: verde, flor de cerezo y otoño. El catálogo de [itch.io](https://itch.io/game-assets/store/tag-stylized/tag-trees) identifica Stylized Anime Trees de itsTM3D por US$7.99; no se verificó el archivo ni la licencia concreta, no asumir que es gratis o redistribuible.
+
+**Alternativas gratuitas/CC0 del autor Quaternius:**
+- [Stylized Tree Pack](https://quaternius.com/packs/stylizedtree.html): 45 modelos, formatos FBX, OBJ y Blend. Buena primera opción para un entorno cartoon de siluetas claras.
+- [Stylized Nature MegaKit](https://quaternius.com/packs/stylizednaturemegakit.html): 116 modelos totales, de ellos 40 árboles, y siete variantes de follaje. Sólo una parte es gratis; el pack completo y la edición con fuentes/shaders tienen variantes de pago; la licencia de los modelos es CC0. Los shaders personalizados para otros motores no se trasladan directamente a Roblox.
+
+**Dirección y prueba de producción:** elegir 2–3 formas originales base, duplicarlas con escala/rotación moderada y paletas por bioma, conservar la misma densidad y estilo del mapa. Importar una malla antes de ampliar (FBX/glTF), revisar escala/pivote al suelo, materiales, textura, normales, triángulos y colisión simple; buscar reutilización de MeshId y evitar exceso de transparencias y sombras. Comprobar legibilidad a distancia, memoria y frame time en móvil. No se compró, descargó ni importó nada.
+
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
