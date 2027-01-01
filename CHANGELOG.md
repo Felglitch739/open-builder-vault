@@ -206,3 +206,7 @@
 ## 2027-01-01 — Gocker
 
 - [Gocker](resources/agent-skills/automation-devops-official-skills.md#gocker--plataforma-de-despliegue-self-hosted-1-ene-2027): Apache-2.0, PaaS ligero, CLI/MCP, benchmark acotado y laboratorio aislado. Sin instalación ni migraciones.
+
+## 2027-01-01 — Luna Translator
+
+- [Luna Translator](resources/agent-skills/automation-devops-official-skills.md#luna-translator--interpretación-en-tiempo-real-1-ene-2027): Apache-2.0, subtítulos bilingües, clientes Windows/Android y proveedores externos; cuotas, privacidad y alcance pendiente. Sin instalación.
