@@ -149,4 +149,10 @@ Alternativas verificadas en repos oficiales (no son ShipRight): [Kappaemme-git/c
 
 Método sugerido: auditoría inicial con capturas y navegación real en viewport móvil y desktop; priorizar los defectos por impacto y evidencia; revisar jerarquía, tokens comunes, foco, estados vacíos/carga/error y objetivo de cada flujo; corregir desde componentes compartidos y verificar regresiones con pruebas y capturas antes/después. Complementar con una prueba voluntaria con usuario nuevo, no aprobar por puntaje de IA. Sin instalación.
 
+## StableBar y YASB — barras de escritorio personalizables (1 ene 2027)
+
+[Reel de @gittrend.io](https://www.instagram.com/reel/DhbLPBhhtcp/) · [stablebox/StableBar](https://github.com/stablebox/StableBar) · [stablebar.app](https://stablebar.app/). MIT, gratis, Swift/AppKit/SwiftUI para macOS 14+ con Apple Silicon; no Windows. Alternativa a SketchyBar: editor de widgets visual, temas, JSON editable, monitores múltiples, indicadores de batería/CPU, calendario y gestores de espacios de trabajo. Widgets externos pueden ejecutar scripts y acceder a datos, por lo que conviene revisar permisos, hosts y comandos; usar paquetes confiables y releases firmadas.
+
+**Alternativa Windows:** [amnweb/yasb](https://github.com/amnweb/yasb) ([licencia MIT](https://github.com/amnweb/yasb/blob/main/LICENSE), [docs](https://docs.yasb.dev/latest/installation.html)). Python, configuración y temas, widgets de sistema/ventanas/reloj y compatibilidad con GlazeWM/Komorebi opcional. El README advierte que YASB 3 es una reescritura en desarrollo; elegir una release estable compatible con la versión de Windows y no suponer que las configuraciones de v2 y v3 sean intercambiables. Mantener visible la barra original al evaluar una app de personalización, medir uso de CPU/RAM y comprobar suspensión, pantalla completa y múltiples monitores. No instalar ni habilitar scripts/tokens de terceros automáticamente.
+
 [← Índice](README.md) · [Inicio](../../README.md)
