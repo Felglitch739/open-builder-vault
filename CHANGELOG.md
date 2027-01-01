@@ -252,3 +252,8 @@
 ## 2027-01-01 — Cinco herramientas de motion 3D y UI reactiva
 
 - [Motion 3D](resources/video-motion/nueve-skills-animacion-codigo.md#cinco-herramientas-de-motion-3d-y-animación-de-producto-1-ene-2027): Blender MCP (referencia existente), Blender Skills, Explainer Video, Claude Animation Skills y Video Shotcraft. Diferencia entre videos/autoría y runtime; Rive, Reanimated y prueba de mascota interactiva con fuentes oficiales. Sin instalación.
+
+
+## 2027-01-01 — NB3 Pixel Craft e instancing
+
+- [Sprites e instancing](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#nb3-pixel-craft--sprites-y-mascotas-2d-1-ene-2027): assets 2D CC0/código MIT con excepciones y coste de API; reutilización de mallas/materiales e instancing nativo de Roblox. Sin instalación ni cambios de juego.
