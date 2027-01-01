@@ -210,3 +210,8 @@
 ## 2027-01-01 — Luna Translator
 
 - [Luna Translator](resources/agent-skills/automation-devops-official-skills.md#luna-translator--interpretación-en-tiempo-real-1-ene-2027): Apache-2.0, subtítulos bilingües, clientes Windows/Android y proveedores externos; cuotas, privacidad y alcance pendiente. Sin instalación.
+
+## 2027-01-01 — Moltskin, Syna, InstaAddict y ShipRight Audit
+
+- [Moltskin y Syna](resources/agent-skills/automation-devops-official-skills.md#moltskin-browser--sesiones-separadas-para-qa-1-ene-2027): QA con sesiones aisladas, workspace AGPL-3.0 y piloto condicionado.
+- [InstaAddict y ShipRight Audit](resources/agent-skills/automation-devops-official-skills.md#instaaddict--bot-de-engagement-de-instagram-1-ene-2027): HOLD para bot de engagement; skill exacta pendiente de confirmar y dos alternativas MIT de auditoría de UI. Sin instalación.
