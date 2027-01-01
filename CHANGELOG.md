@@ -219,3 +219,7 @@
 ## 2027-01-01 — StableBar y YASB
 
 - [StableBar y YASB](resources/agent-skills/automation-devops-official-skills.md#stablebar-y-yasb--barras-de-escritorio-personalizables-1-ene-2027): alternativas MIT para Mac Apple Silicon y Windows respectivamente; permisos de widgets y estabilidad. Sin instalación.
+
+## 2027-01-01 — Culling y streaming en mapas Roblox
+
+- [Frustum y occlusion culling](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#frustum-culling-y-occlusion-culling--rendimiento-de-mapas-1-ene-2027): render nativo, diferencia con streaming/LOD y prueba A/B en móvil. Sin implementación.
