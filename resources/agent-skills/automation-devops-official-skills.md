@@ -172,4 +172,28 @@ Método sugerido: auditoría inicial con capturas y navegación real en viewport
 
 **Lección de diseño:** FocusBuddy muestra bien cómo convertir una sesión significativa en progreso visual (mascota + XP + resumen) sin saturar la pantalla principal. Usar como inspiración; no copiar código o arte GPL a un producto de licencia incompatible. DashHub y Mobicraft son referencias de interacción táctil y herramientas productivas. No se realizó prueba de runtime.
 
+
+## ntfy — notificaciones operativas por HTTP (1 ene 2027)
+
+Fuente: [post de @rammcodes_](https://www.instagram.com/p/DhoJ4rXNLdv/). [Repositorio](https://github.com/binwiederhier/ntfy) · [API de publicación](https://docs.ntfy.sh/publish/) · [configuración](https://docs.ntfy.sh/config/) · [servicio alojado](https://ntfy.sh/).
+
+**Verificado en documentación:** servidor, web y CLI con licencia dual Apache-2.0/GPLv2; clientes Android/iOS y navegador. Publicación mediante HTTP POST/PUT, suscripción por tema, prioridades y adjuntos. Servicio alojado con modalidad gratuita sin registro y límites; planes de pago para más capacidad y temas reservados. Autoalojar elimina la suscripción al servicio, no el coste de infraestructura; entrega inmediata en iOS autoalojado puede depender de un upstream de APNs. Útil para GitHub Actions, cron, logs de CI, renders y alertas operativas.
+
+**Seguridad:** los temas anónimos no equivalen a canales privados; cualquier persona con el nombre puede leer/escribir en un tema abierto. Para datos reales, servidor HTTPS con autenticación, `auth-default-access: deny-all`, ACLs separadas para publicación y lectura, credenciales en secrets del backend y mensajes sin datos personales ni credenciales. Un topic aleatorio sólo sirve para pruebas no sensibles. No exponer tokens al frontend, no enviar recibos ni reportes de clientes, no tratar la notificación como garantía de entrega. Probar primero un evento ficticio, recepción en Android, permisos, reintentos y deduplicación. Usar alertas de fallo/éxito de procesos largos, no notificar cada log. No se instaló ni envió nada.
+
+## Mergestorm — Three.js Game Rendering Skills (1 ene 2027)
+
+Fuente: [reel de @mergestormai](https://www.instagram.com/reel/DhnVE3eoc4U/). [Repo oficial](https://github.com/marginsystems/threejs-game-rendering) · [catálogo y demos oficiales](https://mergestorm.ai/threejs-skills).
+
+**Verificado:** el reel anuncia siete; la página oficial ahora anuncia 14 skills gratuitas para Claude Code, Codex y Cursor. Código MIT; modelos, texturas y otras dependencias conservan su licencia individual. Node >=22.20 para instalador, Python >=3.10 para scripts de assets y Blender para bakes/conversiones. Ejemplos de código dirigidos a Three.js 0.180/WebGLRenderer (adaptar en otras versiones; no migrar automáticamente). El catálogo local no requiere cuenta de Mergestorm; las pruebas GPU en la nube son opcionales y requieren aprobación de acceso. No se verificó rendimiento ejecutando demos en dispositivo propio.
+
+- `threejs-game-rendering`: iluminación precalculada, probes, reflejos, agua, antialiasing y verificación de GLB.
+- `threejs-polyhaven-sky` y `threejs-photogrammetry`: HDRI y materiales/escaneos CC0, comprobación de escala y mapas; elegir resolución adecuada al dispositivo.
+- `threejs-simready`: props de NVIDIA SimReady, verificar licencia individual y conversión USD → GLB.
+- `threejs-character-animation` y `threejs-contact-rigging`: locomoción, apoyo del pie e IK para manos y objetos.
+- `threejs-performance`, `threejs-asset-loading`, `threejs-game-loop` y otras de entrada, física, sincronización y depuración: presupuestos de draw calls y frame time, carga compartida de GLB, simulación de paso fijo e interpolación.
+- El repo también ofrece guía de CAD y maquinaria y base TypeScript estricta. Revisar el catálogo exacto antes de seleccionar; no instalar todo por defecto.
+
+**Prueba sugerida:** revisar primero el SKILL.md y scripts; el instalador documenta `npx threejs-skills --list` (ejecuta paquete npm, sólo tras revisión y autorización) y selección individual `npx threejs-skills --skill threejs-performance --agent claude-code` (también `codex`). En un prototipo independiente, cargar un GLB original, comparar imagen y frame time en dos perfiles de dispositivo, probar pérdida de contexto, resize, carga y fallback estático. Para Roblox, transferir principios de composición, mallas, PBR y pruebas, no el runtime Three.js/JS, shaders o física de Rapier directamente a Luau; Studio tiene su propio renderizador. No se instaló ninguna skill.
+
 [← Índice](README.md) · [Inicio](../../README.md)
