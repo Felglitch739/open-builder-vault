@@ -185,3 +185,7 @@
 ## 2026-12-31 — Normal baking y PBR
 
 - [Normal baking en Roblox](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#pbr-y-normal-baking-para-modelos-low-poly-31-dic-2026), flujo Blender a Studio, límites de height maps y QA móvil. Sin implementación.
+
+## 2026-12-31 — Reverse API Engineer
+
+- [Reverse API Engineer](resources/agent-skills/automation-devops-official-skills.md#reverse-api-engineer--clientes-http-tipados-31-dic-2026). MIT, CLI y skill oficial; generación de clientes, coste del modelo y precauciones con HAR. Sin instalación.
