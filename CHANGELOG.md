@@ -202,3 +202,7 @@
 
 - [Open Skydive y WavePost](resources/agent-skills/automation-devops-official-skills.md#open-skydive--agente-de-voz-y-escritorio-31-dic-2026): control de escritorio y gateway de mensajes, costes, permisos, demo y HOLD para WhatsApp real.
 - [Siete recursos para Claude y Roblox](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#siete-recursos-para-claude-y-roblox--prioridad-en-game-feel-31-dic-2026): Game Dev Agent Skills, EasyVFX y cinco herramientas de soporte. Sin instalaciones ni pruebas.
+
+## 2027-01-01 — Gocker
+
+- [Gocker](resources/agent-skills/automation-devops-official-skills.md#gocker--plataforma-de-despliegue-self-hosted-1-ene-2027): Apache-2.0, PaaS ligero, CLI/MCP, benchmark acotado y laboratorio aislado. Sin instalación ni migraciones.
