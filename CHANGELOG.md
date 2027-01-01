@@ -267,3 +267,7 @@
 
 - [Roblox Studio MCP Skills y Voxel Skills](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#roblox-studio-mcp-skills-y-voxel-skills-1-ene-2027): modelado original, mascotas studs, efectos, GUI y condiciones de pruebas/licencias.
 - [Cinco recursos de motion](resources/ui-ux/react-component-libraries.md#cinco-recursos-de-motion-para-interfaces-1-ene-2027): Subframe Motion, Transitions.dev, useLayouts, Motion Brew y Tactile UI; opciones gratis, límites y pruebas sin instalación.
+
+## 2027-01-01 — Rive CLI y skill oficial
+
+- [Rive para agentes](resources/video-motion/nueve-skills-animacion-codigo.md#rive-cli-y-skill-oficial-para-claudecodex-1-ene-2027): workflow RML, compatibilidad Windows, verificación local y límites de publicación; experimento aislado de mascota interactiva. Sin instalación ni compra.
