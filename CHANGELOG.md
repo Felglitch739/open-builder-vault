@@ -257,3 +257,8 @@
 ## 2027-01-01 — NB3 Pixel Craft e instancing
 
 - [Sprites e instancing](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#nb3-pixel-craft--sprites-y-mascotas-2d-1-ene-2027): assets 2D CC0/código MIT con excepciones y coste de API; reutilización de mallas/materiales e instancing nativo de Roblox. Sin instalación ni cambios de juego.
+
+
+## 2027-01-01 — Seis recursos de aplicaciones web
+
+- [Biblioteca web](resources/agent-skills/automation-devops-official-skills.md#seis-recursos-para-construir-aplicaciones-web-1-ene-2027): drawDB, shadcn login, React Email, Typesense, ECharts y YummySEO (fuentes, licencia, límites y esquemas de ejemplo). Sin instalación ni migración.
