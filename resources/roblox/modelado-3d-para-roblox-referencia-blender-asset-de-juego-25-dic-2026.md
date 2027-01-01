@@ -102,4 +102,14 @@ Fuente: [reel de @gilad3d](https://www.instagram.com/reel/DgKyOvAIYG6/). El auto
 
 Fuentes adicionales: [Roblox diseño para rendimiento](https://create.roblox.com/docs/performance-optimization/design) y [optimizar una experiencia](https://create.roblox.com/docs/tutorials/curriculums/environmental-art/optimize-your-experience).
 
+
+## Roblox Studio MCP Skills y Voxel Skills (1 ene 2027)
+
+Fuente: [NoniDev, TikTok](https://www.tiktok.com/@nonidev50/video/7725638270520003892). El video menciona tres usos, con dos repositorios publicados. Verificados documentalmente; ninguno ejecutado.
+
+- **[Roblox Studio MCP Skills](https://github.com/aiyedke5-oss/roblox-studio-mcp-skills) · prioridad alta · MIT.** Tres skills seleccionables para Claude Code y Codex: `roblox-vfx`, `roblox-gui-design` y `roblox-3d-modeling`. Incluye plantillas Luau, guías de pruebas y Blender/Studio. Soporta Windows, macOS y Linux; instalador local requiere Python 3.12+, opción plugin Claude no requiere Python. Studio MCP se conecta por separado; no reinstalar si ya funciona. El repositorio declara estudios visuales basados en terceros: usar referencias técnicas y diseño original, no reproducir arte de terceros. Revisar dependencias, scripts y permisos antes de instalar; [Studio MCP oficial](https://create.roblox.com/docs/studio/mcp).
+- **[Voxel Skills](https://github.com/Likecheese67/voxel-skills) · prioridad alta · MIT (código).** Para Claude Code, workflow Blender→FBX→Studio de mascotas y props voxel con studs, animaciones, VFX y SFX. Comandos de utilidad: `/voxel`, `/voxel-creatures`, `/voxel-objects`, `/voxel-creatures-vfx`, `/voxel-creatures-sfx`. Blender ≥4.2 (autor probó 5.3), Python 3, Studio MCP o importación FBX manual. Calidad baja/normal sugerida para muchos modelos simultáneos; el autor declara que probó una criatura animada en Studio, no móvil, R6, mando ni multijugador. SFX son IDs de Roblox, no archivos CC0 incluidos; verificar autorización por experiencia y licencias de cada textura/audio. Claude Code y Codex: primero revisar SKILL.md/scripts, no asumir que la skill Claude es instalable sin adaptación en Codex.
+
+**Prueba escalonada:** (1) un pet original con silueta legible en calidad baja/normal, malla/rig/materiales revisados e idle + caminar + celebración; (2) lanzamiento/impacto/reveal originales con marcadores, ParticleEmitter/Trail y audio no musical autorizado; (3) GUI de inventario/pet index con touch, gamepad y estados; (4) playtest real en móvil y dos clientes, medir FPS/memoria/partículas, verificar que omitir la cinemática no duplica premios, que los efectos se limpian y que el servidor decide las recompensas. Usar Rojo/Git como fuente de verdad y una copia de lugar, sin reemplazar modelos/mapa/sistemas que ya funcionen. No usar todos los módulos a la vez; combinar sólo tras una prueba pequeña. Sin instalar ni modificar juegos.
+
 [← Índice de categoría](README.md) · [Inicio](../../README.md)
