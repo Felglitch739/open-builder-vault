@@ -223,3 +223,7 @@
 ## 2027-01-01 — Culling y streaming en mapas Roblox
 
 - [Frustum y occlusion culling](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#frustum-culling-y-occlusion-culling--rendimiento-de-mapas-1-ene-2027): render nativo, diferencia con streaming/LOD y prueba A/B en móvil. Sin implementación.
+
+## 2027-01-01 — Árboles estilizados y CC0
+
+- [Árboles estacionales](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#árboles-estilizados-y-variantes-estacionales-1-ene-2027): referencia itsTM3D de pago, Quaternius Stylized Tree Pack y MegaKit parcial gratis. Sin compra/importación.
