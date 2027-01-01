@@ -247,3 +247,8 @@
 ## 2027-01-01 — Diccionario UI/UX para agentes
 
 - [Diez conceptos de diseño](resources/ui-ux/checklist-anti-ai-slop-para-revisar-interfaces.md#diccionario-ui-ux-para-dirigir-agentes-1-ene-2027): Open Graph, dirección de mirada, HiDPI, microcopy, centro óptico, affordance, front-loading, BlurHash, layout shift y tokens semánticos. Incluye prompt original de revisión visual y fuentes oficiales.
+
+
+## 2027-01-01 — Cinco herramientas de motion 3D y UI reactiva
+
+- [Motion 3D](resources/video-motion/nueve-skills-animacion-codigo.md#cinco-herramientas-de-motion-3d-y-animación-de-producto-1-ene-2027): Blender MCP (referencia existente), Blender Skills, Explainer Video, Claude Animation Skills y Video Shotcraft. Diferencia entre videos/autoría y runtime; Rive, Reanimated y prueba de mascota interactiva con fuentes oficiales. Sin instalación.
