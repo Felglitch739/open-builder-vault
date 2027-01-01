@@ -227,3 +227,7 @@
 ## 2027-01-01 — Árboles estilizados y CC0
 
 - [Árboles estacionales](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#árboles-estilizados-y-variantes-estacionales-1-ene-2027): referencia itsTM3D de pago, Quaternius Stylized Tree Pack y MegaKit parcial gratis. Sin compra/importación.
+
+## 2027-01-01 — DashHub, FocusBuddy, Paperize, Trail Sense y Mobicraft
+
+- [Apps Android open source](resources/agent-skills/automation-devops-official-skills.md#cuatro-apps-android-open-source-y-un-recurso-extra-1-ene-2027): cuatro apps del carrusel y editor móvil incidental; licencias, compatibilidad y límites de seguridad. Sin instalación.
