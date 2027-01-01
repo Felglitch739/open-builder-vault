@@ -189,3 +189,7 @@
 ## 2026-12-31 — Reverse API Engineer
 
 - [Reverse API Engineer](resources/agent-skills/automation-devops-official-skills.md#reverse-api-engineer--clientes-http-tipados-31-dic-2026). MIT, CLI y skill oficial; generación de clientes, coste del modelo y precauciones con HAR. Sin instalación.
+
+## 2026-12-31 — ClipMint
+
+- [ClipMint](resources/video-motion/nueve-skills-animacion-codigo.md#clipmint--clips-verticales-con-subtítulos-31-dic-2026): recorte y subtítulos locales, costes del modelo, licencia PolyForm Shield y precaución con ejecutable sin firma. Sin instalación.
