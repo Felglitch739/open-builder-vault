@@ -242,3 +242,8 @@
 ## 2027-01-01 — Diez técnicas de optimización en Roblox
 
 - [Rendimiento con MicroProfiler](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#diez-técnicas-de-rendimiento-de-juegos--adaptación-roblox-1-ene-2027): adaptación de referencia Godot, límites nativos y prompt de auditoría A/B para agentes. Sin implementación.
+
+
+## 2027-01-01 — Diccionario UI/UX para agentes
+
+- [Diez conceptos de diseño](resources/ui-ux/checklist-anti-ai-slop-para-revisar-interfaces.md#diccionario-ui-ux-para-dirigir-agentes-1-ene-2027): Open Graph, dirección de mirada, HiDPI, microcopy, centro óptico, affordance, front-loading, BlurHash, layout shift y tokens semánticos. Incluye prompt original de revisión visual y fuentes oficiales.
