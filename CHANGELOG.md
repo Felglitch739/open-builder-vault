@@ -197,3 +197,8 @@
 ## 2026-12-31 — Poly Haven y materiales reutilizables
 
 - [Poly Haven y MaterialVariant](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#poly-haven-y-materiales-pbr-reutilizables-31-dic-2026): texturas CC0, distinción parallax/normal y superficies tileables de Roblox. Sin descarga ni importación.
+
+## 2026-12-31 — Open Skydive, WavePost y siete herramientas Roblox
+
+- [Open Skydive y WavePost](resources/agent-skills/automation-devops-official-skills.md#open-skydive--agente-de-voz-y-escritorio-31-dic-2026): control de escritorio y gateway de mensajes, costes, permisos, demo y HOLD para WhatsApp real.
+- [Siete recursos para Claude y Roblox](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md#siete-recursos-para-claude-y-roblox--prioridad-en-game-feel-31-dic-2026): Game Dev Agent Skills, EasyVFX y cinco herramientas de soporte. Sin instalaciones ni pruebas.
