@@ -231,3 +231,9 @@
 ## 2027-01-01 — DashHub, FocusBuddy, Paperize, Trail Sense y Mobicraft
 
 - [Apps Android open source](resources/agent-skills/automation-devops-official-skills.md#cuatro-apps-android-open-source-y-un-recurso-extra-1-ene-2027): cuatro apps del carrusel y editor móvil incidental; licencias, compatibilidad y límites de seguridad. Sin instalación.
+
+
+## 2027-01-01 — ntfy y Mergestorm Three.js Skills
+
+- [ntfy](resources/agent-skills/automation-devops-official-skills.md#ntfy--notificaciones-operativas-por-http-1-ene-2027): notificaciones HTTP, modalidad gratuita y ACL para uso privado.
+- [Mergestorm](resources/agent-skills/automation-devops-official-skills.md#mergestorm--threejs-game-rendering-skills-1-ene-2027): catálogo MIT de render, animación y rendimiento para agentes, diferencias con Roblox. Sin instalación.
