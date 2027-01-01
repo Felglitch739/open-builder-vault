@@ -262,3 +262,8 @@
 ## 2027-01-01 — Seis recursos de aplicaciones web
 
 - [Biblioteca web](resources/agent-skills/automation-devops-official-skills.md#seis-recursos-para-construir-aplicaciones-web-1-ene-2027): drawDB, shadcn login, React Email, Typesense, ECharts y YummySEO (fuentes, licencia, límites y esquemas de ejemplo). Sin instalación ni migración.
+
+## 2027-01-01 — Skills Roblox y motion web
+
+- [Roblox Studio MCP Skills y Voxel Skills](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#roblox-studio-mcp-skills-y-voxel-skills-1-ene-2027): modelado original, mascotas studs, efectos, GUI y condiciones de pruebas/licencias.
+- [Cinco recursos de motion](resources/ui-ux/react-component-libraries.md#cinco-recursos-de-motion-para-interfaces-1-ene-2027): Subframe Motion, Transitions.dev, useLayouts, Motion Brew y Tactile UI; opciones gratis, límites y pruebas sin instalación.
