@@ -215,3 +215,7 @@
 
 - [Moltskin y Syna](resources/agent-skills/automation-devops-official-skills.md#moltskin-browser--sesiones-separadas-para-qa-1-ene-2027): QA con sesiones aisladas, workspace AGPL-3.0 y piloto condicionado.
 - [InstaAddict y ShipRight Audit](resources/agent-skills/automation-devops-official-skills.md#instaaddict--bot-de-engagement-de-instagram-1-ene-2027): HOLD para bot de engagement; skill exacta pendiente de confirmar y dos alternativas MIT de auditoría de UI. Sin instalación.
+
+## 2027-01-01 — StableBar y YASB
+
+- [StableBar y YASB](resources/agent-skills/automation-devops-official-skills.md#stablebar-y-yasb--barras-de-escritorio-personalizables-1-ene-2027): alternativas MIT para Mac Apple Silicon y Windows respectivamente; permisos de widgets y estabilidad. Sin instalación.
