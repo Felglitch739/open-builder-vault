@@ -193,3 +193,7 @@
 ## 2026-12-31 — ClipMint
 
 - [ClipMint](resources/video-motion/nueve-skills-animacion-codigo.md#clipmint--clips-verticales-con-subtítulos-31-dic-2026): recorte y subtítulos locales, costes del modelo, licencia PolyForm Shield y precaución con ejecutable sin firma. Sin instalación.
+
+## 2026-12-31 — Poly Haven y materiales reutilizables
+
+- [Poly Haven y MaterialVariant](resources/roblox/modelado-3d-para-roblox-referencia-blender-asset-de-juego-25-dic-2026.md#poly-haven-y-materiales-pbr-reutilizables-31-dic-2026): texturas CC0, distinción parallax/normal y superficies tileables de Roblox. Sin descarga ni importación.
