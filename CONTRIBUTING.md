@@ -26,4 +26,6 @@ Desde la raíz, con Python 3.10 o posterior, ejecuta `python scripts/catalog.py`
 
 Para corregir una nota, utiliza su archivo existente y añade la fuente que sustenta el cambio.
 
+Al enviar una contribución aceptas publicarla bajo las mismas licencias del repo: [CC BY 4.0](LICENSE) para el contenido y [MIT](LICENSE-CODE) para el código.
+
 [← Inicio](README.md)

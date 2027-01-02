@@ -198,6 +198,8 @@ git clone https://github.com/Felglitch739/open-builder-vault.git
 
 No es necesario instalar nada para explorar la biblioteca. Consulta las licencias de cada recurso antes de reutilizar su código, diseños, modelos o assets.
 
+**Licencia:** las notas y el contenido original están bajo [CC BY 4.0](LICENSE) y el código de `scripts/` bajo [MIT](LICENSE-CODE). No cubren las herramientas enlazadas ni imágenes, marcas o firma.
+
 ---
 
 <p align="center"><a href="https://www.felixmf.lat"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/signature.svg"><img src="assets/felix-signature.svg" alt="Firma de Félix Martínez · felixmf.lat" width="100%"></picture></a></p>

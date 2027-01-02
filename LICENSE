@@ -1,0 +1,25 @@
+Open Builder Vault
+Copyright (c) 2026 Félix Emmanuel Martínez Flores
+
+Contenido (notas, catálogo, prompts, plantillas y gráficas originales)
+---------------------------------------------------------------------
+Licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+Puedes compartir y adaptar el material, incluso con fines comerciales, si das
+crédito a "Félix Martínez (felixmf.), Open Builder Vault", enlazas la licencia e
+indicas si hiciste cambios.
+
+Texto legal:  https://creativecommons.org/licenses/by/4.0/legalcode.es
+Resumen:      https://creativecommons.org/licenses/by/4.0/deed.es
+SPDX-License-Identifier: CC-BY-4.0
+
+Código
+------
+El código de scripts/ usa la licencia MIT. Ver LICENSE-CODE.
+
+Lo que esta licencia NO cubre
+-----------------------------
+- Las herramientas, repositorios y servicios enlazados: cada uno conserva su
+  propia licencia.
+- Imágenes, capturas, logotipos, nombres y marcas de terceros.
+- El nombre "felixmf.", los logotipos y la firma de Félix Martínez
+  (por ejemplo assets/felix-signature.svg y assets/signature.svg).

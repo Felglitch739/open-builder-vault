@@ -1,5 +1,9 @@
 # <img src="assets/catalog/historial-de-cambios.svg" width="600" alt="Historial de cambios">
 
+## 2027-01-02 — Licencia
+
+- Contenido original bajo [CC BY 4.0](LICENSE) y `scripts/` bajo [MIT](LICENSE-CODE). No cubre herramientas enlazadas, imágenes de terceros, marca ni firma.
+
 ## 2026-12-30 — Catálogo visual
 
 - [306 fichas](catalog/README.md) en seis categorías y 47 guías por tarea. Enlaces a proyectos, imágenes externas con procedencia, entorno, coste, licencia y estado.
