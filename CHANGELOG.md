@@ -268,3 +268,7 @@
 ## 2026-12-25 · Figma Community
 
 - Cinco perfiles creativos identificados; cuatro con fuentes propias u oficiales corroboradas y uno pendiente de confirmación independiente. Añadida nota de estudio de motion, 3D, shaders e ilustración con advertencias de licencias.
+
+## 2027-01-02 — Nexting
+
+- [Nexting](resources/agent-skills/automation-devops-official-skills.md#nexting--coordinación-local-y-control-móvil-de-agentes-2-ene-2027): scheduler local MIT, apps oficiales, compatibilidad Windows/Android, cuotas y privacidad; propuesta de prueba aislada de coordinación. Sin instalación.
