@@ -32,15 +32,13 @@ Soy [Félix Martínez](https://www.felixmf.lat). Aquí guardo las herramientas, 
 </p>
 
 <details>
-<summary>Últimas incorporaciones / 30 dic 2026</summary>
+<summary>Últimas incorporaciones / 1 ene 2027</summary>
 
-**Nuevo** · [Ponytail, Caveman y RTK](resources/agent-skills/claude-context-and-security.md#ahorrar-tokens) · [Elephant-Goldfish de Google](resources/agent-skills/claude-context-and-security.md#elephant-goldfish-de-google)
-
-[Cuatro skills para pasar del bug al PR](resources/agent-skills/del-bug-al-pr.md) · Navegador, capturas, CI y revisión.
-
-- [MotionSites: cinematic scroll y diseño 3D](resources/ui-ux/galerias-de-prompts-visuales-y-webs-animadas.md) · cuatro skills y scrollytelling.
-- [Método de lanzamiento e iteración en Roblox](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md) · MVP, pruebas y retención.
-- [Hábitos y gamificación con propósito](resources/marketing/duolingo-habitos-retencion-gamificacion.md) · separar actividad real y recurrencia.
+- [Cinco herramientas de motion 3D](resources/video-motion/nueve-skills-animacion-codigo.md) · animación de producto y UI reactiva.
+- [Seis recursos para apps web](resources/agent-skills/automation-devops-official-skills.md) · diagramas, login y correos.
+- [Skills de Three.js para render de juegos](resources/agent-skills/automation-devops-official-skills.md) · iluminación, rendimiento y assets.
+- [Diez técnicas de rendimiento](resources/roblox/investigacion-adicional-jugabilidad-descubrimiento-y-retencion.md) · adaptadas a Roblox.
+- [Diccionario UI/UX para agentes](resources/ui-ux/checklist-anti-ai-slop-para-revisar-interfaces.md) · cómo pedir lo que quieres ver.
 
 [Ver el historial completo →](CHANGELOG.md)
 
@@ -187,7 +185,7 @@ git clone https://github.com/Felglitch739/open-builder-vault.git
 
 ## Documentación y contribuciones
 
-| | |
+| Página | Para qué |
 |---|---|
 | [Método](METHOD.md) | Cómo evaluamos recursos, costes, permisos y evidencia |
 | [Prompt vault](prompts/README.md) | Plantillas reutilizables |
