@@ -279,3 +279,7 @@
 ## 2027-01-01 — Revalidación de ocho recursos de motion/UI
 
 - [Selector actualizado](resources/ui-ux/react-component-libraries.md#selección-de-ocho-recursos-de-motion-y-ui-1-ene-2027): ocho recursos existentes sin duplicar fichas; Bklit UI, cuatro skills oficiales, React Native beta y criterio de adopción de motores/licencias. Sin instalación.
+
+## 2027-01-01 — Zeus Panel (HOLD)
+
+- [Zeus Panel](resources/agent-skills/automation-devops-official-skills.md#zeus-panel--proxy-en-workers-hold-1-ene-2027): licencia upstream no corroborada, restricciones Cloudflare y alternativas autorizadas de red privada. Sin despliegue.
