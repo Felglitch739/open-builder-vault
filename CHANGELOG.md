@@ -275,3 +275,7 @@
 ## 2027-01-01 — Tinydroid
 
 - [Tinydroid](resources/agent-skills/automation-devops-official-skills.md#tinydroid--capa-de-compatibilidad-android-ligera-1-ene-2027): capa Android 11 experimental, mediciones de RAM contextualizadas, límites de hardware, licencia no comercial y advertencia de firma. Sin instalación.
+
+## 2027-01-01 — Revalidación de ocho recursos de motion/UI
+
+- [Selector actualizado](resources/ui-ux/react-component-libraries.md#selección-de-ocho-recursos-de-motion-y-ui-1-ene-2027): ocho recursos existentes sin duplicar fichas; Bklit UI, cuatro skills oficiales, React Native beta y criterio de adopción de motores/licencias. Sin instalación.
