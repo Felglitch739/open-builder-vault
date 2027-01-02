@@ -271,3 +271,7 @@
 ## 2027-01-01 — Rive CLI y skill oficial
 
 - [Rive para agentes](resources/video-motion/nueve-skills-animacion-codigo.md#rive-cli-y-skill-oficial-para-claudecodex-1-ene-2027): workflow RML, compatibilidad Windows, verificación local y límites de publicación; experimento aislado de mascota interactiva. Sin instalación ni compra.
+
+## 2027-01-01 — Tinydroid
+
+- [Tinydroid](resources/agent-skills/automation-devops-official-skills.md#tinydroid--capa-de-compatibilidad-android-ligera-1-ene-2027): capa Android 11 experimental, mediciones de RAM contextualizadas, límites de hardware, licencia no comercial y advertencia de firma. Sin instalación.
